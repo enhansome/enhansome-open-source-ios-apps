@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1773-green.svg) ![](https://img.shields.io/badge/Updated-November%2030,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1778-green.svg) ![](https://img.shields.io/badge/Updated-December%20%201,%202026-lightgrey.svg)
 
 Jump to
 
@@ -94,23 +94,23 @@ Jump to
 
 [back to top](#readme)
 
-* [VLC](https://github.com/videolan/vlc) ⭐ 20,661 | 🐛 2 | 🌐 C | 📅 2026-11-30: Media Player
+* [VLC](https://github.com/videolan/vlc) ⭐ 20,675 | 🐛 2 | 🌐 C | 📅 2026-12-02: Media Player
   * \<a href=[https://www.videolan.org/>\`https://www.videolan.org/\`](https://www.videolan.org/>`https://www.videolan.org/`)</a>
   * [` App Store`](https://apps.apple.com/app/vlc-for-ios/id650377962) <a href='https://user-images.githubusercontent.com/4723115/146823429-c85f22c0-e757-48c0-ba54-0930ed1769bc.png'>`Screenshot 1`</a>
   * `2026` `objc` `ipad`
   * ☆`20648`
-* [Provenance](https://github.com/Provenance-Emu/Provenance) ⭐ 6,428 | 🐛 231 | 🌐 C++ | 📅 2026-12-01: Emulators frontend for Sega Genesis, SNES, NES, GB/GBC & more
+* [Provenance](https://github.com/Provenance-Emu/Provenance) ⭐ 6,429 | 🐛 217 | 🌐 C++ | 📅 2026-12-02: Emulators frontend for Sega Genesis, SNES, NES, GB/GBC & more
   * <a href='https://user-images.githubusercontent.com/4723115/132869460-db573d22-8474-47bb-9c31-db727821b879.png'>`Screenshot 1`</a>
   * `2026` `realm`
   * ☆`6428`
-* [Swiftfin](https://github.com/jellyfin/Swiftfin) ⭐ 4,314 | 🐛 68 | 🌐 Swift | 📅 2026-12-01: Jellyfin Client
+* [Swiftfin](https://github.com/jellyfin/Swiftfin) ⭐ 4,313 | 🐛 70 | 🌐 Swift | 📅 2026-12-01: Jellyfin Client
   * `2026` `swift`
   * ☆`4313`
-* [BiliBili](https://github.com/yichengchen/ATV-Bilibili-demo) ⭐ 3,199 | 🐛 17 | 🌐 Swift | 📅 2026-11-29
-  * [`Screenshot 1`](https://github.com/yichengchen/ATV-Bilibili-demo/raw/main/imgs/1.jpg) ⭐ 3,199 | 🐛 17 | 🌐 Swift | 📅 2026-11-29
+* [BiliBili](https://github.com/yichengchen/ATV-Bilibili-demo) ⭐ 3,200 | 🐛 17 | 🌐 Swift | 📅 2026-12-02
+  * [`Screenshot 1`](https://github.com/yichengchen/ATV-Bilibili-demo/raw/main/imgs/1.jpg) ⭐ 3,200 | 🐛 17 | 🌐 Swift | 📅 2026-12-02
   * `2026` `swift`
   * ☆`3198`
-* [Moonlight Game Streaming](https://github.com/moonlight-stream/moonlight-ios) ⭐ 1,736 | 🐛 192 | 🌐 C | 📅 2026-09-26
+* [Moonlight Game Streaming](https://github.com/moonlight-stream/moonlight-ios) ⭐ 1,738 | 🐛 193 | 🌐 C | 📅 2026-09-26
   * [` App Store`](https://apps.apple.com/app/moonlight-game-streaming/id1000551566) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/a66520cc-5bf8-49e0-bfff-f859de4ad37a)
   * `2026` `c` `ipad`
   * ☆`1736`
@@ -118,7 +118,7 @@ Jump to
   * [`Screenshot 1`](https://github.com/dkhamsing/news/raw/main/Images/tvos.png) ⭐ 329 | 🐛 0 | 🌐 Swift | 📅 2025-03-17  [`Screenshot 2`](https://github.com/dkhamsing/news/raw/main/Images/facebook.png) ⭐ 329 | 🐛 0 | 🌐 Swift | 📅 2025-03-17  [`Screenshot 3`](https://github.com/dkhamsing/news/raw/main/Images/washingtonpost.png) ⭐ 329 | 🐛 0 | 🌐 Swift | 📅 2025-03-17
   * `2025` `swift` `tvos` `extension`
   * ☆`330`
-* [Plozz Player](https://github.com/brandomoore/Plozz) ⭐ 185 | 🐛 196 | 🌐 Swift | 📅 2026-12-01: Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV
+* [Plozz Player](https://github.com/brandomoore/Plozz) ⭐ 187 | 🐛 187 | 🌐 Swift | 📅 2026-12-02: Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV
   * \<a href=[https://plozz.app>\`https://plozz.app\`](https://plozz.app>`https://plozz.app`)</a>
   * [` App Store`](https://apps.apple.com/app/plozz-player/id6782668147) <a href='https://raw.githubusercontent.com/brandomoore/Plozz/main/docs/assets/app-store/apple-tv-c41faea853.jpg'>`Screenshot 1`</a>
   * `swift`
@@ -196,11 +196,11 @@ Jump to
 
 [back to top](#readme)
 
-* [TermiWatch](https://github.com/kuglee/TermiWatch) ⭐ 2,279 | 🐛 51 | 🌐 Swift | 📅 2022-08-27: A terminal face for Apple Watch
+* [TermiWatch](https://github.com/kuglee/TermiWatch) ⭐ 2,280 | 🐛 51 | 🌐 Swift | 📅 2022-08-27: A terminal face for Apple Watch
   * <a href='https://raw.githubusercontent.com/kuglee/TermiWatch/master/Screenshots/44mm.png'>`Screenshot 1`</a>
   * `2022` `swift`
   * ☆`2279`
-* [Clendar](https://github.com/vinhnx/Clendar) ⭐ 747 | 🐛 78 | 🌐 Swift | 📅 2026-11-17: Minimal calendar & widgets
+* [Clendar](https://github.com/vinhnx/Clendar) ⭐ 747 | 🐛 79 | 🌐 Swift | 📅 2026-12-02: Minimal calendar & widgets
   * <a href='https://user-images.githubusercontent.com/4723115/211681182-b43b1c2d-b754-4408-ae44-c94fbd83370c.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `iphone` `ipad`
   * ☆`747`
@@ -208,12 +208,12 @@ Jump to
   * [`Screenshot 1`](https://github.com/belm/BaiduFM-Swift/raw/master/ScreenShot/BaiduFM-Swift_AppleWatch_00.png?raw=true) ⭐ 578 | 🐛 12 | 🌐 Swift | 📅 2026-08-11
   * `2026` `swift`
   * ☆`578`
-* [Fud AI](https://github.com/apoorvdarshan/fud-ai) ⭐ 572 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-30: Calorie, macro and workout tracker that logs meals from photos, barcodes, text or a spoken conversation, using your own Gemini, OpenAI, Claude or other AI key, with an AI coach, Apple Health sync and no account
+* [Fud AI](https://github.com/apoorvdarshan/fud-ai) ⭐ 576 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-30: Calorie, macro and workout tracker that logs meals from photos, barcodes, text or a spoken conversation, using your own Gemini, OpenAI, Claude or other AI key, with an AI coach, Apple Health sync and no account
   * \<a href=[https://fud-ai.app>\`https://fud-ai.app\`](https://fud-ai.app>`https://fud-ai.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6758935726)
   * `2026` `swift` `swiftui` `ipad` `healthkit` `widgetkit` `watchos` `ai`
   * ☆`568`
-* [Waytrace](https://github.com/lxyeternal/PathTracker) ⭐ 291 | 🐛 5 | 🌐 Swift | 📅 2026-11-29: Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
+* [Waytrace](https://github.com/lxyeternal/PathTracker) ⭐ 337 | 🐛 6 | 🌐 Swift | 📅 2026-11-29: Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
   * [` App Store`](https://apps.apple.com/app/id6827694426) <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/3.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `swiftdata` `cloudkit` `mapkit` `watchos` `ios26`
   * ☆`288`
@@ -274,16 +274,16 @@ Jump to
 * [NowPlayingPlus](https://github.com/chockenberry/NowPlayingPlus) ⭐ 34 | 🐛 0 | 🌐 Swift | 📅 2026-11-21: Circular and corner complications for Now Playing controls
   * `2026` `watchos`
   * ☆`34`
-* [Recly](https://github.com/rokrokss/recly) ⭐ 30 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-30: One-tap recorder for iPhone and Apple Watch that saves recordings to your own Google Drive or iCloud without a Recly account or server, and transcribes them on device or with your own API key
-  * \<a href=[https://recly.dev>\`https://recly.dev\`](https://recly.dev>`https://recly.dev`)</a>
-  * [` App Store`](https://apps.apple.com/app/recly-record-for-your-ai/id6809930443) <a href='https://raw.githubusercontent.com/rokrokss/recly/main/docs/design/screenshots/en/02-transcribe.png'>`Screenshot 1`</a>
-  * `2026` `swift` `swiftui` `watchos` `kotlin-multiplatform`
-  * ☆`29`
-* [Ischys](https://github.com/ischys-app/Ischys) ⭐ 29 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26: Strength training log that keeps everything on the phone, with an Apple Watch app and a Lock Screen Live Activity, no account
+* [Ischys](https://github.com/ischys-app/Ischys) ⭐ 30 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-26: Strength training log that keeps everything on the phone, with an Apple Watch app and a Lock Screen Live Activity, no account
   * \<a href=[https://ischys.app>\`https://ischys.app\`](https://ischys.app>`https://ischys.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6790443643) <a href='https://raw.githubusercontent.com/ischys-app/Ischys/main/docs/screenshots/home.png'>`Screenshot 1`</a>
   * `2026` `swift` `react-native` `expo` `typescript`
   * ☆`28`
+* [Recly](https://github.com/rokrokss/recly) ⭐ 29 | 🐛 3 | 🌐 Kotlin | 📅 2026-12-01: One-tap recorder for iPhone and Apple Watch that saves recordings to your own Google Drive or iCloud without a Recly account or server, and transcribes them on device or with your own API key
+  * \<a href=[https://recly.dev>\`https://recly.dev\`](https://recly.dev>`https://recly.dev`)</a>
+  * [` App Store`](https://apps.apple.com/app/recly-record-for-your-ai/id6809930443) <a href='https://raw.githubusercontent.com/rokrokss/recly/main/docs/design/screenshots/en/02-transcribe.png'>`Screenshot 1`</a>
+  * `2026` `swift` `swiftui` `watchos` `kotlin-multiplatform`
+  * ☆`29`
 * [8 Ball Answers](https://github.com/fulldecent/8-ball-answer) ⭐ 21 | 🐛 1 | 🌐 Ruby | 📅 2026-11-13
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/32a6a550-4ff1-40e7-bd4e-fbea2b3ec986)
   * `2026` `swift` `watchos`
@@ -292,7 +292,7 @@ Jump to
   * [`Screenshot 1`](https://github.com/JohnYezub/NewsFeed_SwiftUI_MVVM/raw/main/news2.gif) ⭐ 16 | 🐛 2 | 🌐 Swift | 📅 2026-10-07
   * `2026` `swift`
   * ☆`16`
-* [Paint Anytime](https://github.com/denis-kolchev/Paint-Anytime) ⭐ 8 | 🐛 0 | 🌐 Swift | 📅 2026-11-30: Draw, sketch and create tiny pieces of art directly on Apple Watch
+* [Paint Anytime](https://github.com/denis-kolchev/Paint-Anytime) ⭐ 8 | 🐛 0 | 🌐 Swift | 📅 2026-12-01: Draw, sketch and create tiny pieces of art directly on Apple Watch
   * [` App Store`](https://apps.apple.com/app/paint-anytime/id6816100087) <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-6CDF876B-5B5B-406D-AE09-4C4DF3FBD48A.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-4E3E4793-5295-448D-84D5-496EA4E122A2.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-4D2D5F4B-0080-4027-90C2-0D0496BF7369.PNG'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-3130074F-56B5-43F4-B57A-162A5D5F04E0.PNG'>`Screenshot 4`</a>
   * `2026` `swift` `swiftui` `watchos`
   * ☆`8`
@@ -321,20 +321,20 @@ Jump to
 
 [back to top](#readme)
 
-* [Chrome](https://github.com/chromium/chromium) ⭐ 25,480 | 🐛 28 | 📅 2026-12-01
+* [Chrome](https://github.com/chromium/chromium) ⭐ 25,491 | 🐛 28 | 📅 2026-12-02
   * <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/15/4d/26/154d2610-1d6e-ed2e-7a7a-698f98e466c1/mzl.fuawsxsw.png/626x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/69/51/f2/6951f239-8529-90e5-3b24-0b8ccae172e3/mzl.qdavkgej.png/626x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/0a/f9/84/0af984c6-83d0-270a-d062-5a16fd16acfb/mzl.ykkkwqij.png/626x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objective-c++`
   * ☆`25469`
-* [Firefox](https://github.com/mozilla-mobile/firefox-ios) ⭐ 13,088 | 🐛 1,444 | 🌐 Swift | 📅 2026-12-01: Official Firefox app
+* [Firefox](https://github.com/mozilla-mobile/firefox-ios) ⭐ 13,088 | 🐛 1,443 | 🌐 Swift | 📅 2026-12-02: Official Firefox app
   * [` App Store`](https://apps.apple.com/app/firefox-web-browser/id989804926) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/47/b7/1b/47b71b74-5bb4-9c4d-4826-18f89324af9d/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/ba/24/97/ba249744-0dda-90a9-4406-2d30720e59a4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/93/d1/d4/93d1d4d1-5cde-f1d7-4e68-1fe824bcdc13/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/89/17/58/89175888-9e1e-3fcf-ce42-9dd347327298/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/9f/36/dc/9f36dc54-b99b-fd5c-0076-0cdb1d4bc53e/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `swift` `carthage` `alamofire` `snapkit` `libphonenumber`
   * ☆`13087`
-* [Onion Browser](https://github.com/OnionBrowser/OnionBrowser) ⭐ 2,729 | 🐛 7 | 🌐 Swift | 📅 2026-11-27: A Tor-powered web browser that improves your privacy
+* [Onion Browser](https://github.com/OnionBrowser/OnionBrowser) ⭐ 2,728 | 🐛 7 | 🌐 Swift | 📅 2026-11-27: A Tor-powered web browser that improves your privacy
   * \<a href=[https://onionbrowser.com>\`https://onionbrowser.com\`](https://onionbrowser.com>`https://onionbrowser.com`)</a>
   * [` App Store`](https://apps.apple.com/app/id519296448) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/df/3b/f7/df3bf7dd-a0ec-08f8-1851-8d753207f069/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/9e/b8/ab/9eb8abc1-cf22-9866-9521-88cb7772efa9/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/02/2b/e0/022be068-3552-7b25-2bb5-675c7e878e5a/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objc` `tor`
   * ☆`2728`
-* [Reynard Browser](https://github.com/minh-ton/reynard-browser) ⭐ 2,048 | 🐛 7 | 🌐 Swift | 📅 2026-11-29: Experimental Gecko-based web browser
+* [Reynard Browser](https://github.com/minh-ton/reynard-browser) ⭐ 2,054 | 🐛 9 | 🌐 Swift | 📅 2026-12-01: Experimental Gecko-based web browser
   * [`Screenshot 1`](https://github.com/user-attachments/assets/d89f4385-c478-4aea-aa9d-6c9fca72252b)
   * `2026` `swift`
   * ☆`2042`
@@ -358,8 +358,8 @@ Jump to
 * [BMI Calculator](https://github.com/appbrewery/BMI-Calculator-iOS13) ⭐ 80 | 🐛 7 | 🌐 Swift | 📅 2022-08-04
   * `2022` `swift`
   * ☆`80`
-* [HexaCalc](https://github.com/AnthonyH93/HexaCalc) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30: Programmer's calculator
-  * [` App Store`](https://apps.apple.com/app/hexacalc/id1529225315) [`Screenshot 1`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveHex.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 2`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveBin.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 3`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveDec.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 4`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/DefaultSettings.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30
+* [HexaCalc](https://github.com/AnthonyH93/HexaCalc) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02: Programmer's calculator
+  * [` App Store`](https://apps.apple.com/app/hexacalc/id1529225315) [`Screenshot 1`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveHex.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02  [`Screenshot 2`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveBin.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02  [`Screenshot 3`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveDec.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02  [`Screenshot 4`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/DefaultSettings.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02
   * `2026` `swift` `core-data`
   * ☆`59`
 * [Tipulator](https://github.com/Sophiestication/Tipulator) ⭐ 47 | 🐛 0 | 🌐 Objective-C | 📅 2023-02-01
@@ -393,7 +393,7 @@ Jump to
   * [`Screenshot 1`](https://github.com/airbnb/HorizonCalendar/raw/master/Docs/Images/stay_search.png) ⭐ 3,169 | 🐛 65 | 🌐 Swift | 📅 2026-10-19
   * `2026` `swift`
   * ☆`3169`
-* [Clendar](https://github.com/vinhnx/Clendar) ⭐ 747 | 🐛 78 | 🌐 Swift | 📅 2026-11-17: Minimal calendar & widgets
+* [Clendar](https://github.com/vinhnx/Clendar) ⭐ 747 | 🐛 79 | 🌐 Swift | 📅 2026-12-02: Minimal calendar & widgets
   * <a href='https://user-images.githubusercontent.com/4723115/211681182-b43b1c2d-b754-4408-ae44-c94fbd83370c.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `iphone` `ipad`
   * ☆`747`
@@ -462,7 +462,7 @@ Jump to
 * [Apple Pay Cash Animation](https://github.com/jtrivedi/Apple-Cash-Animation) ⭐ 457 | 🐛 2 | 🌐 Swift | 📅 2022-04-12
   * `2022` `swift`
   * ☆`457`
-* [Flappy Fly-Bird](https://github.com/eleev/flappy-fly-bird) ⭐ 437 | 🐛 0 | 🌐 Swift | 📅 2023-05-07: A clone of Flappy Bird using SpriteKit and GameplayKit
+* [Flappy Fly-Bird](https://github.com/eleev/flappy-fly-bird) ⭐ 438 | 🐛 0 | 🌐 Swift | 📅 2023-05-07: A clone of Flappy Bird using SpriteKit and GameplayKit
   * <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-01.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-02.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-03.PNG'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-04.PNG'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-05.PNG'>`Screenshot 5`</a>
   * `2023` `swift` `spritekit` `gameplaykit`
   * ☆`437`
@@ -491,7 +491,7 @@ Jump to
   * <a href='https://raw.githubusercontent.com/PiXeL16/SnakeClassic/master/Art/SnakeWatch.png'>`Screenshot 1`</a>
   * `2023` `swift`
   * ☆`81`
-* [DesignRemakes](https://github.com/FloWritesCode/DesignRemakes) ⭐ 71 | 🐛 1 | 🌐 Swift | 📅 2023-05-08: Dribbble designs, speed-coded in SwiftUI
+* [DesignRemakes](https://github.com/FloWritesCode/DesignRemakes) ⭐ 72 | 🐛 1 | 🌐 Swift | 📅 2023-05-08: Dribbble designs, speed-coded in SwiftUI
   * `2023` `swift` `swiftui`
   * ☆`71`
 
@@ -499,19 +499,19 @@ Jump to
 
 [back to top](#readme)
 
-* [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) ⭐ 19,805 | 🐛 1,079 | 🌐 Haskell | 📅 2026-12-01: Privacy redefined (no user IDs)
+* [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) ⭐ 19,818 | 🐛 1,083 | 🌐 Haskell | 📅 2026-12-02: Privacy redefined (no user IDs)
   * [` App Store`](https://apps.apple.com/app/simplex-chat-secure-messenger/id1605771084) <a href='https://raw.githubusercontent.com/simplex-chat/.github/master/profile/images/app2.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`19803`
-* [Signal](https://github.com/signalapp/Signal-iOS) ⭐ 12,359 | 🐛 152 | 🌐 Swift | 📅 2026-11-25: Free, world-wide, private messaging & phone calls
+* [Signal](https://github.com/signalapp/Signal-iOS) ⭐ 12,362 | 🐛 153 | 🌐 Swift | 📅 2026-11-25: Free, world-wide, private messaging & phone calls
   * [` App Store`](https://apps.apple.com/app/id874139669) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/57/62/68/576268bf-3474-99e7-2621-adbf2438b3ce/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/b8/d3/7a/b8d37a2b-3ecc-8775-3ce1-534d0adc2904/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/11/82/fc/1182fc57-5a43-4403-1048-47735d0a75f7/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/65/78/39/6578398d-7204-d380-cf59-783acd3fa859/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc` `iphone` `carthage` `socketrocket` `purelayout` `openssl`
   * ☆`12355`
-* [Telegram](https://github.com/TelegramMessenger/Telegram-iOS) ⭐ 9,507 | 🐛 793 | 🌐 Swift | 📅 2026-11-06: Send messages with a focus on speed & security
+* [Telegram](https://github.com/TelegramMessenger/Telegram-iOS) ⭐ 9,521 | 🐛 788 | 🌐 Swift | 📅 2026-12-01: Send messages with a focus on speed & security
   * [` App Store`](https://apps.apple.com/app/telegram-messenger/id686449807) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/72/35/fb/7235fb9a-07fd-97f1-31f1-b4810f7cd1ca/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/a2/e3/b4/a2e3b456-fdbc-77e6-d3f4-21e3d5998a79/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/78/8d/f5/788df564-08d5-40fc-b18c-d153de535b35/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/89/cf/cd/89cfcd2f-98dd-cbc0-e730-c7cb1854928c/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/8e/6b/23/8e6b239b-28b1-bbe2-f89c-f9e6ea9969b1/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `swift` `c` `objc`
   * ☆`9503`
-* [Tutanota](https://github.com/tutao/tutanota) ⭐ 8,226 | 🐛 964 | 🌐 TypeScript | 📅 2026-11-30: End-to-end encrypted email
+* [Tutanota](https://github.com/tutao/tutanota) ⭐ 8,232 | 🐛 960 | 🌐 TypeScript | 📅 2026-12-02: End-to-end encrypted email
   * \<a href=[https://tutanota.com/>\`https://tutanota.com/\`](https://tutanota.com/>`https://tutanota.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id922429609) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/9e/10/b6/9e10b656-8e6e-b4b8-bdce-5f787f12d25e/mzl.utcbsrcn.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/40/cc/5f/40cc5f60-4d7a-cb19-ddb5-fb9e92de9205/mzl.xpwjvrke.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/a8/c5/a2/a8c5a2de-33fc-1fad-7f5d-3f1579bc3fc3/mzl.xvkhmgab.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/be/32/0a/be320a6b-a860-a359-5c33-38bba742aef1/mzl.vgjqcasc.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `javascript` `cordova` `iphone` `ipad`
@@ -520,7 +520,7 @@ Jump to
   * <a href='https://user-images.githubusercontent.com/4723115/183111668-70d3f114-bd84-4af7-9633-9e5fc09f1188.png'>`Screenshot 1`</a>
   * `2026` `swift` `graphql`
   * ☆`4763`
-* [FluffyChat](https://github.com/krille-chan/fluffychat) ⭐ 3,338 | 🐛 602 | 🌐 Dart | 📅 2026-11-30: Cute matrix messenger, easy to use but secure and decentralized
+* [FluffyChat](https://github.com/krille-chan/fluffychat) ⭐ 3,340 | 🐛 604 | 🌐 Dart | 📅 2026-12-02: Cute matrix messenger, easy to use but secure and decentralized
   * [` App Store`](https://apps.apple.com/app/fluffychat/id1551469600)
   * `2026` `flutter` `ipad`
   * ☆`3337`
@@ -528,7 +528,7 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/chatsecure-encrypted-messenger/id464200063) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/c8/50/45/c85045d1-e4c3-b45c-b807-88895baabea7/mzl.ifcxuteh.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/b2/76/4a/b2764a43-7234-d208-f390-2d7efd07b13d/mzl.efigjugg.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/b6/f1/8d/b6f18d6a-c361-bfda-9992-6bb0ddc7d9e3/mzl.yplvxiqv.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/49/af/7a/49af7a2a-6ed2-9f47-5511-92c8734a9c77/mzl.bdnewqrd.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2024` `objc` `xmpp`
   * ☆`3152`
-* [Mattermost](https://github.com/mattermost/mattermost-mobile) ⭐ 2,751 | 🐛 353 | 🌐 TypeScript | 📅 2026-11-30: Secure messaging platform for DevOps teams
+* [Mattermost](https://github.com/mattermost/mattermost-mobile) ⭐ 2,752 | 🐛 352 | 🌐 TypeScript | 📅 2026-12-02: Secure messaging platform for DevOps teams
   * [` App Store`](https://apps.apple.com/us/app/mattermost/id1257222717) <a href='https://user-images.githubusercontent.com/13119842/82450764-1c9e1b00-9a7b-11ea-83d2-b835bf51c727.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/13119842/82450847-38092600-9a7b-11ea-92a8-52cf92fb137b.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/13119842/82450869-3e979d80-9a7b-11ea-81ea-0780c7a612f7.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/13119842/82450896-47886f00-9a7b-11ea-92f4-da9e5553f469.png'>`Screenshot 4`</a>
   * `2026` `react-native`
   * ☆`2751`
@@ -537,7 +537,7 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/element/id1083446067) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/d61605e1-7fee-440d-be53-b96b9af0d03c)
   * `2026` `swift` `objc` `webrtc` `ipad` `cmark`
   * ☆`1842`
-* [ProtonMail](https://github.com/ProtonMail/ios-mail) ⭐ 1,631 | 🐛 78 | 🌐 Swift | 📅 2026-05-08: Encrypted Email
+* [ProtonMail](https://github.com/ProtonMail/ios-mail) ⭐ 1,632 | 🐛 78 | 🌐 Swift | 📅 2026-05-08: Encrypted Email
   * \<a href=[https://protonmail.com/>\`https://protonmail.com/\`](https://protonmail.com/>`https://protonmail.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id979659905) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/1d/c0/ba/1dc0bacb-bd7e-bfb3-4a14-ab9cdfd6336d/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/9c/e3/23/9ce32347-1f99-dfa0-2434-c032e6264eda/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/11/33/5c/11335cff-69e3-6a55-3248-ebe2e98c4e87/pr_source.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/bc/08/4b/bc084bb4-d8d1-26aa-606f-03de254a345d/pr_source.png/460x0w.png'>`Screenshot 4`</a>
   * `2026` `swift` `iphone` `ipad` `dompurify` `afnetworking` `flanimatedimage`
@@ -547,16 +547,16 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/zulip/id1203036395) <a href='https://zulip.com/static/images/app-screenshots/zulip-iphone-rough.png'>`Screenshot 1`</a>
   * `2026` `swift` `reactnative`
   * ☆`1348`
-* [Thunderbird Email](https://github.com/thunderbird/thunderbird-ios) ⭐ 1,321 | 🐛 132 | 🌐 Swift | 📅 2026-12-01
+* [Thunderbird Email](https://github.com/thunderbird/thunderbird-ios) ⭐ 1,324 | 🐛 135 | 🌐 Swift | 📅 2026-12-02
   * \<a href=[https://thunderbird.net/mobile/>\`https://thunderbird.net/mobile/\`](https://thunderbird.net/mobile/>`https://thunderbird.net/mobile/`)</a>
   * <a href='https://blog.thunderbird.net/files/2025/10/Mobile-Progress-Report_-September_October4.jpg'>`Screenshot 1`</a>
   * `2026` `swiftui`
   * ☆`1318`
-* [Chatwoot](https://github.com/chatwoot/chatwoot-mobile-app) ⭐ 1,103 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-30: Live chat for businesses
+* [Chatwoot](https://github.com/chatwoot/chatwoot-mobile-app) ⭐ 1,105 | 🐛 94 | 🌐 TypeScript | 📅 2026-12-02: Live chat for businesses
   * [` App Store`](https://apps.apple.com/app/id1495796682) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/ca04127b-5c28-419f-95cf-3b1d4816ad07)
   * `2026` `react-native`
   * ☆`1103`
-* [Element X](https://github.com/element-hq/element-x-ios) ⭐ 975 | 🐛 450 | 🌐 Swift | 📅 2026-12-01: Secure decentralised chat/VoIP, newer version of Element
+* [Element X](https://github.com/element-hq/element-x-ios) ⭐ 974 | 🐛 453 | 🌐 Swift | 📅 2026-12-02: Secure decentralised chat/VoIP, newer version of Element
   * \<a href=[https://element.io>\`https://element.io\`](https://element.io>`https://element.io`)</a>
   * [` App Store`](https://apps.apple.com/app/element-x-secure-chat-call/id1631335820) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/5a/ff/0c5affe2-b3f0-e83e-a095-1aa4a34ac2a3/d0306b7e-aa04-4ef2-b56b-d4a097ef1677_12.9-inch-6th-gen-1.png/626x0w.webp'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/80/33/93803343-c529-20f5-cf80-ffbd7cb937b3/106a3d55-876d-4fb4-a37b-2d82cd9a6340_12.9-inch-6th-gen-2.png/626x0w.webp'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/36/2b/2c362b4d-5cf0-3eb5-6756-5185fa747439/5a643efe-d553-43df-bd67-2daee496b467_12.9-inch-6th-gen-3.png/626x0w.webp'>`Screenshot 3`</a>
   * `2026` `swift` `iphone` `ipad` `matrix` `rust`
@@ -565,11 +565,11 @@ Jump to
   * <a href='https://raw.githubusercontent.com/dopebase/assets/refs/heads/main/apps/swift/swift-ios-chat-firebase-realtime/swift-ios-chat-firebase-realtime-app-chat-screen.png'>`Screenshot 1`</a>
   * `2025` `swift` `firebase` `firestore`
   * ☆`789`
-* [Monal](https://github.com/monal-im/Monal) ⭐ 692 | 🐛 102 | 🌐 Objective-C | 📅 2026-11-29: Connect to your chat server without having to give a third party access to your password or messages
+* [Monal](https://github.com/monal-im/Monal) ⭐ 692 | 🐛 100 | 🌐 Objective-C | 📅 2026-12-01: Connect to your chat server without having to give a third party access to your password or messages
   * [` App Store`](https://apps.apple.com/app/monal-free-xmpp-chat/id317711500) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/1d/cb/d3/1dcbd350-2399-537e-e224-c8b31450b836/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/bb/64/c2/bb64c2f9-15c9-efd3-06ab-0864d147cdce/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/1c/7b/a1/1c7ba16a-36fe-762d-31a0-3991fd1e7bcc/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objc` `xmpp`
   * ☆`692`
-* [Swiftgram](https://github.com/Swiftgram/Telegram-iOS) ⭐ 618 | 🐛 68 | 🌐 Swift | 📅 2026-11-12: Supercharged Telegram experience. Feature-rich, unlocked and secure fork with 50+ settings.
+* [Swiftgram](https://github.com/Swiftgram/Telegram-iOS) ⭐ 621 | 🐛 68 | 🌐 Swift | 📅 2026-11-12: Supercharged Telegram experience. Feature-rich, unlocked and secure fork with 50+ settings.
   * [` App Store`](https://apps.apple.com/app/id6471879502) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/f6/e6/2bf6e6f6-cf6c-7732-a16c-553da0f0ceb2/19196428-c297-4771-b0c9-a977a6271a85_1.png/460x998bb-60.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/b3/92/d3b392dc-5a28-1b8e-f132-a010b6289de1/8b573941-0a41-40f9-b72c-27d03bafa8c4_2.jpg/460x998bb-60.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/10/81/d11081df-c27f-7e3f-641e-f20ee4fba2f0/742216e5-1312-4da0-ada5-50f709410a96_5.png/460x998bb-60.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/62/88/a16288b8-a49d-f5b6-e39d-eb8033ba2d64/199ca24d-ce35-4b33-b8cd-fca59124556f_4.jpg/460x998bb-60.jpg'>`Screenshot 4`</a>
   * `2026` `swift` `c` `objc`
   * ☆`618`
@@ -577,15 +577,15 @@ Jump to
   * <a href='https://niochat.github.io/screenshots.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`556`
-* [deltachat](https://github.com/deltachat/deltachat-ios) ⭐ 465 | 🐛 65 | 🌐 Swift | 📅 2026-11-30: Email-based instant messaging
-  * [` App Store`](https://apps.apple.com/app/delta-chat/id1459523234) [`Screenshot 1`](https://github.com/deltachat/deltachat-ios/blob/master/docs/images/screenshot_chat_list.png?raw=true) ⭐ 465 | 🐛 65 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 2`](https://github.com/deltachat/deltachat-ios/blob/master/docs/images/screenshot_chat_view.png?raw=true) ⭐ 465 | 🐛 65 | 🌐 Swift | 📅 2026-11-30
+* [deltachat](https://github.com/deltachat/deltachat-ios) ⭐ 466 | 🐛 65 | 🌐 Swift | 📅 2026-11-30: Email-based instant messaging
+  * [` App Store`](https://apps.apple.com/app/delta-chat/id1459523234) [`Screenshot 1`](https://github.com/deltachat/deltachat-ios/blob/master/docs/images/screenshot_chat_list.png?raw=true) ⭐ 466 | 🐛 65 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 2`](https://github.com/deltachat/deltachat-ios/blob/master/docs/images/screenshot_chat_view.png?raw=true) ⭐ 466 | 🐛 65 | 🌐 Swift | 📅 2026-11-30
   * `2026` `swift` `ipad`
   * ☆`465`
 * [Threema](https://github.com/threema-ch/threema-ios) ⭐ 421 | 🐛 1 | 🌐 Swift | 📅 2026-11-30: Secure, Anonymous and Private Messenger
   * [` App Store`](https://apps.apple.com/app/id578665578) <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/6e/0c/05/6e0c054b-24d1-3796-4006-bd5078511a80/aaea1545-ccaf-42d3-8d9a-d3ef27417fa1_iphon65_4.6-en_us-01-promo.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/ee/f1/59/eef15998-8309-3e8b-b047-a8614645e30f/87522c7d-2998-41e2-882e-ea3f636ded44_iphon65_4.6-en_us-02-promo.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/2b/7b/87/2b7b8738-4ce9-dddf-24ff-73c9949e530e/ca775975-4ea7-4aa9-bf12-e5e012b53f72_iphon65_4.6-en_us-03-promo.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/6d/98/75/6d98752c-9602-a893-ec7b-03a9f93f9985/69f7a9d4-0416-4d4c-9bad-d3de10d9da31_iphon65_4.6-en_us-04-promo.png/460x0w.png'>`Screenshot 4`</a>
   * `2026` `swift` `objc`
   * ☆`421`
-* [Apple Intelligence Chat](https://github.com/PallavAg/Apple-Intelligence-Chat) ⭐ 408 | 🐛 4 | 🌐 Swift | 📅 2025-06-11: Chat with Apple Intelligence using the new Foundation Models Framework and Liquid Glass UI
+* [Apple Intelligence Chat](https://github.com/PallavAg/Apple-Intelligence-Chat) ⭐ 409 | 🐛 4 | 🌐 Swift | 📅 2025-06-11: Chat with Apple Intelligence using the new Foundation Models Framework and Liquid Glass UI
   * [`Screenshot 1`](https://github.com/user-attachments/assets/6305de96-2c6a-4eaa-99ff-a923ad6be368)
   * `2025` `swiftui` `ios26`
   * ☆`407`
@@ -609,12 +609,12 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/mumble/id443472808) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/71/36/95/7136953f-7ffc-05fa-0df7-78cc7ec4b06b/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/67/56/94/67569407-e82a-6d28-80e6-c59845726c81/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/9f/34/7b/9f347b9a-15f9-bd4f-f020-02f633967c9f/pr_source.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple128/v4/16/e3/cc/16e3cc1a-e13a-d7f1-cf4a-f3a658828d10/pr_source.png/460x0w.png'>`Screenshot 4`</a>
   * `2026` `objc` `fmdb`
   * ☆`229`
-* [Wire](https://github.com/wireapp/wire-ios) ⭐ 168 | 🐛 49 | 🌐 Swift | 📅 2026-11-30: Modern, private communications with crystal clear voice, video, group chats - always encrypted
+* [Wire](https://github.com/wireapp/wire-ios) ⭐ 169 | 🐛 42 | 🌐 Swift | 📅 2026-12-02: Modern, private communications with crystal clear voice, video, group chats - always encrypted
   * [` App Store`](https://apps.apple.com/app/wire/id930944768) <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*CEtofzY1rIOKuGT7JO3VkA.png'>`Screenshot 1`</a>
   * `2026` `swift` `carthage` `afnetworking` `purelayout`
   * ☆`168`
-* [BetterBlue](https://github.com/schmidtwmark/BetterBlue) ⭐ 149 | 🐛 11 | 🌐 Swift | 📅 2026-11-24: Seamlessly connect and control your Hyundai or Kia vehicles
-  * [`Screenshot 1`](https://github.com/schmidtwmark/BetterBlue/blob/main/betterblue-app.png?raw=true) ⭐ 149 | 🐛 11 | 🌐 Swift | 📅 2026-11-24
+* [BetterBlue](https://github.com/schmidtwmark/BetterBlue) ⭐ 150 | 🐛 11 | 🌐 Swift | 📅 2026-11-24: Seamlessly connect and control your Hyundai or Kia vehicles
+  * [`Screenshot 1`](https://github.com/schmidtwmark/BetterBlue/blob/main/betterblue-app.png?raw=true) ⭐ 150 | 🐛 11 | 🌐 Swift | 📅 2026-11-24
   * \<a href=[https://markschmidt.io/betterblue>\`https://markschmidt.io/betterblue\`](https://markschmidt.io/betterblue>`https://markschmidt.io/betterblue`)</a>
   * `2026` `swiftui`
   * ☆`148`
@@ -656,25 +656,25 @@ Jump to
 
 [back to top](#readme)
 
-* [Expo Client](https://github.com/expo/expo) ⭐ 53,891 | 🐛 1,067 | 🌐 TypeScript | 📅 2026-12-01: Developer tool for creating experiences with interactive gestures & graphics
+* [Expo Client](https://github.com/expo/expo) ⭐ 53,934 | 🐛 999 | 🌐 TypeScript | 📅 2026-12-02: Developer tool for creating experiences with interactive gestures & graphics
   * \<a href=[https://expo.io/>\`https://expo.io/\`](https://expo.io/>`https://expo.io/`)</a>
   * [` App Store`](https://apps.apple.com/app/expo-client/id982107779) <a href='https://a4.mzstatic.com/us/r30/Purple111/v4/42/1e/6e/421e6e4d-2524-5e1a-93aa-b8159d48a8fa/screen696x696.jpeg'>`Screenshot 1`</a>
   * `2026` `react-native` `javascript`
   * ☆`53873`
-* [UTM](https://github.com/utmapp/UTM) ⭐ 37,133 | 🐛 1,040 | 🌐 Swift | 📅 2026-11-18: Virtual machines
+* [UTM](https://github.com/utmapp/UTM) ⭐ 37,155 | 🐛 1,040 | 🌐 Swift | 📅 2026-11-18: Virtual machines
   * <a href='https://raw.githubusercontent.com/utmapp/UTM/main/screen.png'>`Screenshot 1`</a>
   * `2026` `objc`
   * ☆`37127`
-* [iSH](https://github.com/ish-app/ish) ⭐ 20,817 | 🐛 657 | 🌐 C | 📅 2026-11-07: Linux shell
+* [iSH](https://github.com/ish-app/ish) ⭐ 20,826 | 🐛 657 | 🌐 C | 📅 2026-11-07: Linux shell
   * \<a href=[https://ish.app>\`https://ish.app\`](https://ish.app>`https://ish.app`)</a>
   * [` App Store`](https://apps.apple.com/app/ish-shell/id1436902243) <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/E0617EC4-E004-4DD0-B642-52BA4A189468.jpeg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/13DA476F-FF82-45F9-8820-710D34711ADC.jpeg'>`Screenshot 2`</a>
   * `2026` `c` `obj-c`
   * ☆`20815`
-* [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator/tree/main/packages/mobile) ⭐ 15,335 | 🐛 1,019 | 🌐 TypeScript | 📅 2026-12-01: Companion app for the Orchestrator desktop workspace: see what each coding agent is doing, answer agents that are blocked and keep work moving from your phone
+* [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator/tree/main/packages/mobile) ⭐ 15,385 | 🐛 1,020 | 🌐 TypeScript | 📅 2026-12-02: Companion app for the Orchestrator desktop workspace: see what each coding agent is doing, answer agents that are blocked and keep work moving from your phone
   * \<a href=[https://orchestrator.inc>\`https://orchestrator.inc\`](https://orchestrator.inc>`https://orchestrator.inc`)</a>
   * [` App Store`](https://apps.apple.com/app/id6792552173) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0f/f2/190ff2b0-df38-44c3-80a6-dccac515e4d2/01-hero.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/48/9b/30489bec-43ca-31d6-3ec5-2bb810d0176c/02-two-devices.png/320x480bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/a6/89/9ba689c1-0273-4868-c29b-6d7bca13354e/03-device-top.png/320x480bb.jpg'>`Screenshot 3`</a>
   * `react-native` `expo` `typescript`
-* [Bark](https://github.com/Finb/Bark) ⭐ 9,657 | 🐛 9 | 🌐 Swift | 📅 2026-11-13: Send custom push notifications by calling an HTTP API
+* [Bark](https://github.com/Finb/Bark) ⭐ 9,675 | 🐛 6 | 🌐 Swift | 📅 2026-12-02: Send custom push notifications by calling an HTTP API
   * \<a href=[https://bark.day.app/>\`https://bark.day.app/\`](https://bark.day.app/>`https://bark.day.app/`)</a>
   * [` App Store`](https://apps.apple.com/app/bark-custom-notifications/id1403753865) [`Screenshot 1`](https://github.com/user-attachments/assets/0425d8ed-0c2a-49ea-92f8-b5062c91e411)
   * `2026` `swift`
@@ -683,16 +683,16 @@ Jump to
   * [`Screenshot 1`](https://github.com/noodlewerk/NWPusher/raw/master/Docs/osx2.png) ⭐ 6,288 | 🐛 28 | 🌐 Objective-C | 📅 2021-03-30  [`Screenshot 2`](https://github.com/noodlewerk/NWPusher/raw/master/Docs/ios.png) ⭐ 6,288 | 🐛 28 | 🌐 Objective-C | 📅 2021-03-30
   * `2021` `objc` `apns`
   * ☆`6289`
-* [Enchanted](https://github.com/gluonfield/enchanted) ⭐ 6,027 | 🐛 113 | 🌐 Swift | 📅 2026-07-07: Developer tool for LLMs
+* [Enchanted](https://github.com/gluonfield/enchanted) ⭐ 6,028 | 🐛 113 | 🌐 Swift | 📅 2026-07-07: Developer tool for LLMs
   * [` App Store`](https://apps.apple.com/app/enchanted-llm/id6474268307) [`Screenshot 1`](https://github.com/user-attachments/assets/7dade8ec-e94d-4936-9237-f2f2bc1533f2)
   * `2026` `swift`
   * ☆`6027`
-* [Handsy AI (ESP32 iPhone Agent)](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐ 5,689 | 🐛 21 | 🌐 Swift | 📅 2026-11-30: Lets an AI agent operate a real iPhone through a $7 XIAO ESP32-S3 board (AirPlay mirroring for eyes, USB HID mouse and keyboard for hands), no jailbreak
+* [Handsy AI (ESP32 iPhone Agent)](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐ 5,793 | 🐛 21 | 🌐 Swift | 📅 2026-12-02: Lets an AI agent operate a real iPhone through a $7 XIAO ESP32-S3 board (AirPlay mirroring for eyes, USB HID mouse and keyboard for hands), no jailbreak
   * \<a href=[https://handsy.tech>\`https://handsy.tech\`](https://handsy.tech>`https://handsy.tech`)</a>
   * <a href='https://media.handsy.tech/press/real-photo.jpg'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `ai` `esp32`
   * ☆`5587`
-* [Feather](https://github.com/claration/Feather) ⭐ 5,263 | 🐛 37 | 🌐 Swift | 📅 2026-11-26: On-device application manager/installer, uses certificates part of the Apple Developer Program
+* [Feather](https://github.com/claration/Feather) ⭐ 5,272 | 🐛 37 | 🌐 Swift | 📅 2026-11-26: On-device application manager/installer, uses certificates part of the Apple Developer Program
   * <a href='https://raw.githubusercontent.com/khcrysalis/Feather/69bf3146b651b2bf123af6ad92c01f19f0118901/Images/Image-dark.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`5253`
@@ -701,20 +701,20 @@ Jump to
   * \<a href=[https://jasonette.com/>\`https://jasonette.com/\`](https://jasonette.com/>`https://jasonette.com/`)</a>
   * `2022` `json` `javascript`
   * ☆`5220`
-* [Codync](https://github.com/leepokai/Codync) ⭐ 2,569 | 🐛 191 | 🌐 Rust | 📅 2026-11-30: Message the coding agents on your computer (Claude Code, Codex, Gemini and more) as persistent bots, with approvals, push notifications, remote screen and voice calls
+* [Codync](https://github.com/leepokai/Codync) ⭐ 2,581 | 🐛 199 | 🌐 Rust | 📅 2026-12-02: Message the coding agents on your computer (Claude Code, Codex, Gemini and more) as persistent bots, with approvals, push notifications, remote screen and voice calls
   * \<a href=[https://www.codync.dev>\`https://www.codync.dev\`](https://www.codync.dev>`https://www.codync.dev`)</a>
   * [` App Store`](https://apps.apple.com/app/codync/id6760984418) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/92/a2/4092a244-6d5f-52f2-f161-98f5a0c41fdd/01-hero.png/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/42/b6/5e42b681-fc15-2d72-a2df-2f16a9dac4fd/02-device-top.png/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/d6/55/3cd655cd-aad7-e5b9-4c0b-fe8907c70b5b/03-device-bottom.png/392x696bb.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui`
   * ☆`2539`
+* [Happier](https://github.com/happier-dev/happier) ⭐ 2,356 | 🐛 340 | 🌐 TypeScript | 📅 2026-12-02: Open-source, end-to-end encrypted, cross-device app to orchestrate Claude Code, Codex and other coding agents on your own machines
+  * [` App Store`](https://apps.apple.com/app/happier-claude-codex-opencode/id6758554297) <a href='https://raw.githubusercontent.com/happier-dev/happier/main/.github/screenshots/session.png'>`Screenshot 1`</a>
+  * `2026` `react-native` `expo`
+  * ☆`2323`
 * [Unwrap](https://github.com/twostraws/Unwrap) ⭐ 2,344 | 🐛 23 | 🌐 Swift | 📅 2026-11-27: Learn Swift interactively on your iPhone <https://www.hackingwithswift.com>
   * \<a href=[https://www.hackingwithswift.com/>\`https://www.hackingwithswift.com/\`](https://www.hackingwithswift.com/>`https://www.hackingwithswift.com/`)</a>
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/5ab2e9bd-d8a9-4a67-a73c-289009a86244)
   * `2026` `swift`
   * ☆`2344`
-* [Happier](https://github.com/happier-dev/happier) ⭐ 2,332 | 🐛 342 | 🌐 TypeScript | 📅 2026-12-01: Open-source, end-to-end encrypted, cross-device app to orchestrate Claude Code, Codex and other coding agents on your own machines
-  * [` App Store`](https://apps.apple.com/app/happier-claude-codex-opencode/id6758554297) <a href='https://raw.githubusercontent.com/happier-dev/happier/main/.github/screenshots/session.png'>`Screenshot 1`</a>
-  * `2026` `react-native` `expo`
-  * ☆`2323`
 * [Foundation Models Framework Example](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) ⭐ 1,193 | 🐛 0 | 🌐 Swift | 📅 2026-11-28
   * `2026` `ios26` `xcode27`
   * ☆`1193`
@@ -750,7 +750,7 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/apple-store/id1100539810) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple118/v4/eb/03/2e/eb032e7d-9b04-0cea-89af-41478761d5b0/pr_source.png/316x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/de/e0/70/dee07035-182f-b5e1-9e48-38c5660dd760/pr_source.png/316x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple118/v4/fe/8d/03/fe8d03fd-bdc7-dca5-ddd1-57de854e716e/pr_source.png/316x0w.jpg'>`Screenshot 3`</a>
   * `2026` `c` `objc` `c++`
   * ☆`200`
-* [Beszel Companion](https://github.com/Loriage/Beszel-Swift-App) ⭐ 175 | 🐛 5 | 🌐 Swift | 📅 2026-11-10: A native companion for monitoring Beszel servers and containers, with widgets, alerts and multi-hub support.
+* [Beszel Companion](https://github.com/Loriage/Beszel-Swift-App) ⭐ 176 | 🐛 5 | 🌐 Swift | 📅 2026-11-10: A native companion for monitoring Beszel servers and containers, with widgets, alerts and multi-hub support.
   * \<a href=[https://beszel.nohit.dev>\`https://beszel.nohit.dev\`](https://beszel.nohit.dev>`https://beszel.nohit.dev`)</a>
   * [` App Store`](https://apps.apple.com/us/app/beszel/id6747600765) <a href='https://raw.githubusercontent.com/Loriage/Beszel-Swift-App/main/screenshots/home.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Loriage/Beszel-Swift-App/main/screenshots/system.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Loriage/Beszel-Swift-App/main/screenshots/containers.jpg'>`Screenshot 3`</a>
   * `2026` `swift`
@@ -775,7 +775,7 @@ Jump to
 * [TLDR Man Page](https://github.com/freesuraj/TLDR) ⭐ 79 | 🐛 2 | 🌐 Swift | 📅 2025-02-12: Reference dictionary for computer manual commands, but in tl;dr (too long; didn't read) mode
   * `2025` `swift`
   * ☆`79`
-* [Verceltics](https://github.com/apoorvdarshan/verceltics) ⭐ 45 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-30: Manage hosting, domains, DNS, deployments, web analytics and uptime across 27 services including Vercel, Cloudflare and Netlify
+* [Verceltics](https://github.com/apoorvdarshan/verceltics) ⭐ 45 | 🐛 9 | 🌐 Kotlin | 📅 2026-12-01: Manage hosting, domains, DNS, deployments, web analytics and uptime across 27 services including Vercel, Cloudflare and Netlify
   * \<a href=[https://verceltics.com>\`https://verceltics.com\`](https://verceltics.com>`https://verceltics.com`)</a>
   * [` App Store`](https://apps.apple.com/app/id6761645656) <a href='https://raw.githubusercontent.com/apoorvdarshan/verceltics/main/docs/screenshots/ios/hosting.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/apoorvdarshan/verceltics/main/docs/screenshots/ios/registrars.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/apoorvdarshan/verceltics/main/docs/screenshots/ios/sites.png'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `ipad`
@@ -798,9 +798,15 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/symbolgrid/id1640916135)
   * `2025` `swift` `macos` `visionos`
   * ☆`7`
+* [StackConnect](https://github.com/r1b2ns/stack-connect) ⭐ 3 | 🐛 16 | 🌐 Swift | 📅 2026-12-01: Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between
+  * [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a>
+  * `swift` `swiftui` `swiftdata` `rust` `ipad`
 * [DevHardware](https://github.com/emlavankhoahienma-hue/DevHardware) ⭐ 2 | 🐛 0 | 🌐 Swift | 📅 2026-10-24: Real-time hardware, Mach memory, thermal state, Metal GPU, and network interface inspector for developers
   * `2026` `swift` `swiftui`
   * ☆`2`
+* [Antenna](https://github.com/munggo/antenna) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01: Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server
+  * <a href='https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-chat-en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-terminal-en.png'>`Screenshot 2`</a>
+  * `swift` `swiftui` `ai` `claude-code`
 * [OC Pass](https://github.com/poly39-xoio/oc-pass-ios) ⭐ 0 | 🐛 0 | 🌐 Swift | 📅 2026-11-22: Self-hosted OpenClaw assistant: pair once, then chat, send files and use voice input while the gateway stays on localhost
   * \<a href=[https://apps.apple.com/app/id6825438357>\`https://apps.apple.com/app/id6825438357\`](https://apps.apple.com/app/id6825438357>`https://apps.apple.com/app/id6825438357`)</a>
   * [` App Store`](https://apps.apple.com/app/id6825438357) <a href='https://is1-ssl.mzstatic.com/image/thumb/5xSYFLWfjJgbgD16RY9s5w/900x1600bb.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/EFtXNEkI9h1MXUzeYvRxzQ/900x1600bb.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/O3dVyh_Lpp2DMA1kLzT9Bw/900x1600bb.png'>`Screenshot 3`</a>
@@ -818,7 +824,7 @@ Jump to
 
 [back to top](#readme)
 
-* [iGit](https://github.com/git-up/GitUp) ⭐ 12,176 | 🐛 369 | 🌐 Objective-C | 📅 2026-10-08: Uses GitUpKit to clone a GitHub repo and perform a commit
+* [iGit](https://github.com/git-up/GitUp) ⭐ 12,183 | 🐛 369 | 🌐 Objective-C | 📅 2026-10-08: Uses GitUpKit to clone a GitHub repo and perform a commit
   * `2026` `objc`
   * ☆`12176`
 * [GitPoint](https://github.com/gitpoint/git-point) ⭐ 4,775 | 🐛 135 | 🌐 JavaScript | 📅 2024-06-24: GitHub app with a minimal & beautiful UI
@@ -853,7 +859,7 @@ Jump to
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/89053471-20aa-4ab7-ab5a-ecf34c372093)
   * `2024` `swift` `swiftui` `asyncswift`
   * ☆`154`
-* [ZLGithubClient](https://github.com/ExistOrLive/GithubClient) ⭐ 144 | 🐛 28 | 🌐 Swift | 📅 2025-06-22: Browse GitHub using its REST V3 / GraphQL V4 API
+* [ZLGithubClient](https://github.com/ExistOrLive/GithubClient) ⭐ 145 | 🐛 28 | 🌐 Swift | 📅 2025-06-22: Browse GitHub using its REST V3 / GraphQL V4 API
   * [` App Store`](https://apps.apple.com/app/gorillas/id1498787032) <a href='https://user-images.githubusercontent.com/4723115/147950657-336bb67e-bdd3-4320-a8cf-a1963e2a9f7b.JPG'>`Screenshot 1`</a>
   * `2025` `swift`
   * ☆`145`
@@ -870,15 +876,15 @@ Jump to
 
 [back to top](#readme)
 
-* [Blink](https://github.com/blinksh/blink) ⭐ 7,030 | 🐛 369 | 🌐 Swift | 📅 2026-11-09: Mobile shell terminal based on Mosh
+* [Blink](https://github.com/blinksh/blink) ⭐ 7,033 | 🐛 369 | 🌐 Swift | 📅 2026-11-09: Mobile shell terminal based on Mosh
   * [` App Store`](https://apps.apple.com/app/blink-shell-build-code/id1594898306) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/e1/44/bf/e144bfb0-5397-6e9f-7e94-e7303af10e93/pr_source.png/626x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/b8/a3/3f/b8a33f92-cf60-03ec-a8c2-ff3cdc222f80/pr_source.png/626x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/ff/f2/76/fff276ed-0b17-ad45-deee-6fa4be6d3024/pr_source.png/626x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/95/f5/ec/95f5ec0b-8675-a452-de97-7d6f43a4e9ca/pr_source.png/626x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc` `uickeychainstore` `passcodelock`
   * ☆`7031`
-* [a-shell](https://github.com/holzschu/a-shell) ⭐ 4,053 | 🐛 664 | 🌐 Perl | 📅 2026-11-29: Mobile shell terminal based on Mosh
+* [a-shell](https://github.com/holzschu/a-shell) ⭐ 4,055 | 🐛 679 | 🌐 Perl | 📅 2026-11-29: Mobile shell terminal based on Mosh
   * [` App Store`](https://apps.apple.com/app/a-shell/id1473805438) <a href='https://holzschu.github.io/a-Shell_iOS/assets/screenshot/nslookup.png'>`Screenshot 1`</a>
   * `2026` `vim script` `c++` `c`
   * ☆`4052`
-* [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) ⭐ 1,777 | 🐛 89 | 🌐 Swift | 📅 2026-12-01: VT100/Xterm Terminal emulator
+* [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) ⭐ 1,779 | 🐛 89 | 🌐 Swift | 📅 2026-12-01: VT100/Xterm Terminal emulator
   * <a href='https://user-images.githubusercontent.com/36863/80056069-54a05580-84f1-11ea-8597-5a227c9c64a7.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`1776`
@@ -886,12 +892,12 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/libterm/id1380911705) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/ea79adef-7060-4696-998b-fd147b103083)
   * `2024` `swift` `ipad`
   * ☆`689`
-* [Termphin](https://github.com/Termphin/Termphin) ⭐ 20 | 🐛 2 | 🌐 Dart | 📅 2026-11-30: SSH client with sessions that survive a locked phone, lost signal or network switch, plus SFTP, port forwarding and snippets
+* [Termphin](https://github.com/Termphin/Termphin) ⭐ 20 | 🐛 3 | 🌐 Dart | 📅 2026-12-01: SSH client with sessions that survive a locked phone, lost signal or network switch, plus SFTP, port forwarding and snippets
   * \<a href=[https://termphin.dev>\`https://termphin.dev\`](https://termphin.dev>`https://termphin.dev`)</a>
   * [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-pixel.webp'>`Screenshot 1`</a>
   * `2026` `flutter` `dart` `ssh` `sftp`
   * ☆`19`
-* [Detour SSH](https://github.com/INotSleep/Detour) ⭐ 16 | 🐛 8 | 🌐 Rust | 📅 2026-11-29: SSH client with a terminal key bar, files over SFTP, keys, snippets and Face ID, synced end-to-end encrypted with Detour on Windows, macOS and Linux and shared with a team through a Git repository or a OneDrive, Google Drive or Dropbox folder
+* [Detour SSH](https://github.com/INotSleep/Detour) ⭐ 17 | 🐛 8 | 🌐 Rust | 📅 2026-12-02: SSH client with a terminal key bar, files over SFTP, keys, snippets and Face ID, synced end-to-end encrypted with Detour on Windows, macOS and Linux and shared with a team through a Git repository or a OneDrive, Google Drive or Dropbox folder
   * \<a href=[https://inotsleep.com/projects/detour>\`https://inotsleep.com/projects/detour\`](https://inotsleep.com/projects/detour>`https://inotsleep.com/projects/detour`)</a>
   * [` App Store`](https://apps.apple.com/app/id6836001774) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/33/7e/3b337e7b-a191-86f4-a9cf-1dd1d37335e4/iphone-1-hosts.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/6f/c6/9d6fc646-f23f-0e98-0820-cba8488a3e36/iphone-2-terminal.png/320x480bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/a1/ab/f8a1ab2b-42f6-6fcf-e0f0-3adba29e9f82/iphone-3-files.png/320x480bb.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `rust` `ssh` `sftp`
@@ -901,11 +907,11 @@ Jump to
 
 [back to top](#readme)
 
-* [Ice Cubes](https://github.com/Dimillian/IceCubesApp) ⭐ 7,112 | 🐛 615 | 🌐 Swift | 📅 2026-10-13
+* [Ice Cubes](https://github.com/Dimillian/IceCubesApp) ⭐ 7,114 | 🐛 614 | 🌐 Swift | 📅 2026-10-13
   * <a href='https://raw.githubusercontent.com/Dimillian/IceCubesApp/main/Images/promo.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`7109`
-* [Sill](https://github.com/Saffsanity/sill) ⭐ 5,220 | 🐛 208 | 🌐 Swift | 📅 2026-11-30: Shows any window from your Mac on your iPhone or iPad and lets you use it with touch, Apple Pencil, a trackpad and keys
+* [Sill](https://github.com/Saffsanity/sill) ⭐ 5,247 | 🐛 210 | 🌐 Swift | 📅 2026-11-30: Shows any window from your Mac on your iPhone or iPad and lets you use it with touch, Apple Pencil, a trackpad and keys
   * \<a href=[https://getsill.app>\`https://getsill.app\`](https://getsill.app>`https://getsill.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6816359860) <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg'>`Screenshot 5`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg'>`Screenshot 6`</a>
   * `2026` `swift` `swiftui` `ipad` `macos`
@@ -938,7 +944,7 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/stepik-best-online-courses/id1064581926) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/6bbc0c9b-3c2c-4f2a-b8c6-10805eefd664)
   * `2025` `swift` `ipad` `alamofire` `swiftyjson` `sdwebimage` `devicekit` `promisekit` `swiftlint`
   * ☆`170`
-* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 118 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
+* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 119 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
   * [` App Store`](https://apps.apple.com/app/id1536864924) <a href='https://user-images.githubusercontent.com/14237/96915139-c171b980-145a-11eb-8ff5-191c6cba9f66.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14237/96915188-cdf61200-145a-11eb-99b8-d5ee109c2b5c.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14237/96915181-ccc4e500-145a-11eb-8627-781621ffc87a.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/14237/96915186-cd5d7b80-145a-11eb-9be7-a233ce575081.png'>`Screenshot 4`</a>
   * `2026`
   * ☆`118`
@@ -1016,7 +1022,7 @@ Jump to
   * \<a href=[https://bgtrainer.korchasa.dev/>\`https://bgtrainer.korchasa.dev/\`](https://bgtrainer.korchasa.dev/>`https://bgtrainer.korchasa.dev/`)</a>
   * [` App Store`](https://apps.apple.com/app/id6766068069) <a href='https://bgtrainer.korchasa.dev/assets/app-lessons.png'>`Screenshot 1`</a>
   * `2026`
-* [Brass Pawn](https://github.com/minchopm/chess-trainer) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30: Offline chess tactics, positional judgement, and endgame trainer powered by Stockfish 18 and Reckless.
+* [Brass Pawn](https://github.com/minchopm/chess-trainer) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02: Offline chess tactics, positional judgement, and endgame trainer powered by Stockfish 18 and Reckless.
   * \<a href=[https://brasspawn.com>\`https://brasspawn.com\`](https://brasspawn.com>`https://brasspawn.com`)</a>
   * [` App Store`](https://apps.apple.com/us/app/brass-pawn-chess-trainer/id6803566012)
   * `2026` `swift` `ipad`
@@ -1025,24 +1031,24 @@ Jump to
 
 [back to top](#readme)
 
-* [iSH](https://github.com/ish-app/ish) ⭐ 20,817 | 🐛 657 | 🌐 C | 📅 2026-11-07: Linux shell
+* [iSH](https://github.com/ish-app/ish) ⭐ 20,826 | 🐛 657 | 🌐 C | 📅 2026-11-07: Linux shell
   * \<a href=[https://ish.app>\`https://ish.app\`](https://ish.app>`https://ish.app`)</a>
   * [` App Store`](https://apps.apple.com/app/ish-shell/id1436902243) <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/E0617EC4-E004-4DD0-B642-52BA4A189468.jpeg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/13DA476F-FF82-45F9-8820-710D34711ADC.jpeg'>`Screenshot 2`</a>
   * `2026` `c` `obj-c`
   * ☆`20815`
-* [PPSSPP](https://github.com/hrydgard/ppsspp) ⭐ 15,030 | 🐛 741 | 🌐 C++ | 📅 2026-11-30: PSP emulator
+* [PPSSPP](https://github.com/hrydgard/ppsspp) ⭐ 15,031 | 🐛 745 | 🌐 C++ | 📅 2026-12-02: PSP emulator
   * [` App Store`](https://apps.apple.com/app/ppsspp-psp-emulator/id6496972903)
   * `2026` `c++`
   * ☆`15019`
-* [RetroArch](https://github.com/libretro/RetroArch) ⭐ 14,750 | 🐛 2,966 | 🌐 C | 📅 2026-12-01: Comprehensive emulator frontend with support for NES, SNES, Gameboy, Sega Master System, Genesis, Playstation, N64, Atari Lynx & more
+* [RetroArch](https://github.com/libretro/RetroArch) ⭐ 14,763 | 🐛 2,973 | 🌐 C | 📅 2026-12-02: Comprehensive emulator frontend with support for NES, SNES, Gameboy, Sega Master System, Genesis, Playstation, N64, Atari Lynx & more
   * [` App Store`](https://apps.apple.com/app/retroarch/id6499539433) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/76548a8f-626c-4cc9-93f1-962782a177b1)
   * `2026` `c`
   * ☆`14744`
-* [Provenance](https://github.com/Provenance-Emu/Provenance) ⭐ 6,428 | 🐛 231 | 🌐 C++ | 📅 2026-12-01: Emulators frontend for Sega Genesis, SNES, NES, GB/GBC & more
+* [Provenance](https://github.com/Provenance-Emu/Provenance) ⭐ 6,429 | 🐛 217 | 🌐 C++ | 📅 2026-12-02: Emulators frontend for Sega Genesis, SNES, NES, GB/GBC & more
   * <a href='https://user-images.githubusercontent.com/4723115/132869460-db573d22-8474-47bb-9c31-db727821b879.png'>`Screenshot 1`</a>
   * `2026` `realm`
   * ☆`6428`
-* [Delta](https://github.com/rileytestut/Delta) ⭐ 6,284 | 🐛 382 | 🌐 Swift | 📅 2026-10-24: Video game emulator for non-jailbroken devices (successor to GBA4iOS)
+* [Delta](https://github.com/rileytestut/Delta) ⭐ 6,289 | 🐛 382 | 🌐 Swift | 📅 2026-10-24: Video game emulator for non-jailbroken devices (successor to GBA4iOS)
   * [` App Store`](https://apps.apple.com/app/delta-game-emulator/id1048524688) <a href='https://user-images.githubusercontent.com/705880/115471008-203aa480-a1ec-11eb-8aba-237a46799543.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`6282`
@@ -1100,7 +1106,7 @@ Jump to
   * [` App Store`](https://apps.apple.com/app/id1531546573) <a href='https://raw.githubusercontent.com/wiki/chanify/chanify/images/preview.png'>`Screenshot 1`</a>
   * `2026` `objc`
   * ☆`230`
-* [SimpleLogin](https://github.com/simple-login/Simple-Login-iOS) ⭐ 183 | 🐛 6 | 🌐 Swift | 📅 2026-11-23: Protect your email with aliases and more. Its Share Extension helps you create aliases on the fly without leaving your favorite browser
+* [SimpleLogin](https://github.com/simple-login/Simple-Login-iOS) ⭐ 184 | 🐛 6 | 🌐 Swift | 📅 2026-11-23: Protect your email with aliases and more. Its Share Extension helps you create aliases on the fly without leaving your favorite browser
   * \<a href=[https://simplelogin.io/>\`https://simplelogin.io/\`](https://simplelogin.io/>`https://simplelogin.io/`)</a>
   * [` App Store`](https://apps.apple.com/app/simplelogin-anti-spam/id1494359858) <a href='https://raw.githubusercontent.com/ntnhon/TarotCodexPublicImages/master/SL/1.png'>`Screenshot 1`</a>
   * `2026` `swift`
@@ -1119,15 +1125,15 @@ Jump to
 
 [back to top](#readme)
 
-* [Hush](https://github.com/oblador/hush) ⭐ 3,734 | 🐛 149 | 🌐 Swift | 📅 2026-07-26: Noiseless browsing
+* [Hush](https://github.com/oblador/hush) ⭐ 3,735 | 🐛 149 | 🌐 Swift | 📅 2026-07-26: Noiseless browsing
   * [` App Store`](https://apps.apple.com/app/id1544743900)
   * `2026` `swift` `macos` `ipad`
   * ☆`3734`
-* [wBlock](https://github.com/0xCUB3/wBlock) ⭐ 3,298 | 🐛 0 | 🌐 Swift | 📅 2026-11-30: Safari content blocker
+* [wBlock](https://github.com/0xCUB3/wBlock) ⭐ 3,301 | 🐛 0 | 🌐 Swift | 📅 2026-12-01: Safari content blocker
   * [` App Store`](https://apps.apple.com/app/wblock/id6746388723) <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/app-store/ios/filters_dark.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/app-store/ios/filters_light.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/app-store/macos/settings_dark.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/app-store/macos/settings_light.png'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/app-store/macos/userscripts_dark.png'>`Screenshot 5`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/app-store/macos/userscripts_light.png'>`Screenshot 6`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/apply_changes_dark.png'>`Screenshot 7`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/apply_changes_light.png'>`Screenshot 8`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/background_gradient.png'>`Screenshot 9`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/filters_ios_dark.png'>`Screenshot 10`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/filters_ios_light.png'>`Screenshot 11`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/filters_ipados_dark.png'>`Screenshot 12`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/filters_ipados_light.png'>`Screenshot 13`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/filters_macos_dark.png'>`Screenshot 14`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/filters_macos_light.png'>`Screenshot 15`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/hero_image.png'>`Screenshot 16`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/settings_ipados_dark.png'>`Screenshot 17`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/settings_ipados_light.png'>`Screenshot 18`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/settings_macos_dark.png'>`Screenshot 19`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/settings_macos_light.png'>`Screenshot 20`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/tube_cleaner_dearrow.png'>`Screenshot 21`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/tube_cleaner_sponsorblock.png'>`Screenshot 22`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/update_status_wording.png'>`Screenshot 23`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/updates_breakdown.png'>`Screenshot 24`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/userscripts_ipados_dark.png'>`Screenshot 25`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/userscripts_ipados_light.png'>`Screenshot 26`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/userscripts_macos_dark.png'>`Screenshot 27`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/userscripts_macos_light.png'>`Screenshot 28`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/wblock_logo.png'>`Screenshot 29`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/zapper_dark.png'>`Screenshot 30`</a>  <a href='https://raw.githubusercontent.com/0xCUB3/wBlock/main/docs/media/img/zapper_light.png'>`Screenshot 31`</a>
   * `2026` `swift` `javascript` `macos` `ipados` `ipad`
   * ☆`3296`
-* [Adguard](https://github.com/AdguardTeam/AdguardForiOS) ⭐ 1,731 | 🐛 212 | 🌐 Swift | 📅 2026-11-27: Adblocker and anti-tracking
+* [Adguard](https://github.com/AdguardTeam/AdguardForiOS) ⭐ 1,732 | 🐛 212 | 🌐 Swift | 📅 2026-11-27: Adblocker and anti-tracking
   * [` App Store`](https://apps.apple.com/app/adguard-adblock-privacy/id1047223162) <a href='https://user-images.githubusercontent.com/28860202/37027267-e9cf7534-2141-11e8-89fd-3fc99c3f2c86.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/28860202/37027271-ec5f5972-2141-11e8-884b-038d73fb68ae.png'>`Screenshot 2`</a>
   * `2026` `objc` `javascript`
   * ☆`1730`
@@ -1135,11 +1141,11 @@ Jump to
   * <a href='https://user-images.githubusercontent.com/425580/202258987-80ad7bb6-f943-44ff-8512-a11c3c5c8415.png'>`Screenshot 1`</a>
   * `2022` `objc`
   * ☆`795`
-* [Adblock Fast](https://github.com/rocketshipapps/adblockfast) ⭐ 790 | 🐛 11 | 🌐 Objective-C | 📅 2026-11-02
+* [Adblock Fast](https://github.com/rocketshipapps/adblockfast) ⭐ 790 | 🐛 12 | 🌐 Objective-C | 📅 2026-11-02
   * <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple71/v4/80/06/f9/8006f9c6-cc64-03b0-5df2-d65dd22d2a0c/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple71/v4/37/6b/3f/376b3f54-9362-75e5-a484-ebcc314efc8e/mzl.wsjuxftd.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple71/v4/4a/84/98/4a849841-ec59-e945-d290-8245f500b93c/mzl.nnbdchrh.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objc`
   * ☆`790`
-* [PIA VPN](https://github.com/pia-foss/mobile-ios) ⭐ 348 | 🐛 8 | 🌐 Swift | 📅 2026-11-30
+* [PIA VPN](https://github.com/pia-foss/mobile-ios) ⭐ 349 | 🐛 7 | 🌐 Swift | 📅 2026-12-02
   * \<a href=[https://www.privateinternetaccess.com/download/ios-vpn/>\`https://www.privateinternetaccess.com/download/ios-vpn/\`](https://www.privateinternetaccess.com/download/ios-vpn/>`https://www.privateinternetaccess.com/download/ios-vpn/`)</a>
   * [` App Store`](https://apps.apple.com/app/id955626407) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/2c/4c/3e/2c4c3ebf-d7bf-2470-c434-32767b574c6f/56ba6ee1-3819-4351-b9c3-46c9e2eb494a_pia_iphone_appstore_1.png/600x0w.png'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/de/9c/4b/de9c4b68-6ade-4abd-97ee-e83c575fd4fb/4660eca5-bfa5-4042-aff9-161d475acba7_pia_iphone_appstore_3.png/600x0w.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/08/d5/ad/08d5adae-7392-2f50-87cd-35302ea0ad1d/bd1e8f0f-6fcc-4cc9-bb5f-08286fc8eab1_pia_iphone_appstore_4.png/600x0w.png'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/2c/9c/c1/2c9cc150-4d85-842f-9ee3-a5cc82ec85c1/4496bbe3-e21f-4e71-b723-90ff31c2ea60_pia_iphone_appstore_5.png/600x0w.png'>`Screenshot 4`</a>
   * `2026` `swift`
@@ -1207,7 +1213,7 @@ Today Extensions or Widgets — [back to top](#readme)
 
 Widget (iOS 14) — [back to top](#readme)
 
-* [Clendar](https://github.com/vinhnx/Clendar) ⭐ 747 | 🐛 78 | 🌐 Swift | 📅 2026-11-17: Minimal calendar & widgets
+* [Clendar](https://github.com/vinhnx/Clendar) ⭐ 747 | 🐛 79 | 🌐 Swift | 📅 2026-12-02: Minimal calendar & widgets
   * <a href='https://user-images.githubusercontent.com/4723115/211681182-b43b1c2d-b754-4408-ae44-c94fbd83370c.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `iphone` `ipad`
   * ☆`747`
@@ -1215,7 +1221,7 @@ Widget (iOS 14) — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id1537192731) <a href='https://raw.githubusercontent.com/latelunchapps/github-contributions-ios/master/.assets/app-screenshot-1.jpg'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`404`
-* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 118 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
+* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 119 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
   * [` App Store`](https://apps.apple.com/app/id1536864924) <a href='https://user-images.githubusercontent.com/14237/96915139-c171b980-145a-11eb-8ff5-191c6cba9f66.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14237/96915188-cdf61200-145a-11eb-99b8-d5ee109c2b5c.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14237/96915181-ccc4e500-145a-11eb-8627-781621ffc87a.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/14237/96915186-cd5d7b80-145a-11eb-9be7-a233ce575081.png'>`Screenshot 4`</a>
   * `2026`
   * ☆`118`
@@ -1246,15 +1252,15 @@ Widget (iOS 14) — [back to top](#readme)
 
 File Management — [back to top](#readme)
 
-* [localsend](https://github.com/localsend/localsend) ⭐ 101,656 | 🐛 1,065 | 🌐 Dart | 📅 2026-11-24: Cross-platform alternative to AirDrop
+* [localsend](https://github.com/localsend/localsend) ⭐ 101,884 | 🐛 1,073 | 🌐 Dart | 📅 2026-11-24: Cross-platform alternative to AirDrop
   * [` App Store`](https://apps.apple.com/app/localsend/id1661733229) <a href='https://localsend.org/img/screenshot-iphone.webp'>`Screenshot 1`</a>
   * `2026` `flutter`
   * ☆`101495`
-* [OnionShare](https://github.com/onionshare/onionshare) ⭐ 7,249 | 🐛 62 | 🌐 Python | 📅 2026-11-30: Securely and anonymously share files using the Tor network
+* [OnionShare](https://github.com/onionshare/onionshare) ⭐ 7,250 | 🐛 62 | 🌐 Python | 📅 2026-11-30: Securely and anonymously share files using the Tor network
   * [` App Store`](https://apps.apple.com/app/onionshare/id1601890129) [`Screenshot 1`](https://github.com/user-attachments/assets/b12897e0-11f9-43eb-a1e6-636db0400a1d)
   * `2026` `ipad` `python` `tor`
   * ☆`7248`
-* [Nextcloud](https://github.com/nextcloud/ios) ⭐ 2,567 | 🐛 1,010 | 🌐 Swift | 📅 2026-11-30: A safe home for all your data
+* [Nextcloud](https://github.com/nextcloud/ios) ⭐ 2,570 | 🐛 1,003 | 🌐 Swift | 📅 2026-12-02: A safe home for all your data
   * \<a href=[https://nextcloud.com>\`https://nextcloud.com\`](https://nextcloud.com>`https://nextcloud.com`)</a>
   * [` App Store`](https://apps.apple.com/app/nextcloud/id1125420102) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple118/v4/f9/87/cb/f987cbdd-1382-b745-1eff-85cf980e673f/pr_source.jpg/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/a2/44/89/a2448912-df4f-ac28-a30d-82a9699a9fe4/mzl.bdctkilq.jpg/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/25/ba/7c/25ba7cc2-f9b4-518c-e201-c03bcceffbe1/mzl.fxvipxna.jpg/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/8a/dc/14/8adc144f-e5bc-512e-6f1b-5583dd7bb014/mzl.uymqtwli.jpg/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc`
@@ -1263,7 +1269,7 @@ File Management — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/Augustyniak/FileExplorer/master/Resources/General.gif'>`Screenshot 1`</a>
   * `2021` `swift`
   * ☆`752`
-* [Airdash](https://github.com/simonbengtsson/airdash) ⭐ 671 | 🐛 18 | 🌐 Dart | 📅 2026-08-27: Transfer photos and files to any device, anywhere
+* [Airdash](https://github.com/simonbengtsson/airdash) ⭐ 672 | 🐛 18 | 🌐 Dart | 📅 2026-08-27: Transfer photos and files to any device, anywhere
   * \<a href=[https://airdash-project.web.app>\`https://airdash-project.web.app\`](https://airdash-project.web.app>`https://airdash-project.web.app`)</a>
   * [` App Store`](https://apps.apple.com/se/app/airdash-file-sharing/id1596599922) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/bd/d1/65/bdd16515-3594-0d63-7486-3e3a5635aaf8/bb596084-a356-4916-bdd0-aede1ef119ea_Simulator_Screen_Shot_-_iPhone_13_-_2022-06-20_at_18.48.30.png/460x0w.webp'>`Screenshot 1`</a>
   * `2026` `flutter` `webrtc`
@@ -1272,7 +1278,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/owncloud/id1359583808) <a href='https://raw.githubusercontent.com/owncloud/ios-app/master/doc/images/en-US/iPhone%2011%20Pro%20Max-11_ios_accounts_list_demo.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/owncloud/ios-app/master/doc/images/en-US/iPhone%2011%20Pro%20Max-20_ios_files_list_demo.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/owncloud/ios-app/master/doc/images/en-US/iPhone%2011%20Pro%20Max-21_ios_files_actions_demo.png'>`Screenshot 3`</a>
   * `2026` `swift` `ipad`
   * ☆`251`
-* [Seafile Pro](https://github.com/haiwen/seafile-iOS) ⭐ 245 | 🐛 15 | 🌐 Objective-C | 📅 2026-12-01: App for Seafile self-hosted file sharing
+* [Seafile Pro](https://github.com/haiwen/seafile-iOS) ⭐ 245 | 🐛 17 | 🌐 Objective-C | 📅 2026-12-01: App for Seafile self-hosted file sharing
   * \<a href=[https://www.seafile.com/en/home/>\`https://www.seafile.com/en/home/\`](https://www.seafile.com/en/home/>`https://www.seafile.com/en/home/`)</a>
   * [` App Store`](https://apps.apple.com/app/id639202512) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/ed/9e/11/ed9e1114-3a30-ae5d-5342-db867d9dd93b/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/c2/9c/05/c29c05cd-708f-bd7b-95d2-a6c45fdbd907/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/97/06/a2/9706a2bd-d71e-6c9f-8250-354e33c134c4/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/38/da/c3/38dac3d5-8c7f-5a76-4c34-e2825772bc73/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc`
@@ -1280,7 +1286,7 @@ File Management — [back to top](#readme)
 * [Proton Drive](https://github.com/ProtonDriveApps/ios-drive) ⭐ 181 | 🐛 1 | 🌐 Swift | 📅 2026-09-17: End-to-end encrypted cloud storage made by Proton AG
   * `2026` `swift`
   * ☆`181`
-* [kDrive](https://github.com/Infomaniak/ios-kDrive) ⭐ 87 | 🐛 7 | 🌐 Swift | 📅 2026-11-30: Secure cloud to collaborate online, access your documents and files on all your devices
+* [kDrive](https://github.com/Infomaniak/ios-kDrive) ⭐ 87 | 🐛 7 | 🌐 Swift | 📅 2026-12-02: Secure cloud to collaborate online, access your documents and files on all your devices
   * \<a href=[https://www.infomaniak.com/en/kdrive>\`https://www.infomaniak.com/en/kdrive\`](https://www.infomaniak.com/en/kdrive>`https://www.infomaniak.com/en/kdrive`)</a>
   * [` App Store`](https://apps.apple.com/app/infomaniak-kdrive/id1482778676) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple115/v4/fd/5e/eb/fd5eeb3a-6bef-a79f-b3f6-f6dacd824b8e/2da2a5e3-f988-4215-931a-58f58c9b9a66_mobile-6.5-1.png/600x0w.png'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple125/v4/8e/a7/72/8ea772cc-81d0-112f-ee4b-c475a92501bc/0c9b7def-a516-4116-92b4-7fa131519ac3_mobile-6.5-2.png/600x0w.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/c5/ca/17/c5ca17ff-2950-0ec1-ab91-4e02f8d0947f/1391ef65-23e7-44b7-9c64-62bb35d84f80_mobile-6.5-3.png/600x0w.png'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/d7/de/85/d7de854f-c3b4-269d-9777-0252d4933666/9eef055e-3d6b-4bf0-9ab4-a0d6d9b9055b_mobile-6.5-4.png/600x0w.png'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple115/v4/1a/cd/2a/1acd2a04-49eb-94f5-fca3-6fc9c1e4ada5/df89351c-147d-457f-ba48-e6765e6a24c2_mobile-6.5-5.png/600x0w.png'>`Screenshot 5`</a>
   * `2026` `swift`
@@ -1288,7 +1294,7 @@ File Management — [back to top](#readme)
 * [Amahi](https://github.com/amahi/ios) ⭐ 50 | 🐛 27 | 🌐 Swift | 📅 2020-09-02: View all the docs, photos, videos and other data you have stored in your Amahi server, securely, from anywhere
   * `2020` `swift` `ipad`
   * ☆`50`
-* [CrocApp](https://github.com/bakirgdev/CrocApp) ⭐ 11 | 🐛 10 | 🌐 Swift | 📅 2026-11-30: Send files, folders and text to another device with a short code phrase, end-to-end encrypted and compatible with the croc command line
+* [CrocApp](https://github.com/bakirgdev/CrocApp) ⭐ 11 | 🐛 8 | 🌐 Swift | 📅 2026-12-01: Send files, folders and text to another device with a short code phrase, end-to-end encrypted and compatible with the croc command line
   * \<a href=[https://crocapp.dev>\`https://crocapp.dev\`](https://crocapp.dev>`https://crocapp.dev`)</a>
   * [` App Store`](https://apps.apple.com/app/crocapp/id6805675003) <a href='https://crocapp.dev/assets/img/screenshots/iphone/send-code-light.webp'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `go` `ipad` `macos`
@@ -1298,12 +1304,12 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [BeeCount](https://github.com/TNT-Likely/BeeCount) ⭐ 2,936 | 🐛 157 | 🌐 Dart | 📅 2026-11-28: Privacy-first cross-platform expense tracker with self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3)
+* [BeeCount](https://github.com/TNT-Likely/BeeCount) ⭐ 2,955 | 🐛 159 | 🌐 Dart | 📅 2026-12-01: Privacy-first cross-platform expense tracker with self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3)
   * [` App Store`](https://apps.apple.com/app/id6754611670)
   * `2026` `flutter` `dart`
   * ☆`2920`
-* [Dime](https://github.com/rafsoh/dimeApp) ⭐ 1,934 | 🐛 73 | 🌐 Swift | 📅 2026-12-01: Beautiful expense tracker built with Apple design guidelines in mind
-  * [` App Store`](https://apps.apple.com/app/dime-budget-expense-tracker/id1635280255) [`Screenshot 1`](https://github.com/rafsoh/dimeApp/blob/main/docs/assets/hero.png?raw=true) ⭐ 1,934 | 🐛 73 | 🌐 Swift | 📅 2026-12-01
+* [Dime](https://github.com/rafsoh/dimeApp) ⭐ 1,936 | 🐛 73 | 🌐 Swift | 📅 2026-12-02: Beautiful expense tracker built with Apple design guidelines in mind
+  * [` App Store`](https://apps.apple.com/app/dime-budget-expense-tracker/id1635280255) [`Screenshot 1`](https://github.com/rafsoh/dimeApp/blob/main/docs/assets/hero.png?raw=true) ⭐ 1,936 | 🐛 73 | 🌐 Swift | 📅 2026-12-02
   * `2026` `swift` `swiftui`
   * ☆`1932`
 * [Spend Stack Budget Tracker](https://github.com/DreamingInBinary/Spend-Stack-Public) ⭐ 214 | 🐛 1 | 🌐 Objective-C | 📅 2023-02-26
@@ -1322,7 +1328,7 @@ File Management — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/ThasianX/DivRise/blob/develop/AppPhotos/portfolio.png?raw=true) ⭐ 101 | 🐛 4 | 🌐 Swift | 📅 2020-04-04  [`Screenshot 2`](https://github.com/ThasianX/DivRise/blob/develop/AppPhotos/details.png?raw=true) ⭐ 101 | 🐛 4 | 🌐 Swift | 📅 2020-04-04  [`Screenshot 3`](https://github.com/ThasianX/DivRise/blob/develop/AppPhotos/income.png?raw=true) ⭐ 101 | 🐛 4 | 🌐 Swift | 📅 2020-04-04
   * `2020` `swiftui` `dividend` `income tracker`
   * ☆`102`
-* [Inpenso](https://github.com/VintusS/Inpenso) ⭐ 68 | 🐛 4 | 🌐 Swift | 📅 2026-05-31: Expense tracker that helps you monitor spending habits with analytics and budget management
+* [Inpenso](https://github.com/VintusS/Inpenso) ⭐ 70 | 🐛 3 | 🌐 Swift | 📅 2026-12-01: Expense tracker that helps you monitor spending habits with analytics and budget management
   * <a href='https://raw.githubusercontent.com/VintusS/Inpenso/refs/heads/main/.github/assets/dashboard-screenshot.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/VintusS/Inpenso/refs/heads/main/.github/assets/analytics-screenshot.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/VintusS/Inpenso/main/.github/assets/add-expense-screenshot.png'>`Screenshot 3`</a>
   * `2026` `swiftui` `swiftdata` `analytics`
   * ☆`65`
@@ -1347,7 +1353,7 @@ File Management — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/tt1k/money-mate/blob/master/images/main.jpg?raw=true) ⭐ 33 | 🐛 0 | 🌐 Swift | 📅 2024-02-03
   * `2024` `swift`
   * ☆`33`
-* [My Assets](https://github.com/256Arts/My-Assets) ⭐ 22 | 🐛 2 | 🌐 Swift | 📅 2026-11-27: Track your money going in and out, with this simple birds-eye-view of your finances
+* [My Assets](https://github.com/256Arts/My-Assets) ⭐ 22 | 🐛 2 | 🌐 Swift | 📅 2026-12-02: Track your money going in and out, with this simple birds-eye-view of your finances
   * \<a href=[https://www.256arts.com/myassets/>\`https://www.256arts.com/myassets/\`](https://www.256arts.com/myassets/>`https://www.256arts.com/myassets/`)</a>
   * [` App Store`](https://apps.apple.com/app/my-assets/id1592367070)
   * `2026` `swift` `swiftui`
@@ -1372,12 +1378,12 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Rainbow](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-30: Ethereum wallet that lives in your pocket
+* [Rainbow](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02: Ethereum wallet that lives in your pocket
   * \<a href=[https://rainbow.me>\`https://rainbow.me\`](https://rainbow.me>`https://rainbow.me`)</a>
   * [` App Store`](https://apps.apple.com/app/rainbow-ethereum-wallet/id1457119021) <a href='https://user-images.githubusercontent.com/4723115/139700145-bb518aef-a815-421b-a504-1f2646ed32bc.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/4723115/139700159-5ac0f3cc-8ecf-4b56-a020-e5e848d460e3.png'>`Screenshot 2`</a>
   * `2026` `reactnative` `typescript`
   * ☆`4401`
-* [Unstoppable Wallet](https://github.com/horizontalsystems/unstoppable-wallet-ios) ⭐ 916 | 🐛 47 | 🌐 Swift | 📅 2026-11-30: A fully decentralized Bitcoin, Ethereum, EOS, Binance Chain, Bitcoin Cash and DASH currency wallet
+* [Unstoppable Wallet](https://github.com/horizontalsystems/unstoppable-wallet-ios) ⭐ 916 | 🐛 52 | 🌐 Swift | 📅 2026-12-02: A fully decentralized Bitcoin, Ethereum, EOS, Binance Chain, Bitcoin Cash and DASH currency wallet
   * [` App Store`](https://apps.apple.com/app/bank-bitcoin-wallet/id1447619907)
   * `2026` `swift`
   * ☆`916`
@@ -1397,7 +1403,7 @@ File Management — [back to top](#readme)
 * [lil wallet](https://github.com/jordansinger/lil-wallet) ⭐ 152 | 🐛 3 | 🌐 Swift | 📅 2024-07-20:  Ethereum wallet
   * `2024` `swift` `swiftui`
   * ☆`152`
-* [Fearless Wallet](https://github.com/soramitsu/fearless-iOS) ⭐ 93 | 🐛 15 | 🌐 Swift | 📅 2026-11-30: Supports the Kusama and Polkadot networks
+* [Fearless Wallet](https://github.com/soramitsu/fearless-iOS) ⭐ 93 | 🐛 16 | 🌐 Swift | 📅 2026-12-02: Supports the Kusama and Polkadot networks
   * \<a href=[https://fearlesswallet.io/>\`https://fearlesswallet.io/\`](https://fearlesswallet.io/>`https://fearlesswallet.io/`)</a>
   * [` App Store`](https://apps.apple.com/app/fearless-wallet/id1537251089) <a href='https://is5-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/84/7f/c5/847fc57b-0d8e-d2ea-23cd-6b3a144762bd/1279be76-e29b-4dcf-9c72-a795e43bd1ec_2.jpg/600x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/4e/02/fc/4e02fcc7-f838-dce7-17ab-f52ec722f067/60a5c7bf-69ce-4b5c-9bcb-311a20acfe5c_3.jpg/600x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/05/32/38/053238ed-03e1-1818-bef2-89dcdd81a90a/d176b4b0-7a8b-4a86-b4e9-773c02427d44_7.jpg/600x0w.jpg'>`Screenshot 3`</a>
   * `2026` `swift`
@@ -1406,7 +1412,7 @@ File Management — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/denissimon/Cryptocurrency-Info/master/Screenshots/1_Cryptocurrency-Info.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/denissimon/Cryptocurrency-Info/master/Screenshots/2_Cryptocurrency-Info.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/denissimon/Cryptocurrency-Info/master/Screenshots/3_Cryptocurrency-Info.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/denissimon/Cryptocurrency-Info/master/Screenshots/4_Cryptocurrency-Info.png'>`Screenshot 4`</a>
   * `2025` `swift`
   * ☆`8`
-* [Oath Wallet](https://github.com/OathWallet/oath-wallet) ⭐ 2 | 🐛 0 | 🌐 Swift | 📅 2026-11-30: Manage Bitcoin, Ethereum and other assets on iPhone and iPad
+* [Oath Wallet](https://github.com/OathWallet/oath-wallet) ⭐ 2 | 🐛 0 | 🌐 Swift | 📅 2026-12-02: Manage Bitcoin, Ethereum and other assets on iPhone and iPad
   * \<a href=[https://oathwallet.org>\`https://oathwallet.org\`](https://oathwallet.org>`https://oathwallet.org`)</a>
   * [` App Store`](https://apps.apple.com/app/id6780187283) <a href='https://oathwallet.org/assets/press/2026-10/oath-portfolio-iphone.png'>`Screenshot 1`</a>
   * `2026` `swift` `ipad`
@@ -1416,11 +1422,11 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Mindustry](https://github.com/Anuken/Mindustry) ⭐ 30,024 | 🐛 72 | 🌐 Java | 📅 2026-11-18: A factory management TD/RTS
+* [Mindustry](https://github.com/Anuken/Mindustry) ⭐ 30,033 | 🐛 80 | 🌐 Java | 📅 2026-11-18: A factory management TD/RTS
   * [` App Store`](https://apps.apple.com/app/mindustry/id1385258906) [`Screenshot 1`](https://github.com/user-attachments/assets/5bc17e10-8f95-4af4-8c83-c0051d18eb21)
   * `2026` `java`
   * ☆`30011`
-* [osu!](https://github.com/ppy/osu) ⭐ 19,605 | 🐛 1,822 | 🌐 C# | 📅 2026-11-30: Rhythm game
+* [osu!](https://github.com/ppy/osu) ⭐ 19,617 | 🐛 1,819 | 🌐 C# | 📅 2026-12-02: Rhythm game
   * `2026` `csharp`
   * ☆`19600`
 * [FlappySwift](https://github.com/newlinedotco/FlappySwift) ⭐ 9,663 | 🐛 19 | 🌐 Swift | 📅 2023-04-29: Flappy Bird clone
@@ -1431,7 +1437,7 @@ File Management — [back to top](#readme)
   * <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*Lzt_Wm8hbVUEptBW-vhhMg.png'>`Screenshot 1`</a>
   * `2023` `swift`
   * ☆`3117`
-* [Moonlight Game Streaming](https://github.com/moonlight-stream/moonlight-ios) ⭐ 1,736 | 🐛 192 | 🌐 C | 📅 2026-09-26
+* [Moonlight Game Streaming](https://github.com/moonlight-stream/moonlight-ios) ⭐ 1,738 | 🐛 193 | 🌐 C | 📅 2026-09-26
   * [` App Store`](https://apps.apple.com/app/moonlight-game-streaming/id1000551566) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/a66520cc-5bf8-49e0-bfff-f859de4ad37a)
   * `2026` `c` `ipad`
   * ☆`1736`
@@ -1468,7 +1474,7 @@ File Management — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/alexjlockwood/compose-multiplatform-2048/raw/master/art/twenty-forty-eight.gif) ⭐ 472 | 🐛 0 | 🌐 Kotlin | 📅 2024-10-21
   * `2024` `jetpack`
   * ☆`471`
-* [Flappy Fly-Bird](https://github.com/eleev/flappy-fly-bird) ⭐ 437 | 🐛 0 | 🌐 Swift | 📅 2023-05-07: A clone of Flappy Bird using SpriteKit and GameplayKit
+* [Flappy Fly-Bird](https://github.com/eleev/flappy-fly-bird) ⭐ 438 | 🐛 0 | 🌐 Swift | 📅 2023-05-07: A clone of Flappy Bird using SpriteKit and GameplayKit
   * <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-01.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-02.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-03.PNG'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-04.PNG'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-05.PNG'>`Screenshot 5`</a>
   * `2023` `swift` `spritekit` `gameplaykit`
   * ☆`437`
@@ -1557,7 +1563,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/potato-game/id6477922776) <a href='https://raw.githubusercontent.com/mick-schroeder/PotatoGame/main/Screenshots/PotatoGameScreenshot1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mick-schroeder/PotatoGame/main/Screenshots/PotatoGameScreenshot2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/mick-schroeder/PotatoGame/main/Screenshots/PotatoGameScreenshot3.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/mick-schroeder/PotatoGame/main/Screenshots/PotatoGameScreenshot4.png'>`Screenshot 4`</a>
   * `2025` `swift`
   * ☆`7`
-* [Wudland](https://github.com/joexk1/wudland) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25: Cosy isometric pixel village that follows your real time, season and weather, with 19 rooms to explore and gentle puzzle errands
+* [Wudland](https://github.com/joexk1/wudland) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25: Cosy isometric pixel village that follows your real time, season and weather, with 19 rooms to explore and gentle puzzle errands
   * [` App Store`](https://apps.apple.com/app/id6829491480) <a href='https://raw.githubusercontent.com/joexk1/wudland/main/README_assets/hero.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/joexk1/wudland/main/README_assets/seasons.png'>`Screenshot 2`</a>
   * `2026` `swift` `swiftui` `javascript`
   * ☆`5`
@@ -1565,7 +1571,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/quadrim/id6804034367) <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/01-main.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/02-bramble.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/04-cube.png'>`Screenshot 3`</a>
   * `2026` `flutter` `dart`
   * ☆`3`
-* [Serious Sam Classic for iOS](https://github.com/sithewok13-dev/SeriousSamClassic) ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2026-11-17: Unofficial iPhone port of Serious Sam: The First Encounter and The Second Encounter (Serious Engine 1), with touch controls. Needs your own copy of the games
+* [Serious Sam Classic for iOS](https://github.com/sithewok13-dev/SeriousSamClassic) ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2026-12-01: Unofficial iPhone port of Serious Sam: The First Encounter and The Second Encounter (Serious Engine 1), with touch controls. Needs your own copy of the games
   * \<a href=[https://sithewok13-dev.github.io/serious-sam/>\`https://sithewok13-dev.github.io/serious-sam/\`](https://sithewok13-dev.github.io/serious-sam/>`https://sithewok13-dev.github.io/serious-sam/`)</a>
   * <a href='https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/fe-kleer-horde-minigun.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/se-selfie-horde.jpg'>`Screenshot 2`</a>
   * `2026` `c` `cpp` `objc`
@@ -1584,26 +1590,30 @@ File Management — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/Yvsleyen00941/Waybill/main/icon.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`2`
-* [Brass Pawn](https://github.com/minchopm/chess-trainer) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30: Offline chess tactics, positional judgement, and endgame trainer powered by Stockfish 18 and Reckless.
+* [Brass Pawn](https://github.com/minchopm/chess-trainer) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02: Offline chess tactics, positional judgement, and endgame trainer powered by Stockfish 18 and Reckless.
   * \<a href=[https://brasspawn.com>\`https://brasspawn.com\`](https://brasspawn.com>`https://brasspawn.com`)</a>
   * [` App Store`](https://apps.apple.com/us/app/brass-pawn-chess-trainer/id6803566012)
   * `2026` `swift` `ipad`
-* [DOOM (UZDoom) for iOS](https://github.com/sithewok13-dev/UZDoom) ⭐ 0 | 🐛 0 | 📅 2026-11-18: Unofficial iPhone and iPad port of UZDoom, playing DOOM, DOOM II and Final DOOM, with touch controls. Needs your own copy of the games
+* [DOOM (UZDoom) for iOS](https://github.com/sithewok13-dev/UZDoom) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-12-01: Unofficial iPhone and iPad port of UZDoom, playing DOOM, DOOM II and Final DOOM, with touch controls. Needs your own copy of the games
   * \<a href=[https://sithewok13-dev.github.io/doom/>\`https://sithewok13-dev.github.io/doom/\`](https://sithewok13-dev.github.io/doom/>`https://sithewok13-dev.github.io/doom/`)</a>
   * <a href='https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/classic-hud.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/selfie.jpg'>`Screenshot 2`</a>
   * `2026` `cpp` `objc` `ipad`
-* [DOOM 3 for iOS](https://github.com/sithewok13-dev/doom3-ios) ⭐ 0 | 🐛 0 | 📅 2026-11-17: Unofficial iPhone and iPad port of DOOM 3 and Resurrection of Evil on dhewm3, with touch controls. Needs your own copy of the game
+* [DOOM 3 for iOS](https://github.com/sithewok13-dev/doom3-ios) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-12-01: Unofficial iPhone and iPad port of DOOM 3 and Resurrection of Evil on dhewm3, with touch controls. Needs your own copy of the game
   * \<a href=[https://sithewok13-dev.github.io/doom3/>\`https://sithewok13-dev.github.io/doom3/\`](https://sithewok13-dev.github.io/doom3/>`https://sithewok13-dev.github.io/doom3/`)</a>
   * <a href='https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/docs/ios/screenshots/imp-flashlight.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/docs/ios/screenshots/hell-plasma.jpg'>`Screenshot 2`</a>
   * `2026` `cpp` `objc` `ipad`
+* [Half-Life for iOS](https://github.com/sithewok13-dev/xash3d-fwgs) ⭐ 0 | 🐛 0 | 🌐 C | 📅 2026-12-01: Unofficial iPhone port of Xash3D FWGS, playing Half-Life, Opposing Force, Blue Shift and Counter-Strike 1.6, with touch controls. Needs your own Steam copy of the games
+  * \<a href=[https://sithewok13-dev.github.io/half-life/>\`https://sithewok13-dev.github.io/half-life/\`](https://sithewok13-dev.github.io/half-life/>`https://sithewok13-dev.github.io/half-life/`)</a>
+  * <a href='https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/zombie-headcrabs.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/black-mesa-lobby.jpg'>`Screenshot 2`</a>
+  * `c` `cpp` `objc`
 * [Motion](https://github.com/Significant-Hobbies/motion) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24: Body-controlled game that tracks your movement with the device camera and can mirror play to a larger screen
   * <a href='https://raw.githubusercontent.com/Significant-Hobbies/motion/main/artifacts/app-store/iphone-6.9/motion-maker-clean.jpg'>`Screenshot 1`</a>
   * `2026` `swift` `vision`
-* [Raze for iOS](https://github.com/sithewok13-dev/Raze-iOS-) ⭐ 0 | 🐛 0 | 📅 2026-11-17: Unofficial iPhone and iPad port of Raze, playing Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and PowerSlave, with touch controls. Needs your own copies of the games
+* [Raze for iOS](https://github.com/sithewok13-dev/Raze-iOS-) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-12-01: Unofficial iPhone and iPad port of Raze, playing Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and PowerSlave, with touch controls. Needs your own copies of the games
   * \<a href=[https://sithewok13-dev.github.io/raze/>\`https://sithewok13-dev.github.io/raze/\`](https://sithewok13-dev.github.io/raze/>`https://sithewok13-dev.github.io/raze/`)</a>
   * <a href='https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/duke-classic-hud.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/blood-tommygun.jpg'>`Screenshot 2`</a>
   * `2026` `cpp` `objc` `ipad`
-* [Wolf3D for iOS](https://github.com/sithewok13-dev/ECWolf) ⭐ 0 | 🐛 0 | 📅 2026-11-17: Unofficial iPhone and iPad port of ECWolf, playing Wolfenstein 3D and Spear of Destiny, with touch controls. Needs your own copy of the games
+* [Wolf3D for iOS](https://github.com/sithewok13-dev/ECWolf) ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-12-01: Unofficial iPhone and iPad port of ECWolf, playing Wolfenstein 3D and Spear of Destiny, with touch controls. Needs your own copy of the games
   * \<a href=[https://sithewok13-dev.github.io/wolf3d/>\`https://sithewok13-dev.github.io/wolf3d/\`](https://sithewok13-dev.github.io/wolf3d/>`https://sithewok13-dev.github.io/wolf3d/`)</a>
   * <a href='https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/e1m1-cells.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/selfie.jpg'>`Screenshot 2`</a>
   * `2026` `cpp` `objc` `ipad`
@@ -1628,7 +1638,7 @@ File Management — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/phpmaple/Stick-Hero-Swift/master/Assets/Images/stick_background.jpg'>`Screenshot 1`</a>
   * `2020` `swift` `iphone` `ipad`
   * ☆`464`
-* [Flappy Fly-Bird](https://github.com/eleev/flappy-fly-bird) ⭐ 437 | 🐛 0 | 🌐 Swift | 📅 2023-05-07: A clone of Flappy Bird using SpriteKit and GameplayKit
+* [Flappy Fly-Bird](https://github.com/eleev/flappy-fly-bird) ⭐ 438 | 🐛 0 | 🌐 Swift | 📅 2023-05-07: A clone of Flappy Bird using SpriteKit and GameplayKit
   * <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-01.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-02.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-03.PNG'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-04.PNG'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/eleev/flappy-fly-bird/master/resources/img-05.PNG'>`Screenshot 5`</a>
   * `2023` `swift` `spritekit` `gameplaykit`
   * ☆`437`
@@ -1678,7 +1688,7 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ⭐ 3,090 | 🐛 278 | 🌐 Dart | 📅 2026-11-29: Easily log your meals, snacks and access a vast database of food items and ingredients to get detailed nutritional information
+* [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ⭐ 3,106 | 🐛 281 | 🌐 Dart | 📅 2026-12-02: Easily log your meals, snacks and access a vast database of food items and ingredients to get detailed nutritional information
   * <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png'>`Screenshot 4`</a>
   * `2026` `react-native` `ipad`
   * ☆`3071`
@@ -1687,11 +1697,11 @@ File Management — [back to top](#readme)
   * <a href='https://user-images.githubusercontent.com/121827/76356430-fe06ff80-6326-11ea-8107-60f900a73016.png'>`Screenshot 1`</a>
   * `2023` `swift`
   * ☆`1540`
-* [Open Food Facts](https://github.com/openfoodfacts/smooth-app) ⭐ 1,466 | 🐛 712 | 🌐 Dart | 📅 2026-11-30: Scan food products barcode to see if they are good for you and the planet
+* [Open Food Facts](https://github.com/openfoodfacts/smooth-app) ⭐ 1,468 | 🐛 714 | 🌐 Dart | 📅 2026-12-02: Scan food products barcode to see if they are good for you and the planet
   * [` App Store`](https://apps.apple.com/app/open-food-facts/id588797948) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple124/v4/e7/18/27/e71827cd-1fd4-5b81-b52e-2668feed9700/pr_source.png/230x0w.png'>`Screenshot 1`</a>
   * `2026` `flutter`
   * ☆`1467`
-* [Fud AI](https://github.com/apoorvdarshan/fud-ai) ⭐ 572 | 🐛 5 | 🌐 Kotlin | 📅 2026-11-30: Calorie, macro and workout tracker that logs meals from photos, barcodes, text or a spoken conversation, using your own Gemini, OpenAI, Claude or other AI key, with an AI coach, Apple Health sync and no account
+* [Fud AI](https://github.com/apoorvdarshan/fud-ai) ⭐ 576 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-30: Calorie, macro and workout tracker that logs meals from photos, barcodes, text or a spoken conversation, using your own Gemini, OpenAI, Claude or other AI key, with an AI coach, Apple Health sync and no account
   * \<a href=[https://fud-ai.app>\`https://fud-ai.app\`](https://fud-ai.app>`https://fud-ai.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6758935726)
   * `2026` `swift` `swiftui` `ipad` `healthkit` `widgetkit` `watchos` `ai`
@@ -1705,11 +1715,11 @@ File Management — [back to top](#readme)
   * \<a href=[https://www.nightscout.info/>\`https://www.nightscout.info/\`](https://www.nightscout.info/>`https://www.nightscout.info/`)</a>
   * `2026` `swift` `apple-watch`
   * ☆`289`
-* [Go Cycling Tracker](https://github.com/AnthonyH93/GoCycling) ⭐ 213 | 🐛 6 | 🌐 Swift | 📅 2026-12-01
+* [Go Cycling Tracker](https://github.com/AnthonyH93/GoCycling) ⭐ 214 | 🐛 6 | 🌐 Swift | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/go-cycling/id1565861313) <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/3.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/5.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/6.png'>`Screenshot 4`</a>
   * `2026` `swift` `swiftui` `mapkit` `core-data`
   * ☆`213`
-* [Pixy](https://github.com/mrzmyr/pixy-mood-tracker-app) ⭐ 160 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-01: Mood tracker with one pixel per day, so your whole year fits on one screen. No account, no ads, entries stay on your phone
+* [Pixy](https://github.com/mrzmyr/pixy-mood-tracker-app) ⭐ 160 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01: Mood tracker with one pixel per day, so your whole year fits on one screen. No account, no ads, entries stay on your phone
   * \<a href=[https://pixy.day>\`https://pixy.day\`](https://pixy.day>`https://pixy.day`)</a>
   * [` App Store`](https://apps.apple.com/app/pixy-mood-tracker/id1605327124) <a href='https://raw.githubusercontent.com/mrzmyr/pixy-mood-tracker-app/main/docs/screen-1.png'>`Screenshot 1`</a>
   * `2026` `react-native` `typescript` `expo`
@@ -1753,7 +1763,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id1003891579) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/93d87e60-c5e3-467a-a7df-d724c3e5d4fb)
   * `2026` `objc`
   * ☆`26`
-* [DailyVox](https://github.com/intrepidkarthi/dailyvox) ⭐ 24 | 🐛 9 | 🌐 HTML | 📅 2026-11-30: Voice journal that transcribes on-device and holds no internet permission
+* [DailyVox](https://github.com/intrepidkarthi/dailyvox) ⭐ 25 | 🐛 9 | 🌐 HTML | 📅 2026-12-01: Voice journal that transcribes on-device and holds no internet permission
   * \<a href=[https://getdailyvox.com>\`https://getdailyvox.com\`](https://getdailyvox.com>`https://getdailyvox.com`)</a>
   * [` App Store`](https://apps.apple.com/app/dailyvox-ai-voice-diary/id6760454642) [`Screenshot 1`](https://github.com/user-attachments/assets/5d16f6a9-2a08-4eb8-b67d-924745749b8c)
   * `2026` `swift`
@@ -1770,7 +1780,7 @@ File Management — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/megabyte0x/healthykit/main/docs/assets/healthsync-onboarding.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `healthkit`
   * ☆`19`
-* [Pulse – Your Micro-Journal](https://github.com/marcusraitner/pulse) ⭐ 16 | 🐛 4 | 🌐 Swift | 📅 2026-11-12: Minimalist micro-journaling companion designed to make reflection as effortless as possible
+* [Pulse – Your Micro-Journal](https://github.com/marcusraitner/pulse) ⭐ 16 | 🐛 4 | 🌐 Swift | 📅 2026-12-01: Minimalist micro-journaling companion designed to make reflection as effortless as possible
   * \<a href=[https://raitner.de/pulse>\`https://raitner.de/pulse\`](https://raitner.de/pulse>`https://raitner.de/pulse`)</a>
   * [` App Store`](https://apps.apple.com/app/pulse-your-micro-journal/id6759242390)
   * `2026` `swift` `swiftdata` `cloudkit`
@@ -1784,7 +1794,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/pilgrim-mindful-walking/id6760921056)
   * `2026` `swift` `swiftui`
   * ☆`13`
-* [Prism](https://github.com/soma-intelligence/prism) ⭐ 9 | 🐛 0 | 🌐 Swift | 📅 2026-11-29: Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed
+* [Prism](https://github.com/soma-intelligence/prism) ⭐ 10 | 🐛 0 | 🌐 Swift | 📅 2026-11-29: Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed
   * <a href='https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `healthkit` `widget`
   * ☆`7`
@@ -1793,12 +1803,12 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/us/app/symptile-symptom-tracker/id6783853981) <a href='https://raw.githubusercontent.com/Loriage/Symptile/main/screenshots/SymptileScreensLaunchpad.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Loriage/Symptile/main/screenshots/SymptileScreensHistory.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Loriage/Symptile/main/screenshots/SymptileScreensAnalytics.jpg'>`Screenshot 3`</a>
   * `2026` `swift`
   * ☆`4`
-* [KFinder](https://github.com/robertwtucker/kfinderapp-ios) ⭐ 4 | 🐛 6 | 🌐 Swift | 📅 2026-11-02: Promotes consistent Vitamin K intake and regular blood testing for warfarin users
+* [KFinder](https://github.com/robertwtucker/kfinderapp-ios) ⭐ 4 | 🐛 7 | 🌐 Swift | 📅 2026-12-01: Promotes consistent Vitamin K intake and regular blood testing for warfarin users
   * \<a href=[https://kfinderapp.com>\`https://kfinderapp.com\`](https://kfinderapp.com>`https://kfinderapp.com`)</a>
   * [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/kfinder-home.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`4`
-* [Calorie](https://github.com/Significant-Hobbies/calorie) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2026-11-09: Private food, water, medication-routine and weight journal with transparent nutrition and timing guidance
+* [Calorie](https://github.com/Significant-Hobbies/calorie) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2026-12-01: Private food, water, medication-routine and weight journal with transparent nutrition and timing guidance
   * <a href='https://raw.githubusercontent.com/Significant-Hobbies/calorie/main/ios/artifacts/app-store/iphone-6.9/today.jpg'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `ipad`
   * ☆`1`
@@ -1807,7 +1817,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id6740164035) <a href='https://raw.githubusercontent.com/UniversalSDK/FoodVisionAI-iOS/main/Assets/nady_demo.jpg'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `healthkit` `computer-vision` `ai`
   * ☆`1`
-* [MirrorNotes](https://github.com/lokii49/mirror) ⭐ 1 | 🐛 0 | 🌐 Swift | 📅 2026-11-29: Private AI journaling with daily reflection prompts, mood timeline, and more
+* [MirrorNotes](https://github.com/lokii49/mirror) ⭐ 1 | 🐛 0 | 🌐 Swift | 📅 2026-12-02: Private AI journaling with daily reflection prompts, mood timeline, and more
   * \<a href=[https://mirrornotes.org>\`https://mirrornotes.org\`](https://mirrornotes.org>`https://mirrornotes.org`)</a>
   * [` App Store`](https://apps.apple.com/app/id6769007201) <a href='https://raw.githubusercontent.com/lokii49/mirror/main/docs/screenshots/slide1-entries.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lokii49/mirror/main/docs/screenshots/slide2-insights.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/lokii49/mirror/main/docs/screenshots/slide3-ask.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/lokii49/mirror/main/docs/screenshots/slide4-mood-timeline.png'>`Screenshot 4`</a>
   * `2026` `swift` `swiftui` `swiftdata` `cloudkit`
@@ -1820,7 +1830,7 @@ File Management — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/Significant-Hobbies/setline/main/ios/artifacts/app-store/iphone-6.9/workout-player.jpg'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `cloudkit`
   * ☆`1`
-* [Pulse Commit](https://github.com/gaiverrr/pulsecommit) ⭐ 0 | 🐛 8 | 🌐 Swift | 📅 2026-11-29: Export Apple Health data as JSON, Markdown and GPX to your own GitHub repository or Telegram chat
+* [Pulse Commit](https://github.com/gaiverrr/pulsecommit) ⭐ 0 | 🐛 10 | 🌐 Swift | 📅 2026-12-02: Export Apple Health data as JSON, Markdown and GPX to your own GitHub repository or Telegram chat
   * \<a href=[https://pulsecommit.app>\`https://pulsecommit.app\`](https://pulsecommit.app>`https://pulsecommit.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6830329627) <a href='https://pulsecommit.app/app-screenshot.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `healthkit`
@@ -1899,12 +1909,12 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Medito](https://github.com/meditohq/medito-app) ⭐ 1,344 | 🐛 6 | 🌐 Dart | 📅 2026-11-30: No ads, no sign-up
+* [Medito](https://github.com/meditohq/medito-app) ⭐ 1,345 | 🐛 7 | 🌐 Dart | 📅 2026-12-02: No ads, no sign-up
   * [` App Store`](https://apps.apple.com/app/medito/id1500780518)
   * `2026` `flutter`
   * ☆`1343`
-* [QZ - qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ⭐ 932 | 🐛 411 | 🌐 C++ | 📅 2026-12-01: Unlock your bike / treadmill
-  * [` App Store`](https://apps.apple.com/app/id1543684531) [`Screenshot 1`](https://github.com/cagnulein/qdomyos-zwift/raw/master/icons/AppScreen/iOS%20Phones%20-%206.5_/screenshot2.jpeg) ⭐ 932 | 🐛 411 | 🌐 C++ | 📅 2026-12-01
+* [QZ - qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ⭐ 933 | 🐛 406 | 🌐 C++ | 📅 2026-12-02: Unlock your bike / treadmill
+  * [` App Store`](https://apps.apple.com/app/id1543684531) [`Screenshot 1`](https://github.com/cagnulein/qdomyos-zwift/raw/master/icons/AppScreen/iOS%20Phones%20-%206.5_/screenshot2.jpeg) ⭐ 933 | 🐛 406 | 🌐 C++ | 📅 2026-12-02
   * `2026` `cpp`
   * ☆`932`
 * [OutRun](https://github.com/timfraedrich/OutRun) ⭐ 884 | 🐛 18 | 🌐 Swift | 📅 2026-11-11: Outdoor fitness tracker that supports walking, hiking, cycling & skating
@@ -1923,7 +1933,7 @@ File Management — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/rtracker-track-it-all-your-way/id486541371) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple3/v4/b8/0a/8e/b80a8e89-ca96-388e-6ea2-f35048b3d75f/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple1/v4/c4/76/40/c476408e-27d6-6f4f-e304-3bccf1855509/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>
   * `2025` `objc`
   * ☆`48`
-* [Ischys](https://github.com/ischys-app/Ischys) ⭐ 29 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26: Strength training log that keeps everything on the phone, with an Apple Watch app and a Lock Screen Live Activity, no account
+* [Ischys](https://github.com/ischys-app/Ischys) ⭐ 30 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-26: Strength training log that keeps everything on the phone, with an Apple Watch app and a Lock Screen Live Activity, no account
   * \<a href=[https://ischys.app>\`https://ischys.app\`](https://ischys.app>`https://ischys.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6790443643) <a href='https://raw.githubusercontent.com/ischys-app/Ischys/main/docs/screenshots/home.png'>`Screenshot 1`</a>
   * `2026` `swift` `react-native` `expo` `typescript`
@@ -1953,12 +1963,12 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Home Assistant Companion](https://github.com/home-assistant/iOS) ⭐ 2,434 | 🐛 367 | 🌐 Swift | 📅 2026-11-30: Control and monitor your home from anywhere in the world
+* [Home Assistant Companion](https://github.com/home-assistant/iOS) ⭐ 2,436 | 🐛 371 | 🌐 Swift | 📅 2026-12-02: Control and monitor your home from anywhere in the world
   * \<a href=[https://www.home-assistant.io/>\`https://www.home-assistant.io/\`](https://www.home-assistant.io/>`https://www.home-assistant.io/`)</a>
   * [` App Store`](https://apps.apple.com/app/home-assistant-open-source-home-automation/id1099568401) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/47/a7/a6/47a7a652-c206-4a30-1aae-e20c0c17d5ea/mzl.xkrohcrn.png/690x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/05/68/18/0568186a-f883-1172-de2c-e3dbfb9adaae/mzl.oqskbgaz.png/690x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple118/v4/4a/5c/09/4a5c097b-df61-fe5c-7d81-97f757d7ad74/mzl.yzivdnlw.png/690x0w.jpg'>`Screenshot 3`</a>
   * `2026` `swift`
   * ☆`2433`
-* [openHAB](https://github.com/openhab/openhab-ios) ⭐ 211 | 🐛 19 | 🌐 Swift | 📅 2026-11-29: Vendor & technology agnostic home automation
+* [openHAB](https://github.com/openhab/openhab-ios) ⭐ 211 | 🐛 20 | 🌐 Swift | 📅 2026-12-02: Vendor & technology agnostic home automation
   * \<a href=[https://www.openhab.org/>\`https://www.openhab.org/\`](https://www.openhab.org/>`https://www.openhab.org/`)</a>
   * [` App Store`](https://apps.apple.com/app/openhab/id492054521) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/fd/ca/19/fdca1922-65a5-f0aa-a41b-fe66b35d0a92/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/2d/19/5a/2d195a15-ee66-1246-22d6-703df2993930/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/ea/66/a5/ea66a51c-2c07-d944-8fb8-5cee014942f5/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/bd/e7/3a/bde73a86-3afd-d434-7353-22cbe70a742e/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `swift`
@@ -1968,12 +1978,12 @@ File Management — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Organic Maps](https://github.com/organicmaps/organicmaps) ⭐ 16,220 | 🐛 3,810 | 🌐 C++ | 📅 2026-12-01: Privacy-focused, ads-free, donation-based offline maps & GPS app with navigation for hiking, cycling, biking, and driving
+* [Organic Maps](https://github.com/organicmaps/organicmaps) ⭐ 16,230 | 🐛 3,816 | 🌐 C++ | 📅 2026-12-02: Privacy-focused, ads-free, donation-based offline maps & GPS app with navigation for hiking, cycling, biking, and driving
   * \<a href=[https://organicmaps.app/>\`https://organicmaps.app/\`](https://organicmaps.app/>`https://organicmaps.app/`)</a>
   * [` App Store`](https://apps.apple.com/app/organic-maps/id1567437057) [`Screenshot 1`](https://github.com/user-attachments/assets/e276770c-1a13-4185-8bd2-a0946f4926ac)
   * `2026` `swift` `openstreetmap api` `c++` `objective-c++`
   * ☆`16208`
-* [OsmAnd Maps](https://github.com/osmandapp/Osmand) ⭐ 6,168 | 🐛 3,538 | 🌐 Java | 📅 2026-11-30: Map with access to OpenStreetMaps
+* [OsmAnd Maps](https://github.com/osmandapp/Osmand) ⭐ 6,172 | 🐛 3,548 | 🌐 Java | 📅 2026-12-02: Map with access to OpenStreetMaps
   * \<a href=[https://osmand.net/>\`https://osmand.net/\`](https://osmand.net/>`https://osmand.net/`)</a>
   * [` App Store`](https://apps.apple.com/app/id934850257) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/4e/2e/83/4e2e8318-746e-d079-d520-145290e37c16/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/cd/55/dc/cd55dc5f-143c-89a0-8239-426c195c6490/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/86/9b/65/869b6564-776f-bed9-5896-2ec9c0fcb299/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objc`
@@ -1982,19 +1992,19 @@ File Management — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/9813a1f5-527d-4cba-b674-8d2fb6038ab7)
   * `2022` `objc` `ipad`
   * ☆`640`
-* [OwnTracks](https://github.com/owntracks/ios) ⭐ 461 | 🐛 22 | 🌐 Objective-C | 📅 2026-11-29: Keep track of your own location, you can build your private location diary or share it with your family & friends
+* [OwnTracks](https://github.com/owntracks/ios) ⭐ 464 | 🐛 22 | 🌐 Objective-C | 📅 2026-11-29: Keep track of your own location, you can build your private location diary or share it with your family & friends
   * [` App Store`](https://apps.apple.com/app/mqttitude/id692424691) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c0/2f/b2/c02fb296-8abc-ca24-c7a4-05c852f22733/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>
   * `2026` `cocoalumberjack`
   * ☆`460`
+* [Waytrace](https://github.com/lxyeternal/PathTracker) ⭐ 337 | 🐛 6 | 🌐 Swift | 📅 2026-11-29: Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
+  * [` App Store`](https://apps.apple.com/app/id6827694426) <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/3.jpg'>`Screenshot 3`</a>
+  * `2026` `swift` `swiftui` `swiftdata` `cloudkit` `mapkit` `watchos` `ios26`
+  * ☆`288`
 * [Prey](https://github.com/prey/prey-ios-client) ⭐ 296 | 🐛 0 | 🌐 Swift | 📅 2026-11-06: Track lost or stolen devices & perform actions remotely
   * \<a href=[https://preyproject.com/>\`https://preyproject.com/\`](https://preyproject.com/>`https://preyproject.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id456755037) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/da/26/c7/da26c749-b889-37a7-9e2f-62c73bcfba3d/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/a1/89/75/a18975f9-b682-9c9b-5f2e-96389f66fec6/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/87/60/24/876024e2-5338-26c9-7e08-7415068a08e0/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a5/1d/29/a51d297d-74c8-4086-7585-263c2c1ea494/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/df/a7/52/dfa7524e-313e-ff82-d615-f95cd5149dc9/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `objc`
   * ☆`296`
-* [Waytrace](https://github.com/lxyeternal/PathTracker) ⭐ 291 | 🐛 5 | 🌐 Swift | 📅 2026-11-29: Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
-  * [` App Store`](https://apps.apple.com/app/id6827694426) <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/3.jpg'>`Screenshot 3`</a>
-  * `2026` `swift` `swiftui` `swiftdata` `cloudkit` `mapkit` `watchos` `ios26`
-  * ☆`288`
 * [DragonSync](https://github.com/lukeswitz/DragonSync-iOS) ⭐ 284 | 🐛 0 | 🌐 Swift | 📅 2026-10-04: Real-time drone detection and monitoring with advanced signal analysis and tracking
   * [`Screenshot 1`](https://github.com/user-attachments/assets/d21ab909-7dba-4b42-8996-a741248e9223)
   * `2026` `swift`
@@ -2027,7 +2037,7 @@ File Management — [back to top](#readme)
   * <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/25/08/18/250818d7-a6b1-0af4-0efb-cb977f7c5c93/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple128/v4/bc/ce/5f/bcce5fcd-b809-72d6-63f8-aff380326149/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple62/v4/60/da/8c/60da8cfc-c0c4-56d2-aedb-e97cfe1be461/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple62/v4/13/f0/80/13f08044-d8bc-03cd-341e-aed485137a8f/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2021` `objc`
   * ☆`36`
-* [Emission](https://github.com/e-mission/e-mission-phone) ⭐ 30 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-23: Track your travel modes and your travel carbon footprint, and compare them against other users
+* [Emission](https://github.com/e-mission/e-mission-phone) ⭐ 30 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-01: Track your travel modes and your travel carbon footprint, and compare them against other users
   * \<a href=[https://e-mission.eecs.berkeley.edu/#/home>\`https://e-mission.eecs.berkeley.edu/#/home\`](https://e-mission.eecs.berkeley.edu/#/home>`https://e-mission.eecs.berkeley.edu/#/home`)</a>
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/3518c87d-e95d-43d3-b4ff-29aafc615c84)
   * `2026` `javascript` `phonegap` `cordova` `ionic`
@@ -2065,16 +2075,16 @@ File Management — [back to top](#readme)
 
 Image, video, audio, reading — [back to top](#readme)
 
-* [Readest](https://github.com/readest/readest) ⭐ 26,843 | 🐛 137 | 🌐 TypeScript | 📅 2026-12-01: Feature-rich ebook reader
+* [Readest](https://github.com/readest/readest) ⭐ 26,893 | 🐛 115 | 🌐 TypeScript | 📅 2026-12-02: Feature-rich ebook reader
   * [` App Store`](https://apps.apple.com/app/readest-ebook-reader/id6738622779) [`Screenshot 1`](https://github.com/user-attachments/assets/c6de1b0e-8a49-4ad8-a72e-b04e7e7b9917)
   * `2026` `react-native`
   * ☆`26809`
-* [Kodi](https://github.com/xbmc/xbmc) ⭐ 21,581 | 🐛 672 | 🌐 C++ | 📅 2026-12-01: Media player & entertainment hub, includes a separate remote app
+* [Kodi](https://github.com/xbmc/xbmc) ⭐ 21,586 | 🐛 663 | 🌐 C++ | 📅 2026-12-02: Media player & entertainment hub, includes a separate remote app
   * \<a href=[https://kodi.wiki>\`https://kodi.wiki\`](https://kodi.wiki>`https://kodi.wiki`)</a>
   * <a href='https://kodi.wiki/images/9/99/Kodi_on_ipad_in_hand.jpg'>`Screenshot 1`</a>
   * `2026` `objc`
   * ☆`21577`
-* [MuPDF](https://github.com/ArtifexSoftware/mupdf) ⭐ 3,079 | 🐛 14 | 🌐 C | 📅 2026-11-28: A PDF, XPS/OpenXPS, CBZ & EPUB document viewer
+* [MuPDF](https://github.com/ArtifexSoftware/mupdf) ⭐ 3,081 | 🐛 14 | 🌐 C | 📅 2026-12-02: A PDF, XPS/OpenXPS, CBZ & EPUB document viewer
   * \<a href=[https://mupdf.com/>\`https://mupdf.com/\`](https://mupdf.com/>`https://mupdf.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id482941798) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/c3/ac/f7/c3acf7d1-9fb6-a5bc-6e09-8ccc70bf3e97/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/77/69/aa/7769aa4a-5e2f-f145-f89e-541c94ac74a7/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/62/0b/52/620b5289-7cdb-fa7a-4883-0d3565d87690/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objc`
@@ -2083,15 +2093,15 @@ Image, video, audio, reading — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/FlexMonkey/Filterpedia/raw/master/Filterpedia/assets/screenshot.jpg) ⭐ 2,318 | 🐛 14 | 🌐 Swift | 📅 2020-04-05
   * `2020` `swift` `coreimage`
   * ☆`2318`
-* [Pocket Casts](https://github.com/Automattic/pocket-casts-ios) ⭐ 1,843 | 🐛 372 | 🌐 Swift | 📅 2026-12-01
+* [Pocket Casts](https://github.com/Automattic/pocket-casts-ios) ⭐ 1,843 | 🐛 370 | 🌐 Swift | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/pocket-casts-podcast-player/id414834813)
   * `2026` `swift` `podcast`
   * ☆`1843`
-* [Pixelfed](https://github.com/pixelfed/pixelfed-rn) ⭐ 369 | 🐛 103 | 🌐 JavaScript | 📅 2026-10-06: Share your photography on a privacy-focused, ad-free platform. Own your content. Connect authentically
+* [Pixelfed](https://github.com/pixelfed/pixelfed-rn) ⭐ 368 | 🐛 103 | 🌐 JavaScript | 📅 2026-10-06: Share your photography on a privacy-focused, ad-free platform. Own your content. Connect authentically
   * [` App Store`](https://apps.apple.com/app/pixelfed/id1632519816) <a href='https://pixelfed.nyc3.cdn.digitaloceanspaces.com/media/pixelfed-app-screenshot-3.jpg'>`Screenshot 1`</a>
   * `2026` `react-native` `typescript`
   * ☆`369`
-* [Piecelet for NeoDB](https://github.com/Piecelet/neodb-app) ⭐ 87 | 🐛 3 | 🌐 Swift | 📅 2025-05-12
+* [Piecelet for NeoDB](https://github.com/Piecelet/neodb-app) ⭐ 86 | 🐛 3 | 🌐 Swift | 📅 2025-05-12
   * [` App Store`](https://apps.apple.com/app/piecelet-for-neodb/id6739444863) <a href='https://raw.githubusercontent.com/lcandy2/neodb-app/refs/heads/main/Images/Featured.png'>`Screenshot 1`</a>
   * `2025` `swift`
   * ☆`87`
@@ -2132,7 +2142,7 @@ Image, video, audio, reading — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Analog Synth X](https://github.com/audiokit/AudioKit) ⭐ 11,515 | 🐛 9 | 🌐 Swift | 📅 2026-07-26: Simple analog synthesizer music keyboard example
+* [Analog Synth X](https://github.com/audiokit/AudioKit) ⭐ 11,518 | 🐛 9 | 🌐 Swift | 📅 2026-07-26: Simple analog synthesizer music keyboard example
   * <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*hj0rxmPvapxpY1URdvw97A.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`11515`
@@ -2140,7 +2150,7 @@ Image, video, audio, reading — [back to top](#readme)
   * <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*THdzhTjeuB-niUriPwsxfg.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`2950`
-* [BookPlayer](https://github.com/TortugaPower/BookPlayer) ⭐ 2,295 | 🐛 221 | 🌐 Swift | 📅 2026-11-30: Player for your DRM-free audiobooks
+* [BookPlayer](https://github.com/TortugaPower/BookPlayer) ⭐ 2,296 | 🐛 221 | 🌐 Swift | 📅 2026-12-02: Player for your DRM-free audiobooks
   * [` App Store`](https://apps.apple.com/app/bookplayer-audio-book-player/id1138219998) <a href='https://user-images.githubusercontent.com/14112819/42383876-3619b35c-80fe-11e8-8923-e5f80a3bb0d2.PNG'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14112819/42383878-36354798-80fe-11e8-9621-9c88e54474ce.PNG'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14112819/42383879-3655af6a-80fe-11e8-8516-81c19ba5f4cc.PNG'>`Screenshot 3`</a>
   * `2026` `swift`
   * ☆`2292`
@@ -2186,7 +2196,7 @@ Image, video, audio, reading — [back to top](#readme)
   * <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple114/v4/b5/d4/72/b5d472cf-ca00-aba0-da09-776dc597595a/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple114/v4/6d/85/02/6d850217-73a8-3379-5110-54ca812d6ae0/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple124/v4/85/79/6d/85796d78-6c7f-6dc6-327f-f3dfcc4c72a3/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple124/v4/05/e3/da/05e3da31-0d41-dc1d-8111-6bceed1b8095/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2022` `swift` `snapkit` `haneke` `koloda`
   * ☆`48`
-* [Aura](https://github.com/adrbn/aura) ⭐ 35 | 🐛 0 | 🌐 Swift | 📅 2026-11-30: Music player for Navidrome, Subsonic and OpenSubsonic servers, with synced lyrics, an EQ, offline downloads, CarPlay and an Apple Watch app
+* [Aura](https://github.com/adrbn/aura) ⭐ 38 | 🐛 4 | 🌐 Swift | 📅 2026-12-01: Music player for Navidrome, Subsonic and OpenSubsonic servers, with synced lyrics, an EQ, offline downloads, CarPlay and an Apple Watch app
   * \<a href=[https://aura.adrbn.dev>\`https://aura.adrbn.dev\`](https://aura.adrbn.dev>`https://aura.adrbn.dev`)</a>
   * [` App Store`](https://apps.apple.com/app/id6818241470) <a href='https://raw.githubusercontent.com/adrbn/aura/main/docs/assets/readme-src/phone-now-playing.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/adrbn/aura/main/docs/assets/readme-src/phone-home.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/adrbn/aura/main/docs/assets/readme-src/phone-radio.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `watchos`
@@ -2204,6 +2214,9 @@ Image, video, audio, reading — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id6831353548) <a href='https://raw.githubusercontent.com/neurendal/bandje/main/.github/readme/ios-02-transcript-light.webp'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `watchos` `ipad`
   * ☆`9`
+* [Metro Mate](https://github.com/alexfriedl/metro-mate-ios) ⭐ 8 | 🐛 7 | 🌐 Swift | 📅 2026-10-25: Metronome for drummers with sample-accurate click, accents, subdivisions and groove learning, no ads, no tracking
+  * [` App Store`](https://apps.apple.com/app/id6747667519) <a href='https://raw.githubusercontent.com/alexfriedl/metro-mate-ios/main/docs/store/screenshots/01-feel-every-beat.png'>`Screenshot 1`</a>
+  * `swift` `swiftui` `ipad`
 * [NewsAnalyzer](https://github.com/ethanswift/NewsAnalyzer) ⭐ 8 | 🐛 0 | 🌐 Swift | 📅 2020-05-07: Let you listen to English news, see the text and let you analyze what you have heard
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/7d6171ac-a14c-497b-9208-a3dc2cd778ab)
   * `2020` `swift` `alamofire`
@@ -2225,15 +2238,15 @@ Image, video, audio, reading — [back to top](#readme)
 
 [back to top](#readme)
 
-* [MovieSwiftUI](https://github.com/Dimillian/MovieSwiftUI) ⭐ 6,522 | 🐛 15 | 🌐 Swift | 📅 2024-01-17: Browse movies, made with SwiftUI, Combine & MovieDB
+* [MovieSwiftUI](https://github.com/Dimillian/MovieSwiftUI) ⭐ 6,521 | 🐛 15 | 🌐 Swift | 📅 2024-01-17: Browse movies, made with SwiftUI, Combine & MovieDB
   * <a href='https://raw.githubusercontent.com/Dimillian/MovieSwiftUI/master/images/MovieSwiftUI_promo_new.png'>`Screenshot 1`</a>
   * `2024` `swift` `swiftui` `themoviedb` `combine` `ipad` `macos`
   * ☆`6522`
-* [EhPanda](https://github.com/EhPanda-Team/EhPanda) ⭐ 4,083 | 🐛 11 | 🌐 Swift | 📅 2026-11-30: Unofficial E-Hentai browser
+* [EhPanda](https://github.com/EhPanda-Team/EhPanda) ⭐ 4,085 | 🐛 12 | 🌐 Swift | 📅 2026-12-02: Unofficial E-Hentai browser
   * <a href='https://user-images.githubusercontent.com/4723115/147510278-346eacd6-8d4f-4fb7-a4b8-17a75efc2536.png'>`Screenshot 1`</a>
   * `2026` `swiftui` `combine` `adult`
   * ☆`4081`
-* [Artsy](https://github.com/artsy/eigen) ⭐ 3,794 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30: The art world in your pocket
+* [Artsy](https://github.com/artsy/eigen) ⭐ 3,794 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-02: The art world in your pocket
   * [` App Store`](https://apps.apple.com/app/artsy-art-world-in-your-pocket/id703796080) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/2e40b21e-59fa-4026-ad3c-07e2a08bf4f5)
   * `2026` `iphone` `ipad` `reactnative` `typescript`
   * ☆`3793`
@@ -2241,7 +2254,7 @@ Image, video, audio, reading — [back to top](#readme)
   * <a href='https://cloud.githubusercontent.com/assets/5106887/20606597/f176b3e2-b2ac-11e6-9163-c9e625df7748.png'>`Screenshot 1`</a>
   * `2021` `react-native` `themoviedb`
   * ☆`1830`
-* [Dai-Hentai for ex hentai](https://github.com/DaidoujiChen/Dai-Hentai) ⭐ 1,274 | 🐛 21 | 🌐 Objective-C | 📅 2024-12-05
+* [Dai-Hentai for ex hentai](https://github.com/DaidoujiChen/Dai-Hentai) ⭐ 1,275 | 🐛 21 | 🌐 Objective-C | 📅 2024-12-05
   * <a href='https://img.youtube.com/vi/DqkIxhpzP9s/0.jpg'>`Screenshot 1`</a>
   * `2024` `objc` `adult`
   * ☆`1274`
@@ -2249,7 +2262,7 @@ Image, video, audio, reading — [back to top](#readme)
   * <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*0TkH9-Guo_A_hdlI9UEnvQ.png'>`Screenshot 1`</a>
   * `2021` `swift` `dribbble`
   * ☆`935`
-* [Kiwix](https://github.com/kiwix/kiwix-apple) ⭐ 836 | 🐛 67 | 🌐 Swift | 📅 2026-11-30: An offline reader for Wikipedia (& many other websites)
+* [Kiwix](https://github.com/kiwix/kiwix-apple) ⭐ 838 | 🐛 69 | 🌐 Swift | 📅 2026-12-02: An offline reader for Wikipedia (& many other websites)
   * \<a href=[https://wiki.kiwix.org/wiki/Main\_Page>\`https://wiki.kiwix.org/wiki/Main\_Page\`](https://wiki.kiwix.org/wiki/Main_Page>`https://wiki.kiwix.org/wiki/Main_Page`)</a>
   * [` App Store`](https://apps.apple.com/app/id997079563) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c9/62/b5/c962b556-d941-76a6-1bf9-365b817c8539/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6e/0b/8f/6e0b8fb9-99ec-7490-b13b-48972561f4a4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/bf/82/f8/bf82f8db-130e-c6bf-cd08-b273679747f1/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/a8/e6/3ea8e6c4-ca6a-b609-552e-6b46e218a0a1/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/58/b9/bf/58b9bf1a-6ae9-6336-a823-60479de91825/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `swift`
@@ -2266,8 +2279,8 @@ Image, video, audio, reading — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/reading-list-a-book-tracking-log/id1217139955) <a href='https://raw.githubusercontent.com/AndrewBennet/ReadingListV1/master/media/iPhone%20X-0_ToReadList_framed.png'>`Screenshot 1`</a>
   * `2024` `swift` `iphone` `ipad` `core-data`
   * ☆`303`
-* [Star Wars](https://github.com/joreilly/StarWars) ⭐ 245 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-25: Uses swapi
-  * [`Screenshot 1`](https://github.com/joreilly/StarWars/raw/main/art/screenshot1.png?raw=true) ⭐ 245 | 🐛 6 | 🌐 Kotlin | 📅 2026-11-25
+* [Star Wars](https://github.com/joreilly/StarWars) ⭐ 245 | 🐛 8 | 🌐 Kotlin | 📅 2026-12-02: Uses swapi
+  * [`Screenshot 1`](https://github.com/joreilly/StarWars/raw/main/art/screenshot1.png?raw=true) ⭐ 245 | 🐛 8 | 🌐 Kotlin | 📅 2026-12-02
   * `2026` `kmm` `graphql`
   * ☆`245`
 * [Monotone](https://github.com/Neko3000/Monotone) ⭐ 200 | 🐛 0 | 🌐 Swift | 📅 2022-09-25: Modern way to explore Unsplash
@@ -2309,7 +2322,7 @@ Image, video, audio, reading — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/xkcdy/id1520259318) <a href='https://user-images.githubusercontent.com/4723115/128615800-e136ba1b-6c14-4aae-ac0e-59fa9b382b4b.png'>`Screenshot 1`</a>
   * `2024` `iphone` `ipad`
   * ☆`44`
-* [fastmdb](https://github.com/dkhamsing/fastmdb) ⭐ 42 | 🐛 0 | 🌐 Swift | 📅 2024-02-01: Fast app to browse and search movies, tv, people, credits
+* [fastmdb](https://github.com/dkhamsing/fastmdb) ⭐ 41 | 🐛 0 | 🌐 Swift | 📅 2024-02-01: Fast app to browse and search movies, tv, people, credits
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/90843ee2-a6ee-4f41-bc2b-20b3292957d6)
   * `2024` `swift` `themoviedb`
   * ☆`42`
@@ -2387,11 +2400,11 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/weare/id1304227680) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/39/ae/1a/39ae1aa9-e91a-3cac-15b1-c19ee9c55001/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/08/ed/70/08ed70e4-49fe-bf83-ca97-c118a8148fb8/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/cc/89/c0/cc89c006-3110-42a5-5eab-a9c04176e774/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/66/83/e2/6683e207-07ca-7d2c-290f-11c1f1d55d71/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2020` `swift` `arkit`
   * ☆`715`
-* [Blear](https://github.com/sindresorhus/blear) ⭐ 574 | 🐛 3 | 🌐 Swift | 📅 2026-04-06: Transform your photos into stunning blurry wallpapers for your device
+* [Blear](https://github.com/sindresorhus/blear) ⭐ 575 | 🐛 3 | 🌐 Swift | 📅 2026-04-06: Transform your photos into stunning blurry wallpapers for your device
   * [` App Store`](https://apps.apple.com/app/blear-create-blurry-wallpapers/id994182280) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/92/6f/a4/926fa4b0-7002-a610-2d29-aa5d0598ffaf/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/af/9b/4caf9b23-c3a5-8177-c7cd-f02e4e3d7ba2/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/52/fb/46/52fb4604-c9fb-1799-ba61-3c1523986e03/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objc`
   * ☆`574`
-* [LocalSR](https://github.com/HerRei/local-upscale) ⭐ 299 | 🐛 27 | 🌐 Python | 📅 2026-12-01: Upscale photos 4x with AI models that run on the phone, compare before and after and process several photos at once, offline
+* [LocalSR](https://github.com/HerRei/local-upscale) ⭐ 318 | 🐛 29 | 🌐 Python | 📅 2026-12-02: Upscale photos 4x with AI models that run on the phone, compare before and after and process several photos at once, offline
   * \<a href=[https://localsr.com/phone/>\`https://localsr.com/phone/\`](https://localsr.com/phone/>`https://localsr.com/phone/`)</a>
   * [` App Store`](https://apps.apple.com/app/id6837801876) <a href='https://localsr.com/assets/phone/01_zoom.webp'>`Screenshot 1`</a>  <a href='https://localsr.com/assets/phone/02_compare.webp'>`Screenshot 2`</a>  <a href='https://localsr.com/assets/phone/03_batch.webp'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `coreml`
@@ -2404,7 +2417,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/kxvn-lx/Kontax-Cam/raw/master/images/image1.jpg) ⭐ 161 | 🐛 3 | 🌐 Swift | 📅 2021-05-20
   * `2021` `swift` `metal`
   * ☆`161`
-* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 118 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
+* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 119 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
   * [` App Store`](https://apps.apple.com/app/id1536864924) <a href='https://user-images.githubusercontent.com/14237/96915139-c171b980-145a-11eb-8ff5-191c6cba9f66.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14237/96915188-cdf61200-145a-11eb-99b8-d5ee109c2b5c.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14237/96915181-ccc4e500-145a-11eb-8627-781621ffc87a.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/14237/96915186-cd5d7b80-145a-11eb-9be7-a233ce575081.png'>`Screenshot 4`</a>
   * `2026`
   * ☆`118`
@@ -2420,7 +2433,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [Blurry](https://github.com/meteochu/Blurry) ⭐ 24 | 🐛 1 | 🌐 Swift | 📅 2021-08-21
   * `2021` `swift`
   * ☆`24`
-* [Sprite Catalog](https://github.com/256Arts/Sprite-Catalog) ⭐ 23 | 🐛 0 | 🌐 Swift | 📅 2026-11-27: A large collection of pixel art sprites and resources
+* [Sprite Catalog](https://github.com/256Arts/Sprite-Catalog) ⭐ 24 | 🐛 0 | 🌐 Swift | 📅 2026-12-02: A large collection of pixel art sprites and resources
   * \<a href=[https://www.256arts.com/spritecatalog/>\`https://www.256arts.com/spritecatalog/\`](https://www.256arts.com/spritecatalog/>`https://www.256arts.com/spritecatalog/`)</a>
   * [` App Store`](https://apps.apple.com/app/sprite-catalog/id1560692872)
   * `2026` `swift` `swiftui`
@@ -2433,7 +2446,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/mizadi/iOSImageGenerator/master/screenshots/cat-surfing.jpeg'>`Screenshot 1`</a>
   * `2025` `swift`
   * ☆`12`
-* [Compresso](https://github.com/iziuqo/compresso) ⭐ 9 | 🐛 78 | 🌐 JavaScript | 📅 2026-11-30: Make photos smaller for messages, email and upload forms, entirely on the device, with no uploads, account or ads
+* [Compresso](https://github.com/iziuqo/compresso) ⭐ 9 | 🐛 78 | 🌐 JavaScript | 📅 2026-12-01: Make photos smaller for messages, email and upload forms, entirely on the device, with no uploads, account or ads
   * \<a href=[https://compresso.izaias.xyz>\`https://compresso.izaias.xyz\`](https://compresso.izaias.xyz>`https://compresso.izaias.xyz`)</a>
   * [` App Store`](https://apps.apple.com/app/id6829326032)
   * `2026` `typescript` `react-native` `expo`
@@ -2443,11 +2456,11 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/sprite-cutter/id1562779425)
   * `2026` `swift` `swiftui`
   * ☆`9`
-* [Origin Lens](https://github.com/aloth/origin-lens) ⭐ 6 | 🐛 0 | 🌐 Dart | 📅 2026-11-30: Verify image provenance with C2PA Content Credentials and EXIF metadata
+* [Origin Lens](https://github.com/aloth/origin-lens) ⭐ 6 | 🐛 0 | 🌐 Dart | 📅 2026-12-01: Verify image provenance with C2PA Content Credentials and EXIF metadata
   * [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a>
   * `2026` `flutter` `dart` `rust` `ipad`
   * ☆`5`
-* [Align Studio](https://github.com/emlavankhoahienma-hue/ai-smart-framing-camera) ⭐ 5 | 🐛 0 | 🌐 Swift | 📅 2026-12-01: Intelligent camera app that guides real-time photo composition, suggests optimal zoom levels, and captures high-resolution RAW shots with film presets
+* [Align Studio](https://github.com/emlavankhoahienma-hue/ai-smart-framing-camera) ⭐ 5 | 🐛 0 | 🌐 Swift | 📅 2026-12-02: Intelligent camera app that guides real-time photo composition, suggests optimal zoom levels, and captures high-resolution RAW shots with film presets
   * `2026` `swift` `swiftui` `coreml` `metal` `camera`
   * ☆`5`
 * [PureLibrary](https://github.com/emlavankhoahienma-hue/PureLibrary) ⭐ 2 | 🐛 0 | 🌐 Swift | 📅 2026-10-24: Photo library organizer and cleaner with duplicate clustering, blur detection, and swipe triage
@@ -2463,27 +2476,27 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [VLC](https://github.com/videolan/vlc) ⭐ 20,661 | 🐛 2 | 🌐 C | 📅 2026-11-30: Media Player
+* [VLC](https://github.com/videolan/vlc) ⭐ 20,675 | 🐛 2 | 🌐 C | 📅 2026-12-02: Media Player
   * \<a href=[https://www.videolan.org/>\`https://www.videolan.org/\`](https://www.videolan.org/>`https://www.videolan.org/`)</a>
   * [` App Store`](https://apps.apple.com/app/vlc-for-ios/id650377962) <a href='https://user-images.githubusercontent.com/4723115/146823429-c85f22c0-e757-48c0-ba54-0930ed1769bc.png'>`Screenshot 1`</a>
   * `2026` `objc` `ipad`
   * ☆`20648`
-* [Yattee](https://github.com/yattee/yattee) ⭐ 3,856 | 🐛 238 | 🌐 Swift | 📅 2026-10-31: Alternative to YouTube
+* [Yattee](https://github.com/yattee/yattee) ⭐ 3,855 | 🐛 239 | 🌐 Swift | 📅 2026-10-31: Alternative to YouTube
   * [` App Store`](https://apps.apple.com/app/yattee/id1595136629)
   * `2026` `swift` `tvos`
   * ☆`3851`
-* [Moblin](https://github.com/eerimoq/moblin) ⭐ 793 | 🐛 53 | 🌐 Swift | 📅 2026-11-30: IRL streaming
+* [Moblin](https://github.com/eerimoq/moblin) ⭐ 794 | 🐛 52 | 🌐 Swift | 📅 2026-12-02: IRL streaming
   * [` App Store`](https://apps.apple.com/app/moblin/id6466745933) <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/iphone15-pro-max-screenshot.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/watch-series-9-screenshot.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/watch-series-9-screenshot-chat.png'>`Screenshot 3`</a>
   * `2026` `swift`
   * ☆`792`
 * [Opaline](https://github.com/verback2308/Opaline) ⭐ 414 | 🐛 74 | 🌐 Swift | 📅 2026-09-10: Lightweight, privacy-focused YouTube client
   * `2026` `swift` `uikit` `youtube`
   * ☆`413`
-* [Plozz Player](https://github.com/brandomoore/Plozz) ⭐ 185 | 🐛 196 | 🌐 Swift | 📅 2026-12-01: Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV
+* [Plozz Player](https://github.com/brandomoore/Plozz) ⭐ 187 | 🐛 187 | 🌐 Swift | 📅 2026-12-02: Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV
   * \<a href=[https://plozz.app>\`https://plozz.app\`](https://plozz.app>`https://plozz.app`)</a>
   * [` App Store`](https://apps.apple.com/app/plozz-player/id6782668147) <a href='https://raw.githubusercontent.com/brandomoore/Plozz/main/docs/assets/app-store/apple-tv-c41faea853.jpg'>`Screenshot 1`</a>
   * `swift`
-* [Loadify](https://github.com/VishwaiOSDev/Loadify-iOS) ⭐ 151 | 🐛 1 | 🌐 Swift | 📅 2026-11-20: Instant YouTube video downloader
+* [Loadify](https://github.com/VishwaiOSDev/Loadify-iOS) ⭐ 152 | 🐛 1 | 🌐 Swift | 📅 2026-11-20: Instant YouTube video downloader
   * `2026` `swift` `swift5` `download` `youtube` `downloader`
   * ☆`152`
 * [Atwy](https://github.com/b5i/Atwy) ⭐ 71 | 🐛 3 | 🌐 Swift | 📅 2026-08-07: Watch YouTube with no ads and a lot of features
@@ -2494,7 +2507,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/superarcswift/SwiftCommunity/master/Assets/screenshot1.png'>`Screenshot 1`</a>
   * `2020` `swift` `superarc` `markdownview`
   * ☆`56`
-* [Grain](https://github.com/w3ltyyy/Grain) ⭐ 2 | 🐛 0 | 🌐 Swift | 📅 2026-11-29: Cinema for iPhone, iPad and Mac: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player
+* [Grain](https://github.com/w3ltyyy/Grain) ⭐ 3 | 🐛 0 | 🌐 Swift | 📅 2026-11-29: Cinema for iPhone, iPad and Mac: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player
   * \<a href=[https://grained.space>\`https://grained.space\`](https://grained.space>`https://grained.space`)</a>
   * <a href='https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/cover-en.webp'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `vlckit` `tmdb` `macos`
@@ -2545,7 +2558,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 <https://news.ycombinator.com/> — [back to top](#readme)
 
-* [Hacki for Hacker News](https://github.com/Livinglist/Hacki) ⭐ 1,644 | 🐛 37 | 🌐 Dart | 📅 2026-11-29
+* [Hacki for Hacker News](https://github.com/Livinglist/Hacki) ⭐ 1,645 | 🐛 37 | 🌐 Dart | 📅 2026-11-29
   * [` App Store`](https://apps.apple.com/app/hacki/id1602043763) <a href='https://user-images.githubusercontent.com/7277662/148859621-965080f3-a191-44cd-a2fc-9ac1f489ef84.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/7277662/148859627-48290a22-9679-442b-bae4-97f21546b3ae.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/7277662/148859630-93f7e372-f2e7-4357-86c0-250a3f69c10f.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/7277662/148859632-b52a89ca-b8d7-464c-a508-faa86bcc87f8.png'>`Screenshot 4`</a>
   * `2026` `flutter`
   * ☆`1644`
@@ -2553,7 +2566,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/amitburst/HackerNews/raw/master/Resources/screenshot1.png) ⭐ 1,297 | 🐛 1 | 🌐 Swift | 📅 2023-12-12
   * `2023` `swift`
   * ☆`1297`
-* [Hackers](https://github.com/weiran/Hackers) ⭐ 768 | 🐛 6 | 🌐 Swift | 📅 2026-11-30
+* [Hackers](https://github.com/weiran/Hackers) ⭐ 769 | 🐛 8 | 🌐 Swift | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/hackers-hacker-news-reading/id603503901) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple115/v4/14/98/59/149859fe-f4e3-0a12-d7fb-2d3383efdf45/mzl.ebnguksi.png/460x0w.jpg'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`768`
@@ -2623,17 +2636,17 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) ⭐ 10,591 | 🐛 618 | 🌐 Swift | 📅 2026-11-29: Feed reader that supports RSS, Atom, JSON Feed, and RSS-in-JSON formats
+* [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) ⭐ 10,591 | 🐛 621 | 🌐 Swift | 📅 2026-11-29: Feed reader that supports RSS, Atom, JSON Feed, and RSS-in-JSON formats
   * \<a href=[https://netnewswire.com>\`https://netnewswire.com\`](https://netnewswire.com>`https://netnewswire.com`)</a>
   * [` App Store`](https://apps.apple.com/app/netnewswire-rss-reader/id1480640210) <a href='https://netnewswire.com/images/nnwios5/iPad-Light-Thumb.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`10588`
-* [Twine RSS Reader](https://github.com/msasikanth/twine) ⭐ 2,457 | 🐛 25 | 🌐 Kotlin | 📅 2026-12-01
-  * [` App Store`](https://apps.apple.com/app/twine-rss-reader/id6465694958) [`Screenshot 1`](https://github.com/msasikanth/twine/blob/main/readme_images/banner.png?raw=true) ⭐ 2,457 | 🐛 25 | 🌐 Kotlin | 📅 2026-12-01
+* [Twine RSS Reader](https://github.com/msasikanth/twine) ⭐ 2,456 | 🐛 20 | 🌐 Kotlin | 📅 2026-12-02
+  * [` App Store`](https://apps.apple.com/app/twine-rss-reader/id6465694958) [`Screenshot 1`](https://github.com/msasikanth/twine/blob/main/readme_images/banner.png?raw=true) ⭐ 2,456 | 🐛 20 | 🌐 Kotlin | 📅 2026-12-02
   * `2026` `kotlin` `kotlin-multiplatform`
   * ☆`2456`
-* [FeedFlow](https://github.com/prof18/feed-flow) ⭐ 1,395 | 🐛 121 | 🌐 Kotlin | 📅 2026-11-30: Minimalistic and opinionated RSS Reader
-  * [`Screenshot 1`](https://github.com/prof18/feed-flow/raw/main/assets/banners.png) ⭐ 1,395 | 🐛 121 | 🌐 Kotlin | 📅 2026-11-30
+* [FeedFlow](https://github.com/prof18/feed-flow) ⭐ 1,399 | 🐛 122 | 🌐 Kotlin | 📅 2026-11-30: Minimalistic and opinionated RSS Reader
+  * [`Screenshot 1`](https://github.com/prof18/feed-flow/raw/main/assets/banners.png) ⭐ 1,399 | 🐛 122 | 🌐 Kotlin | 📅 2026-11-30
   * `2026` `swift` `kotlin` `swiftui` `jetpack`
   * ☆`1382`
 * [Feeds4U](https://github.com/EvgenyKarkan/Feeds4U) ⭐ 70 | 🐛 1 | 🌐 Swift | 📅 2026-11-19: Well architected RSS reader
@@ -2645,68 +2658,68 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Chrome](https://github.com/chromium/chromium) ⭐ 25,480 | 🐛 28 | 📅 2026-12-01
+* [Chrome](https://github.com/chromium/chromium) ⭐ 25,491 | 🐛 28 | 📅 2026-12-02
   * <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/15/4d/26/154d2610-1d6e-ed2e-7a7a-698f98e466c1/mzl.fuawsxsw.png/626x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/69/51/f2/6951f239-8529-90e5-3b24-0b8ccae172e3/mzl.qdavkgej.png/626x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/0a/f9/84/0af984c6-83d0-270a-d062-5a16fd16acfb/mzl.ykkkwqij.png/626x0w.jpg'>`Screenshot 3`</a>
   * `2026` `objective-c++`
   * ☆`25469`
-* [Kodi](https://github.com/xbmc/xbmc) ⭐ 21,581 | 🐛 672 | 🌐 C++ | 📅 2026-12-01: Media player & entertainment hub, includes a separate remote app
+* [Kodi](https://github.com/xbmc/xbmc) ⭐ 21,586 | 🐛 663 | 🌐 C++ | 📅 2026-12-02: Media player & entertainment hub, includes a separate remote app
   * \<a href=[https://kodi.wiki>\`https://kodi.wiki\`](https://kodi.wiki>`https://kodi.wiki`)</a>
   * <a href='https://kodi.wiki/images/9/99/Kodi_on_ipad_in_hand.jpg'>`Screenshot 1`</a>
   * `2026` `objc`
   * ☆`21577`
-* [VLC](https://github.com/videolan/vlc) ⭐ 20,661 | 🐛 2 | 🌐 C | 📅 2026-11-30: Media Player
+* [VLC](https://github.com/videolan/vlc) ⭐ 20,675 | 🐛 2 | 🌐 C | 📅 2026-12-02: Media Player
   * \<a href=[https://www.videolan.org/>\`https://www.videolan.org/\`](https://www.videolan.org/>`https://www.videolan.org/`)</a>
   * [` App Store`](https://apps.apple.com/app/vlc-for-ios/id650377962) <a href='https://user-images.githubusercontent.com/4723115/146823429-c85f22c0-e757-48c0-ba54-0930ed1769bc.png'>`Screenshot 1`</a>
   * `2026` `objc` `ipad`
   * ☆`20648`
-* [Bluesky Social](https://github.com/bluesky-social/social-app) ⭐ 18,423 | 🐛 2,466 | 🌐 TypeScript | 📅 2026-12-01
+* [Bluesky Social](https://github.com/bluesky-social/social-app) ⭐ 18,424 | 🐛 2,474 | 🌐 TypeScript | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/bluesky-social/id6444370199) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/8a73b9fb-4708-4ce5-b241-bb8da41feebd)
   * `2026` `typescript` `react-native`
   * ☆`18421`
-* [Firefox](https://github.com/mozilla-mobile/firefox-ios) ⭐ 13,088 | 🐛 1,444 | 🌐 Swift | 📅 2026-12-01: Official Firefox app
+* [Firefox](https://github.com/mozilla-mobile/firefox-ios) ⭐ 13,088 | 🐛 1,443 | 🌐 Swift | 📅 2026-12-02: Official Firefox app
   * [` App Store`](https://apps.apple.com/app/firefox-web-browser/id989804926) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/47/b7/1b/47b71b74-5bb4-9c4d-4826-18f89324af9d/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/ba/24/97/ba249744-0dda-90a9-4406-2d30720e59a4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/93/d1/d4/93d1d4d1-5cde-f1d7-4e68-1fe824bcdc13/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/89/17/58/89175888-9e1e-3fcf-ce42-9dd347327298/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/9f/36/dc/9f36dc54-b99b-fd5c-0076-0cdb1d4bc53e/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `swift` `carthage` `alamofire` `snapkit` `libphonenumber`
   * ☆`13087`
-* [Signal](https://github.com/signalapp/Signal-iOS) ⭐ 12,359 | 🐛 152 | 🌐 Swift | 📅 2026-11-25: Free, world-wide, private messaging & phone calls
+* [Signal](https://github.com/signalapp/Signal-iOS) ⭐ 12,362 | 🐛 153 | 🌐 Swift | 📅 2026-11-25: Free, world-wide, private messaging & phone calls
   * [` App Store`](https://apps.apple.com/app/id874139669) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/57/62/68/576268bf-3474-99e7-2621-adbf2438b3ce/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/b8/d3/7a/b8d37a2b-3ecc-8775-3ce1-534d0adc2904/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/11/82/fc/1182fc57-5a43-4403-1048-47735d0a75f7/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/65/78/39/6578398d-7204-d380-cf59-783acd3fa859/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc` `iphone` `carthage` `socketrocket` `purelayout` `openssl`
   * ☆`12355`
-* [Kickstarter](https://github.com/kickstarter/ios-oss) ⭐ 8,677 | 🐛 9 | 🌐 Swift | 📅 2026-11-25: Where independent creators & passionate backers come together to bring new ideas to life
+* [Kickstarter](https://github.com/kickstarter/ios-oss) ⭐ 8,677 | 🐛 10 | 🌐 Swift | 📅 2026-12-01: Where independent creators & passionate backers come together to bring new ideas to life
   * [` App Store`](https://apps.apple.com/app/kickstarter/id596961532) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/75/69/8a/75698ab8-816c-5bfe-fb81-f99233bf3852/pr_source.jpg/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/38/a1/50/38a1502f-672f-c6ad-e264-a82cd958bd2c/pr_source.jpg/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple123/v4/ca/cc/9c/cacc9cd5-ba08-7b72-2673-564b7ec281ef/pr_source.jpg/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/cc/71/49/cc71496f-5d16-3b5e-a968-b34f2c802f89/pr_source.jpg/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `swift` `1password` `alamorefire` `stripe` `ios-snapshot-test-case`
   * ☆`8677`
-* [Rainbow](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-30: Ethereum wallet that lives in your pocket
+* [Rainbow](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02: Ethereum wallet that lives in your pocket
   * \<a href=[https://rainbow.me>\`https://rainbow.me\`](https://rainbow.me>`https://rainbow.me`)</a>
   * [` App Store`](https://apps.apple.com/app/rainbow-ethereum-wallet/id1457119021) <a href='https://user-images.githubusercontent.com/4723115/139700145-bb518aef-a815-421b-a504-1f2646ed32bc.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/4723115/139700159-5ac0f3cc-8ecf-4b56-a020-e5e848d460e3.png'>`Screenshot 2`</a>
   * `2026` `reactnative` `typescript`
   * ☆`4401`
-* [WordPress](https://github.com/wordpress-mobile/WordPress-iOS) ⭐ 3,908 | 🐛 376 | 🌐 Swift | 📅 2026-11-30: Official WordPress app
+* [WordPress](https://github.com/wordpress-mobile/WordPress-iOS) ⭐ 3,907 | 🐛 371 | 🌐 Swift | 📅 2026-12-02: Official WordPress app
   * [` App Store`](https://apps.apple.com/app/wordpress/id335703880) <a href='https://mobiledotblog.files.wordpress.com/2019/10/690x0w.jpg'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`3908`
-* [Wikipedia](https://github.com/wikimedia/wikipedia-ios) ⭐ 3,483 | 🐛 30 | 🌐 Swift | 📅 2026-11-30: Official Wikipedia app
+* [Wikipedia](https://github.com/wikimedia/wikipedia-ios) ⭐ 3,483 | 🐛 30 | 🌐 Swift | 📅 2026-12-02: Official Wikipedia app
   * [` App Store`](https://apps.apple.com/app/wikipedia-mobile/id324715238) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/ce/66/0c/ce660cad-9495-8b63-bb6d-c75622b75333/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/4a/80/07/4a800728-ff89-81ad-eaad-5f7ce92d8a4c/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/e4/96/48/e49648cf-eb1f-89ac-376e-ca83e43a51e9/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/d5/37/2a/d5372ad3-37b4-e9dd-2506-c5b49e374df1/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/3b/61/e4/3b61e4cc-e063-519b-82de-cafa39650512/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/19/c2/3e/19c23e96-1498-893f-7112-672201f2610e/pr_source.png/460x0w.jpg'>`Screenshot 6`</a>
   * `2026` `swift`
   * ☆`3483`
-* [Nextcloud](https://github.com/nextcloud/ios) ⭐ 2,567 | 🐛 1,010 | 🌐 Swift | 📅 2026-11-30: A safe home for all your data
+* [Nextcloud](https://github.com/nextcloud/ios) ⭐ 2,570 | 🐛 1,003 | 🌐 Swift | 📅 2026-12-02: A safe home for all your data
   * \<a href=[https://nextcloud.com>\`https://nextcloud.com\`](https://nextcloud.com>`https://nextcloud.com`)</a>
   * [` App Store`](https://apps.apple.com/app/nextcloud/id1125420102) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple118/v4/f9/87/cb/f987cbdd-1382-b745-1eff-85cf980e673f/pr_source.jpg/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/a2/44/89/a2448912-df4f-ac28-a30d-82a9699a9fe4/mzl.bdctkilq.jpg/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/25/ba/7c/25ba7cc2-f9b4-518c-e201-c03bcceffbe1/mzl.fxvipxna.jpg/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/8a/dc/14/8adc144f-e5bc-512e-6f1b-5583dd7bb014/mzl.uymqtwli.jpg/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc`
   * ☆`2567`
-* [Mastodon](https://github.com/mastodon/mastodon-ios) ⭐ 2,286 | 🐛 352 | 🌐 Swift | 📅 2026-11-30
+* [Mastodon](https://github.com/mastodon/mastodon-ios) ⭐ 2,287 | 🐛 352 | 🌐 Swift | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/mastodon-for-iphone/id1571998974)
   * `2026` `swift` `ipad`
   * ☆`2286`
-* [Simplenote](https://github.com/automattic/simplenote-ios) ⭐ 2,146 | 🐛 150 | 🌐 Swift | 📅 2026-11-26: Keep notes, lists, ideas & more (sync in the cloud) — includes sharing notes, collaboration
+* [Simplenote](https://github.com/automattic/simplenote-ios) ⭐ 2,147 | 🐛 150 | 🌐 Swift | 📅 2026-11-26: Keep notes, lists, ideas & more (sync in the cloud) — includes sharing notes, collaboration
   * \<a href=[https://simplenote.com/>\`https://simplenote.com/\`](https://simplenote.com/>`https://simplenote.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/simplenote/id289429962) [`Screenshot 1`](https://github.com/user-attachments/assets/ff7d9e88-4bd3-4810-aa9e-52c94414cf16)
   * `2026` `1password` `fabric` `crashlytics`
   * ☆`2146`
-* [IVPN](https://github.com/ivpn/ios-app) ⭐ 577 | 🐛 27 | 🌐 Swift | 📅 2026-11-03
+* [IVPN](https://github.com/ivpn/ios-app) ⭐ 576 | 🐛 27 | 🌐 Swift | 📅 2026-11-03
   * [` App Store`](https://apps.apple.com/app/ivpn-secure-vpn-for-privacy/id1193122683) [`Screenshot 1`](https://github.com/user-attachments/assets/b3db260b-3c94-4913-90c1-25f6c2e771f1)
   * `2026` `swift` `ipad`
   * ☆`577`
-* [Ultralytics YOLO](https://github.com/ultralytics/yolo-ios-app) ⭐ 537 | 🐛 4 | 🌐 Swift | 📅 2026-11-30: Ultralytics vision and AI
+* [Ultralytics YOLO](https://github.com/ultralytics/yolo-ios-app) ⭐ 540 | 🐛 4 | 🌐 Swift | 📅 2026-11-30: Ultralytics vision and AI
   * \<a href=[https://www.ultralytics.com/yolo>\`https://www.ultralytics.com/yolo\`](https://www.ultralytics.com/yolo>`https://www.ultralytics.com/yolo`)</a>
   * [` App Store`](https://apps.apple.com/app/ultralytics-yolo/id1452689527) [`Screenshot 1`](https://github.com/user-attachments/assets/d5dab2e7-f473-47ce-bc63-69bef89ba52a)
   * `2026` `swift`
@@ -2715,20 +2728,20 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id578665578) <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/6e/0c/05/6e0c054b-24d1-3796-4006-bd5078511a80/aaea1545-ccaf-42d3-8d9a-d3ef27417fa1_iphon65_4.6-en_us-01-promo.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/ee/f1/59/eef15998-8309-3e8b-b047-a8614645e30f/87522c7d-2998-41e2-882e-ea3f636ded44_iphon65_4.6-en_us-02-promo.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/2b/7b/87/2b7b8738-4ce9-dddf-24ff-73c9949e530e/ca775975-4ea7-4aa9-bf12-e5e012b53f72_iphon65_4.6-en_us-03-promo.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/6d/98/75/6d98752c-9602-a893-ec7b-03a9f93f9985/69f7a9d4-0416-4d4c-9bad-d3de10d9da31_iphon65_4.6-en_us-04-promo.png/460x0w.png'>`Screenshot 4`</a>
   * `2026` `swift` `objc`
   * ☆`421`
-* [DuckDuckGo browser](https://github.com/duckduckgo/apple-browsers) ⭐ 282 | 🐛 232 | 🌐 Swift | 📅 2026-12-01
+* [DuckDuckGo browser](https://github.com/duckduckgo/apple-browsers) ⭐ 283 | 🐛 234 | 🌐 Swift | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/duckduckgo-browser-search-ai/id663592361) [`Screenshot 1`](https://github.com/user-attachments/assets/c67787e0-97ef-40d4-89ad-deed9dfa3c98)
   * `2026` `swift` `ipad` `macos`
   * ☆`282`
-* [Nextcloud Talk](https://github.com/nextcloud/talk-ios) ⭐ 230 | 🐛 169 | 🌐 Swift | 📅 2026-11-30: Video & audio calls through Nextcloud
+* [Nextcloud Talk](https://github.com/nextcloud/talk-ios) ⭐ 230 | 🐛 170 | 🌐 Swift | 📅 2026-12-02: Video & audio calls through Nextcloud
   * \<a href=[https://nextcloud.com>\`https://nextcloud.com\`](https://nextcloud.com>`https://nextcloud.com`)</a>
   * [` App Store`](https://apps.apple.com/app/nextcloud-talk/id1296825574) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple122/v4/e3/82/1e/e3821efd-c7fe-d7ce-1416-a8ddc7b86a23/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple128/v4/a8/ba/96/a8ba9621-f390-9fda-27fb-2be07e57ccde/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/e3/ae/14/e3ae1453-2409-40d9-9d4b-e83da63d7f2c/mzl.luuiuato.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/07/0e/98/070e9847-526d-c901-b8fd-d3f50c03a718/mzl.renucwgu.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc`
   * ☆`230`
-* [Wire](https://github.com/wireapp/wire-ios) ⭐ 168 | 🐛 49 | 🌐 Swift | 📅 2026-11-30: Modern, private communications with crystal clear voice, video, group chats - always encrypted
+* [Wire](https://github.com/wireapp/wire-ios) ⭐ 169 | 🐛 42 | 🌐 Swift | 📅 2026-12-02: Modern, private communications with crystal clear voice, video, group chats - always encrypted
   * [` App Store`](https://apps.apple.com/app/wire/id930944768) <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*CEtofzY1rIOKuGT7JO3VkA.png'>`Screenshot 1`</a>
   * `2026` `swift` `carthage` `afnetworking` `purelayout`
   * ☆`168`
-* [kDrive](https://github.com/Infomaniak/ios-kDrive) ⭐ 87 | 🐛 7 | 🌐 Swift | 📅 2026-11-30: Secure cloud to collaborate online, access your documents and files on all your devices
+* [kDrive](https://github.com/Infomaniak/ios-kDrive) ⭐ 87 | 🐛 7 | 🌐 Swift | 📅 2026-12-02: Secure cloud to collaborate online, access your documents and files on all your devices
   * \<a href=[https://www.infomaniak.com/en/kdrive>\`https://www.infomaniak.com/en/kdrive\`](https://www.infomaniak.com/en/kdrive>`https://www.infomaniak.com/en/kdrive`)</a>
   * [` App Store`](https://apps.apple.com/app/infomaniak-kdrive/id1482778676) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple115/v4/fd/5e/eb/fd5eeb3a-6bef-a79f-b3f6-f6dacd824b8e/2da2a5e3-f988-4215-931a-58f58c9b9a66_mobile-6.5-1.png/600x0w.png'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple125/v4/8e/a7/72/8ea772cc-81d0-112f-ee4b-c475a92501bc/0c9b7def-a516-4116-92b4-7fa131519ac3_mobile-6.5-2.png/600x0w.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/c5/ca/17/c5ca17ff-2950-0ec1-ab91-4e02f8d0947f/1391ef65-23e7-44b7-9c64-62bb35d84f80_mobile-6.5-3.png/600x0w.png'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/d7/de/85/d7de854f-c3b4-269d-9777-0252d4933666/9eef055e-3d6b-4bf0-9ab4-a0d6d9b9055b_mobile-6.5-4.png/600x0w.png'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple115/v4/1a/cd/2a/1acd2a04-49eb-94f5-fca3-6fc9c1e4ada5/df89351c-147d-457f-ba48-e6765e6a24c2_mobile-6.5-5.png/600x0w.png'>`Screenshot 5`</a>
   * `2026` `swift`
@@ -2746,16 +2759,16 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Sill](https://github.com/Saffsanity/sill) ⭐ 5,220 | 🐛 208 | 🌐 Swift | 📅 2026-11-30: Shows any window from your Mac on your iPhone or iPad and lets you use it with touch, Apple Pencil, a trackpad and keys
+* [Sill](https://github.com/Saffsanity/sill) ⭐ 5,247 | 🐛 210 | 🌐 Swift | 📅 2026-11-30: Shows any window from your Mac on your iPhone or iPad and lets you use it with touch, Apple Pencil, a trackpad and keys
   * \<a href=[https://getsill.app>\`https://getsill.app\`](https://getsill.app>`https://getsill.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6816359860) <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg'>`Screenshot 5`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg'>`Screenshot 6`</a>
   * `2026` `swift` `swiftui` `ipad` `macos`
   * ☆`5204`
-* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) ⭐ 3,693 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-30: Chat with local LLMs, ask about photos, transcribe speech with Whisper and generate images with Stable Diffusion on the phone, offline, no account
+* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) ⭐ 3,730 | 🐛 148 | 🌐 TypeScript | 📅 2026-12-01: Chat with local LLMs, ask about photos, transcribe speech with Whisper and generate images with Stable Diffusion on the phone, offline, no account
   * [` App Store`](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/text-gen.gif'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/image-gen.gif'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/vision.gif'>`Screenshot 3`</a>
   * `2026` `react-native` `typescript` `llm` `ai`
   * ☆`3681`
-* [Foqos](https://github.com/awaseem/foqos) ⭐ 961 | 🐛 21 | 🌐 Swift | 📅 2026-11-30: Block distractions, lock apps behind the tap of a NFC tag
+* [Foqos](https://github.com/awaseem/foqos) ⭐ 964 | 🐛 22 | 🌐 Swift | 📅 2026-11-30: Block distractions, lock apps behind the tap of a NFC tag
   * [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`956`
@@ -2768,7 +2781,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id6754910103) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/9a/31/729a31f0-ad06-f50a-438a-0219998c38ad/4__U00283_U0029.png/600x1300bb-60.jpg'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`138`
-* [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app) ⭐ 105 | 🐛 17 | 🌐 Dart | 📅 2026-12-01: PDF editor for annotating documents and filling forms
+* [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app) ⭐ 105 | 🐛 22 | 🌐 Dart | 📅 2026-12-02: PDF editor for annotating documents and filling forms
   * \<a href=[https://dart-pdf.com/>\`https://dart-pdf.com/\`](https://dart-pdf.com/>`https://dart-pdf.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a>
 * [PomPadDo](https://github.com/amikhaylin/pompaddo) ⭐ 41 | 🐛 1 | 🌐 Swift | 📅 2026-11-25: A personal task manager / planner
@@ -2779,7 +2792,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id6773045286) [`Screenshot 1`](https://github.com/user-attachments/assets/083609a7-f841-4d2c-96dc-78c0d6c9de5a)
   * `2026` `swift` `swiftui` `apple-watch` `macos` `swiftui`
   * ☆`40`
-* [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) ⭐ 30 | 🐛 0 | 🌐 Swift | 📅 2026-11-30: Chat with your own PDFs, notes and scans on iPhone, iPad and Mac with Apple Intelligence; retrieval runs on the device, works offline, and every answer cites the page it came from
+* [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) ⭐ 30 | 🐛 0 | 🌐 Swift | 📅 2026-12-02: Chat with your own PDFs, notes and scans on iPhone, iPad and Mac with Apple Intelligence; retrieval runs on the device, works offline, and every answer cites the page it came from
   * \<a href=[https://openintelligence.me>\`https://openintelligence.me\`](https://openintelligence.me>`https://openintelligence.me`)</a>
   * [` App Store`](https://apps.apple.com/app/id6756559175) <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-cited-answer.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-library.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-answer-inspection.png'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `apple-intelligence` `foundation-models` `rag`
@@ -2788,7 +2801,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713) <a href='https://raw.githubusercontent.com/hooosberg/Rushi/main/posters/sheet-en.webp'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `swiftdata` `ipad` `multilingual`
   * ☆`27`
-* [ThumbFree](https://github.com/kabrapratik28/ThumbFree) ⭐ 27 | 🐛 4 | 🌐 Swift | 📅 2026-11-27: Keyboard that types what you say in any app; speech recognition runs on the phone, so it works offline
+* [ThumbFree](https://github.com/kabrapratik28/ThumbFree) ⭐ 27 | 🐛 4 | 🌐 Swift | 📅 2026-12-02: Keyboard that types what you say in any app; speech recognition runs on the phone, so it works offline
   * [` App Store`](https://apps.apple.com/app/id6817631006) <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-1-listening.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-2-typed.png'>`Screenshot 2`</a>
   * `2026` `swift` `swiftui` `coreml`
   * ☆`27`
@@ -2802,7 +2815,10 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/posato/id6812237585) <a href='https://raw.githubusercontent.com/dees91/posato/main/.github/assets/step-websites.png'>`Screenshot 1`</a>
   * `2026` `swift` `kotlin` `kotlin-multiplatform` `compose-multiplatform` `cloudkit`
   * ☆`6`
-* [JoeBro Mobile](https://github.com/joexk1/JoeBro-Mobile) ⭐ 4 | 🐛 0 | 🌐 Swift | 📅 2026-11-24: iPhone companion to the JoeBro Mac AI workspace; chats, agents and documents over your own network, no cloud
+* [Oralo](https://github.com/CH563/oralo) ⭐ 5 | 🐛 0 | 🌐 Swift | 📅 2026-11-23: AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
+  * [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a>
+  * `swift` `swiftui` `ai`
+* [JoeBro Mobile](https://github.com/joexk1/JoeBro-Mobile) ⭐ 4 | 🐛 0 | 🌐 Swift | 📅 2026-12-01: iPhone companion to the JoeBro Mac AI workspace; chats, agents and documents over your own network, no cloud
   * <a href='https://raw.githubusercontent.com/joexk1/JoeBro-Mobile/main/README_assets/phone-agent.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`4`
@@ -2829,10 +2845,10 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 * [TicTacToe](https://github.com/pointfreeco/swift-composable-architecture/tree/master/Examples/TicTacToe) ⭐ 15,046 | 🐛 30 | 🌐 Swift | 📅 2026-11-05: Demonstrate how to build a full, moderately complex application in the Composable Architecture
   * `swift`
-* [30 mini Swift Apps for self-study](https://github.com/soapyigu/Swift-30-Projects) ⭐ 8,281 | 🐛 8 | 🌐 Swift | 📅 2023-06-07
+* [30 mini Swift Apps for self-study](https://github.com/soapyigu/Swift-30-Projects) ⭐ 8,280 | 🐛 8 | 🌐 Swift | 📅 2023-06-07
   * `2023` `swift`
   * ☆`8281`
-* [Template using Clean Architecture and MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM) ⭐ 4,413 | 🐛 10 | 🌐 Swift | 📅 2026-10-11
+* [Template using Clean Architecture and MVVM](https://github.com/kudoleh/iOS-Clean-Architecture-MVVM) ⭐ 4,414 | 🐛 10 | 🌐 Swift | 📅 2026-10-11
   * `2026` `swift` `mvvm` `clean-architecture`
   * ☆`4413`
 * [Swift-Demos](https://github.com/Lax/Learn-iOS-Swift-by-Examples) ⭐ 3,767 | 🐛 2 | 🌐 Swift | 📅 2023-05-24: Mirror of Apple sample code
@@ -3004,29 +3020,29 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * \<a href=[https://getoutline.org>\`https://getoutline.org\`](https://getoutline.org>`https://getoutline.org`)</a>
   * `2026` `cordova`
   * ☆`9297`
-* [Keybase](https://github.com/keybase/client) ⭐ 9,272 | 🐛 4,289 | 🌐 Go | 📅 2026-11-30
+* [Keybase](https://github.com/keybase/client) ⭐ 9,271 | 🐛 4,291 | 🌐 Go | 📅 2026-12-01
   * [` App Store`](https://apps.apple.com/app/keybase-crypto-for-everyone/id1044461770)
   * `2026` `react-native`
   * ☆`9272`
-* [Tutanota](https://github.com/tutao/tutanota) ⭐ 8,226 | 🐛 964 | 🌐 TypeScript | 📅 2026-11-30: End-to-end encrypted email
+* [Tutanota](https://github.com/tutao/tutanota) ⭐ 8,232 | 🐛 960 | 🌐 TypeScript | 📅 2026-12-02: End-to-end encrypted email
   * \<a href=[https://tutanota.com/>\`https://tutanota.com/\`](https://tutanota.com/>`https://tutanota.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id922429609) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/9e/10/b6/9e10b656-8e6e-b4b8-bdce-5f787f12d25e/mzl.utcbsrcn.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/40/cc/5f/40cc5f60-4d7a-cb19-ddb5-fb9e92de9205/mzl.xpwjvrke.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/a8/c5/a2/a8c5a2de-33fc-1fad-7f5d-3f1579bc3fc3/mzl.xvkhmgab.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/be/32/0a/be320a6b-a860-a359-5c33-38bba742aef1/mzl.vgjqcasc.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `javascript` `cordova` `iphone` `ipad`
   * ☆`8223`
-* [Mullvad VPN](https://github.com/mullvad/mullvadvpn-app) ⭐ 7,831 | 🐛 160 | 🌐 Rust | 📅 2026-11-30
+* [Mullvad VPN](https://github.com/mullvad/mullvadvpn-app) ⭐ 7,836 | 🐛 164 | 🌐 Rust | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/us/app/mullvad-vpn/id1488466513) <a href='https://mullvad.net/media/uploads/2020/04/08/mullvad-vpn-ios-connected.PNG'>`Screenshot 1`</a>  <a href='https://mullvad.net/media/uploads/2020/04/08/mullvad-vpn-ios-login.PNG'>`Screenshot 2`</a>  <a href='https://mullvad.net/media/uploads/2020/04/08/mullvad-vpn-ios-location-server.PNG'>`Screenshot 3`</a>
   * `2026` `swift`
   * ☆`7828`
-* [ProtonMail](https://github.com/ProtonMail/ios-mail) ⭐ 1,631 | 🐛 78 | 🌐 Swift | 📅 2026-05-08: Encrypted Email
+* [ProtonMail](https://github.com/ProtonMail/ios-mail) ⭐ 1,632 | 🐛 78 | 🌐 Swift | 📅 2026-05-08: Encrypted Email
   * \<a href=[https://protonmail.com/>\`https://protonmail.com/\`](https://protonmail.com/>`https://protonmail.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id979659905) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/1d/c0/ba/1dc0bacb-bd7e-bfb3-4a14-ab9cdfd6336d/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/9c/e3/23/9ce32347-1f99-dfa0-2434-c032e6264eda/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/11/33/5c/11335cff-69e3-6a55-3248-ebe2e98c4e87/pr_source.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/bc/08/4b/bc084bb4-d8d1-26aa-606f-03de254a345d/pr_source.png/460x0w.png'>`Screenshot 4`</a>
   * `2026` `swift` `iphone` `ipad` `dompurify` `afnetworking` `flanimatedimage`
   * ☆`1631`
-* [WireGuard](https://github.com/WireGuard/wireguard-apple) ⭐ 1,440 | 🐛 28 | 🌐 Swift | 📅 2024-08-09: WireGuard: fast, modern, secure VPN tunnel (less battery consumption than OpenVPN)
+* [WireGuard](https://github.com/WireGuard/wireguard-apple) ⭐ 1,442 | 🐛 28 | 🌐 Swift | 📅 2024-08-09: WireGuard: fast, modern, secure VPN tunnel (less battery consumption than OpenVPN)
   * [` App Store`](https://apps.apple.com/app/wireguard/id1441195209) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/f9e45058-bd35-4626-b5c9-12f8ba174f63)
   * `2024` `swift`
   * ☆`1437`
-* [Passepartout](https://github.com/partout-io/passepartout) ⭐ 1,406 | 🐛 110 | 🌐 C++ | 📅 2026-11-30: User-friendly OpenVPN app
+* [Passepartout](https://github.com/partout-io/passepartout) ⭐ 1,407 | 🐛 110 | 🌐 C++ | 📅 2026-12-01: User-friendly OpenVPN app
   * [` App Store`](https://apps.apple.com/app/passepartout-vpn-client/id1433648537) [`Screenshot 1`](https://github.com/user-attachments/assets/c57fbc5f-07fa-418f-abdf-43befda35af2)
   * `2026` `swift`
   * ☆`1405`
@@ -3035,26 +3051,26 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/lockdown-apps/id1469783711) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/b2e713a8-4cf2-41e9-8ddc-fa87a2ea5282)
   * `2025` `swift`
   * ☆`947`
-* [iCepa](https://github.com/iCepa/iCepa) ⭐ 771 | 🐛 1 | 🌐 Swift | 📅 2024-06-02: System-wide VPN based Tor client
+* [iCepa](https://github.com/iCepa/iCepa) ⭐ 772 | 🐛 1 | 🌐 Swift | 📅 2024-06-02: System-wide VPN based Tor client
   * `2024` `swift` `tor`
   * ☆`771`
-* [ProtonVPN](https://github.com/ProtonVPN/ios-mac-app) ⭐ 681 | 🐛 10 | 🌐 Swift | 📅 2026-11-03
+* [ProtonVPN](https://github.com/ProtonVPN/ios-mac-app) ⭐ 682 | 🐛 10 | 🌐 Swift | 📅 2026-11-03
   * \<a href=[https://protonvpn.com/>\`https://protonvpn.com/\`](https://protonvpn.com/>`https://protonvpn.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id1437005085) <a href='https://user-images.githubusercontent.com/4723115/137601688-ab7d6dbf-46c3-42f7-9b87-ea5e6d9896ea.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`680`
-* [IVPN](https://github.com/ivpn/ios-app) ⭐ 577 | 🐛 27 | 🌐 Swift | 📅 2026-11-03
+* [IVPN](https://github.com/ivpn/ios-app) ⭐ 576 | 🐛 27 | 🌐 Swift | 📅 2026-11-03
   * [` App Store`](https://apps.apple.com/app/ivpn-secure-vpn-for-privacy/id1193122683) [`Screenshot 1`](https://github.com/user-attachments/assets/b3db260b-3c94-4913-90c1-25f6c2e771f1)
   * `2026` `swift` `ipad`
   * ☆`577`
-* [Tofu Authenticator](https://github.com/iKenndac/Tofu) ⭐ 546 | 🐛 15 | 🌐 Swift | 📅 2026-11-29: Easy-to-use two-factor authentication
+* [Tofu Authenticator](https://github.com/iKenndac/Tofu) ⭐ 548 | 🐛 15 | 🌐 Swift | 📅 2026-12-01: Easy-to-use two-factor authentication
   * [` App Store`](https://apps.apple.com/app/tofu-authenticator/id1082229305) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/2c5a3cce-9c17-4c58-b71d-0ac2a990848b)
   * `2026` `swift` `2fa`
   * ☆`545`
 * [DNSCloak](https://github.com/s-s/dnscloak) ⭐ 361 | 🐛 40 | 🌐 Objective-C | 📅 2020-11-01: Override & secure DNS queries
   * `2020` `objc` `cordova`
   * ☆`361`
-* [Orbot VPN](https://github.com/guardianproject/orbot-apple) ⭐ 321 | 🐛 7 | 🌐 Swift | 📅 2026-11-26
+* [Orbot VPN](https://github.com/guardianproject/orbot-apple) ⭐ 321 | 🐛 8 | 🌐 Swift | 📅 2026-11-26
   * [` App Store`](https://apps.apple.com/app/orbot/id1609461599)
   * `2026` `swift`
   * ☆`321`
@@ -3063,7 +3079,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id456755037) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/da/26/c7/da26c749-b889-37a7-9e2f-62c73bcfba3d/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/a1/89/75/a18975f9-b682-9c9b-5f2e-96389f66fec6/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/87/60/24/876024e2-5338-26c9-7e08-7415068a08e0/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/a5/1d/29/a51d297d-74c8-4086-7585-263c2c1ea494/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/df/a7/52/dfa7524e-313e-ff82-d615-f95cd5149dc9/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `objc`
   * ☆`296`
-* [SimpleLogin](https://github.com/simple-login/Simple-Login-iOS) ⭐ 183 | 🐛 6 | 🌐 Swift | 📅 2026-11-23: Protect your email with aliases and more. Its Share Extension helps you create aliases on the fly without leaving your favorite browser
+* [SimpleLogin](https://github.com/simple-login/Simple-Login-iOS) ⭐ 184 | 🐛 6 | 🌐 Swift | 📅 2026-11-23: Protect your email with aliases and more. Its Share Extension helps you create aliases on the fly without leaving your favorite browser
   * \<a href=[https://simplelogin.io/>\`https://simplelogin.io/\`](https://simplelogin.io/>`https://simplelogin.io/`)</a>
   * [` App Store`](https://apps.apple.com/app/simplelogin-anti-spam/id1494359858) <a href='https://raw.githubusercontent.com/ntnhon/TarotCodexPublicImages/master/SL/1.png'>`Screenshot 1`</a>
   * `2026` `swift`
@@ -3079,7 +3095,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [FileManager](https://github.com/xsxs18-dev/FileManager) ⭐ 9 | 🐛 0 | 🌐 Swift | 📅 2026-11-03: Local, sideloaded file manager with Face ID-locked folders, a hidden vault, real password-protected PDFs, and AES-256 encrypted zips
   * `2026` `swift` `swiftui`
   * ☆`9`
-* [Resecta](https://github.com/Merlin1A/resecta) ⭐ 3 | 🐛 4 | 🌐 Swift | 📅 2026-12-01: Redact PDFs on the device: marked regions are overwritten in the page pixels, then the exported file is re-opened and checked for text that remains
+* [Resecta](https://github.com/Merlin1A/resecta) ⭐ 3 | 🐛 4 | 🌐 Swift | 📅 2026-12-02: Redact PDFs on the device: marked regions are overwritten in the page pixels, then the exported file is re-opened and checked for text that remains
   * \<a href=[https://resecta.app>\`https://resecta.app\`](https://resecta.app>`https://resecta.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6786922787) <a href='https://raw.githubusercontent.com/Merlin1A/resecta/main/.github/assets/readme-home.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `pdfkit` `vision`
@@ -3109,16 +3125,16 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [AliasVault](https://github.com/aliasvault/aliasvault) ⭐ 3,606 | 🐛 190 | 🌐 TypeScript | 📅 2026-12-01: Privacy-first password manager with built-in email aliasing
+* [AliasVault](https://github.com/aliasvault/aliasvault) ⭐ 3,611 | 🐛 192 | 🌐 TypeScript | 📅 2026-12-02: Privacy-first password manager with built-in email aliasing
   * [` App Store`](https://apps.apple.com/app/aliasvault/id6745490915) <a href='https://raw.githubusercontent.com/aliasvault/aliasvault/main/docs/static/assets/img/screenshot.png'>`Screenshot 1`</a>
   * `2026` `react-native`
   * ☆`3600`
-* [Padlock](https://github.com/padloc/padloc) ⭐ 2,948 | 🐛 98 | 🌐 JavaScript | 📅 2026-11-30: A minimalist open source password manager
+* [Padlock](https://github.com/padloc/padloc) ⭐ 2,948 | 🐛 100 | 🌐 JavaScript | 📅 2026-12-02: A minimalist open source password manager
   * \<a href=[https://padloc.app/>\`https://padloc.app/\`](https://padloc.app/>`https://padloc.app/`)</a>
   * <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/af/bd/5d/afbd5d00-6c4d-8edf-ff9b-552df523d573/mzl.fszireix.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/6d/82/e2/6d82e289-2522-38f2-9473-65f41700ba12/mzl.xvlxfqzn.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/c4/f8/9c/c4f89c59-827f-3b1f-c426-3964c52ab4ac/mzl.pdmecikv.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/5a/9e/18/5a9e1873-9ac8-80d7-0fc9-64d3ad8784e8/mzl.zwomnhtr.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `javascript` `cordova` `iphone` `ipad`
   * ☆`2948`
-* [KeePassium](https://github.com/keepassium/KeePassium) ⭐ 1,773 | 🐛 110 | 🌐 Swift | 📅 2026-05-23: KeePass-compatible password manager with support for automatic database synchronization, respect to privacy and premium user experience
+* [KeePassium](https://github.com/keepassium/KeePassium) ⭐ 1,776 | 🐛 110 | 🌐 Swift | 📅 2026-05-23: KeePass-compatible password manager with support for automatic database synchronization, respect to privacy and premium user experience
   * \<a href=[https://keepassium.com/>\`https://keepassium.com/\`](https://keepassium.com/>`https://keepassium.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/keepassium-password-manager/id1435127111) <a href='https://keepassium.com/img/github/unlock-db_w250.png'>`Screenshot 1`</a>
   * `2026` `swift`
@@ -3128,7 +3144,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/pass-password-store/id1205820573) <a href='https://raw.githubusercontent.com/mssun/passforios/master/img/screenshot1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mssun/passforios/master/img/screenshot2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/mssun/passforios/master/img/screenshot3.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/mssun/passforios/master/img/screenshot4.png'>`Screenshot 4`</a>
   * `2026` `swift` `carthage` `keychainaccess` `onetimepassword`
   * ☆`1649`
-* [Strongbox](https://github.com/strongbox-password-safe/Strongbox) ⭐ 1,479 | 🐛 235 | 🌐 Objective-C | 📅 2026-07-17: A Safe Client for KeePass/Password
+* [Strongbox](https://github.com/strongbox-password-safe/Strongbox) ⭐ 1,480 | 🐛 235 | 🌐 Objective-C | 📅 2026-07-17: A Safe Client for KeePass/Password
   * \<a href=[https://strongboxsafe.com/>\`https://strongboxsafe.com/\`](https://strongboxsafe.com/>`https://strongboxsafe.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/strongbox-password-safe/id897283731) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/77/67/c3/7767c3b9-09f8-8af0-3389-a01f4a3b3265/mzl.wkjuejow.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/4a/55/08/4a5508a9-e74c-8cac-8499-c09f375c205c/mzl.rimzypzn.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/d2/9b/58/d29b58d3-30a2-9bfc-7c11-dac8d281bf43/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/89/fe/33/89fe3374-808d-7583-b4de-ec24198506a1/mzl.xdysdjdb.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc`
@@ -3142,11 +3158,11 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/id766157276) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/89/b8/5b/89b85bf2-395f-6b30-a62b-48cfa15803ab/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/8f/78/ae/8f78aefc-9fb3-ed73-d5d8-ee768073869d/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/2f/b0/11/2fb0114c-bce3-0122-9871-0bb88a95802d/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `2fa`
   * ☆`873`
-* [FreeOTP Authenticator](https://github.com/freeotp/freeotp-ios) ⭐ 773 | 🐛 162 | 🌐 Swift | 📅 2026-09-14: Two-Factor Authentication
+* [FreeOTP Authenticator](https://github.com/freeotp/freeotp-ios) ⭐ 773 | 🐛 160 | 🌐 Swift | 📅 2026-12-01: Two-Factor Authentication
   * [` App Store`](https://apps.apple.com/app/freeotp/id872559395) <a href='https://user-images.githubusercontent.com/4723115/146823923-adf76295-18e8-43e5-8d75-27ef5a8c0822.png'>`Screenshot 1`</a>
   * `2026` `swift` `2fa` `moa`
   * ☆`773`
-* [Bitwarden](https://github.com/bitwarden/ios) ⭐ 748 | 🐛 140 | 🌐 Swift | 📅 2026-11-30: Password Manager and Authenticator
+* [Bitwarden](https://github.com/bitwarden/ios) ⭐ 749 | 🐛 138 | 🌐 Swift | 📅 2026-12-01: Password Manager and Authenticator
   * \<a href=[https://bitwarden.com>\`https://bitwarden.com\`](https://bitwarden.com>`https://bitwarden.com`)</a>
   * [` App Store`](https://apps.apple.com/app/bitwarden-free-password-manager/id1137397744) <a href='https://raw.githubusercontent.com/bitwarden/ios/main/.github/images/ios-dark.png'>`Screenshot 1`</a>
   * `2026` `swift`
@@ -3169,7 +3185,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [WooCommerce](https://github.com/woocommerce/woocommerce-ios) ⭐ 357 | 🐛 67 | 🌐 Swift | 📅 2026-12-01: Manage orders, receive sales notifications, and view key metrics
+* [WooCommerce](https://github.com/woocommerce/woocommerce-ios) ⭐ 356 | 🐛 60 | 🌐 Swift | 📅 2026-12-02: Manage orders, receive sales notifications, and view key metrics
   * [` App Store`](https://apps.apple.com/app/id1389130815) <a href='https://docs.woocommerce.com/wp-content/uploads/2019/01/mystore-ios.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`357`
@@ -3182,7 +3198,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Bluesky Social](https://github.com/bluesky-social/social-app) ⭐ 18,423 | 🐛 2,466 | 🌐 TypeScript | 📅 2026-12-01
+* [Bluesky Social](https://github.com/bluesky-social/social-app) ⭐ 18,424 | 🐛 2,474 | 🌐 TypeScript | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/bluesky-social/id6444370199) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/8a73b9fb-4708-4ce5-b241-bb8da41feebd)
   * `2026` `typescript` `react-native`
   * ☆`18421`
@@ -3199,7 +3215,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/critical-maps/id918669647) [`Screenshot 1`](https://github.com/user-attachments/assets/714ed171-9871-4ca3-8db9-45740fc55972)
   * `2026` `swift` `swiftui` `combine` `tca` `snapshottesting`
   * ☆`322`
-* [Mlem](https://github.com/mlemgroup/mlem) ⭐ 252 | 🐛 473 | 🌐 Swift | 📅 2026-11-30: A Lemmy client
+* [Mlem](https://github.com/mlemgroup/mlem) ⭐ 252 | 🐛 474 | 🌐 Swift | 📅 2026-12-02: A Lemmy client
   * [` App Store`](https://apps.apple.com/app/id6450543782) <a href='https://mlem.group/screenshots/showcase/feeds.jpeg'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`252`
@@ -3210,7 +3226,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/draese/TwitterSentiment/blob/main/doc/screenshot.png) ⭐ 15 | 🐛 0 | 🌐 Swift | 📅 2022-01-19
   * `2022` `swift`
   * ☆`15`
-* [Kith](https://github.com/sarthakagrawal927/kith) ⭐ 0 | 🐛 0 | 🌐 Swift | 📅 2026-10-29: Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person
+* [Kith](https://github.com/sarthakagrawal927/kith) ⚠️ Archived: Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person
   * <a href='https://raw.githubusercontent.com/Significant-Hobbies/kith/main/ios/artifacts/simulator/constellation.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `cloudkit`
 * [Unreeled](https://github.com/Mdavoigneau/Unreeled) ⭐ 0 | 🐛 0 | 🌐 Swift | 📅 2026-11-18: Instagram client that shows only the people you follow, with no Reels feed, Explore, suggested posts or ads
@@ -3222,11 +3238,11 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 <https://joinmastodon.org> — [back to top](#readme)
 
-* [Ice Cubes](https://github.com/Dimillian/IceCubesApp) ⭐ 7,112 | 🐛 615 | 🌐 Swift | 📅 2026-10-13
+* [Ice Cubes](https://github.com/Dimillian/IceCubesApp) ⭐ 7,114 | 🐛 614 | 🌐 Swift | 📅 2026-10-13
   * <a href='https://raw.githubusercontent.com/Dimillian/IceCubesApp/main/Images/promo.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`7109`
-* [iMast for Mastodon](https://github.com/cinderella-project/iMast) ⭐ 121 | 🐛 55 | 🌐 Swift | 📅 2026-11-07
+* [iMast for Mastodon](https://github.com/cinderella-project/iMast) ⭐ 122 | 🐛 55 | 🌐 Swift | 📅 2026-11-07
   * `2026` `swift` `swiftlint` `alamofire` `grdb`
   * ☆`121`
 * [11t](https://github.com/jeroensmeets/11t) ⭐ 95 | 🐛 0 | 🌐 Dart | 📅 2022-04-26
@@ -3241,17 +3257,17 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Super Productivity](https://github.com/super-productivity/super-productivity) ⭐ 24,238 | 🐛 1,292 | 🌐 TypeScript | 📅 2026-11-30: To-do list and time tracker with timeboxing, a Pomodoro timer and Jira, GitHub and GitLab integrations; works offline, no account needed
+* [Super Productivity](https://github.com/super-productivity/super-productivity) ⭐ 24,283 | 🐛 1,315 | 🌐 TypeScript | 📅 2026-12-02: To-do list and time tracker with timeboxing, a Pomodoro timer and Jira, GitHub and GitLab integrations; works offline, no account needed
   * \<a href=[https://super-productivity.com>\`https://super-productivity.com\`](https://super-productivity.com>`https://super-productivity.com`)</a>
   * [` App Store`](https://apps.apple.com/app/super-productivity/id1482572463) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/04/73/e3047345-c483-2727-2ec3-c0b7982b36dc/08-today.png/230x499bb.jpg'>`Screenshot 1`</a>
   * `2026` `capacitor` `angular` `typescript` `ipad`
   * ☆`24196`
-* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,728 | 🐛 96 | 🌐 Dart | 📅 2026-12-01: Offline-first micro-habit tracker
+* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01: Offline-first micro-habit tracker
   * \<a href=[https://testflight.apple.com/join/aJ5PWqaR>\`https://testflight.apple.com/join/aJ5PWqaR\`](https://testflight.apple.com/join/aJ5PWqaR>`https://testflight.apple.com/join/aJ5PWqaR`)</a>
   * [` App Store`](https://apps.apple.com/app/table-habit/id6744886469) [`Screenshot 1`](https://github.com/user-attachments/assets/4e5d2110-52fa-430d-a956-1027c98cd5e9)
   * `2026` `flutter` `dart`
   * ☆`1725`
-* [Habo](https://github.com/xpavle00/Habo) ⭐ 1,580 | 🐛 30 | 🌐 Dart | 📅 2026-11-16: Minimalistic habit tracker
+* [Habo](https://github.com/xpavle00/Habo) ⭐ 1,583 | 🐛 30 | 🌐 Dart | 📅 2026-11-16: Minimalistic habit tracker
   * \<a href=[https://habo.space>\`https://habo.space\`](https://habo.space>`https://habo.space`)</a>
   * [` App Store`](https://apps.apple.com/us/app/habo-habit-tracker/id1670223360) <a href='https://habo.space/images/mockups/mockup2_hu_128f21691bd29adf.webp'>`Screenshot 1`</a>
   * `2026` `flutter` `dart`
@@ -3305,38 +3321,38 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Joplin](https://github.com/laurent22/joplin) ⭐ 57,434 | 🐛 671 | 🌐 TypeScript | 📅 2026-12-01: Note taking and to-do with synchronisation capabilities
+* [Joplin](https://github.com/laurent22/joplin) ⭐ 57,448 | 🐛 664 | 🌐 TypeScript | 📅 2026-12-02: Note taking and to-do with synchronisation capabilities
   * \<a href=[https://joplinapp.org/>\`https://joplinapp.org/\`](https://joplinapp.org/>`https://joplinapp.org/`)</a>
   * [` App Store`](https://apps.apple.com/app/joplin/id1315599797) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/db/aa/50/dbaa50be-e23a-d283-da53-f8cd9528c169/pr_source.jpg/300x0w.jpg'>`Screenshot 1`</a>
   * `2026` `react-native`
   * ☆`57422`
-* [Logseq](https://github.com/logseq/logseq) ⭐ 45,764 | 🐛 927 | 🌐 Clojure | 📅 2026-12-01: Outliner that works on top of local plain-text Markdown and Org-mode files
+* [Logseq](https://github.com/logseq/logseq) ⭐ 45,776 | 🐛 926 | 🌐 Clojure | 📅 2026-12-02: Outliner that works on top of local plain-text Markdown and Org-mode files
   * [` App Store`](https://apps.apple.com/app/logseq/id1601013908) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/79fd777e-caf7-4021-badf-8b5ca12b9a7a)
   * `2026` `react-native`
   * ☆`45757`
-* [Notesnook](https://github.com/streetwriters/notesnook) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30: End-to-end encrypted and private note taking alternative to Evernote
-  * [` App Store`](https://apps.apple.com/app/notesnook-keep-notes-private/id1544027013) [`Screenshot 1`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30  [`Screenshot 2`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30  [`Screenshot 3`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30  [`Screenshot 4`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30  [`Screenshot 5`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30  [`Screenshot 6`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30  [`Screenshot 7`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg?raw=true) ⭐ 14,983 | 🐛 1,186 | 🌐 TypeScript | 📅 2026-11-30
+* [Notesnook](https://github.com/streetwriters/notesnook) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02: End-to-end encrypted and private note taking alternative to Evernote
+  * [` App Store`](https://apps.apple.com/app/notesnook-keep-notes-private/id1544027013) [`Screenshot 1`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02  [`Screenshot 2`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02  [`Screenshot 3`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02  [`Screenshot 4`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02  [`Screenshot 5`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02  [`Screenshot 6`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02  [`Screenshot 7`](https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg?raw=true) ⭐ 14,991 | 🐛 1,192 | 🌐 TypeScript | 📅 2026-12-02
   * \<a href=[https://notesnook.com>\`https://notesnook.com\`](https://notesnook.com>`https://notesnook.com`)</a>
   * `2026` `react-native`
   * ☆`14982`
-* [NoteGen](https://github.com/codexu/note-gen) ⭐ 13,083 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-29: Capture scattered information and organize it into Markdown notes with AI
+* [NoteGen](https://github.com/codexu/note-gen) ⭐ 13,086 | 🐛 102 | 🌐 TypeScript | 📅 2026-11-29: Capture scattered information and organize it into Markdown notes with AI
   * \<a href=[https://notegen.top/>\`https://notegen.top/\`](https://notegen.top/>`https://notegen.top/`)</a>
   * <a href='https://s2.loli.net/2025/12/22/jlpEP2c6ogwHhIA.png'>`Screenshot 1`</a>
   * `2026` `typescript` `rust`
   * ☆`13080`
-* [FSNotes](https://github.com/glushchenko/fsnotes) ⭐ 7,618 | 🐛 4 | 🌐 Swift | 📅 2026-11-30: Notes manager
+* [FSNotes](https://github.com/glushchenko/fsnotes) ⭐ 7,619 | 🐛 4 | 🌐 Swift | 📅 2026-12-01: Notes manager
   * [` App Store`](https://apps.apple.com/app/fsnotes-manager/id1346501102) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/f9/72/00/f972005b-5a6b-fc54-b68e-f6a704f82f1f/mzl.kxlcltgy.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/ee/fd/a8/eefda80f-f32b-94e4-27f3-e4a3fa8b1079/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/95/a0/73/95a0739c-7e40-2e7d-787b-52e59b3d8581/mzl.srqiktcn.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/0e/b1/61/0eb1619e-2e6a-234f-06a6-eefafcad478c/mzl.ihcrhigp.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/60/09/11/60091180-1755-60ca-b390-3223f4ac8b34/mzl.vbvqksns.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `swift`
   * ☆`7611`
-* [Standard Notes](https://github.com/standardnotes/app) ⭐ 6,741 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-30: Notes app with focus on longevity, portability & privacy
+* [Standard Notes](https://github.com/standardnotes/app) ⭐ 6,744 | 🐛 101 | 🌐 TypeScript | 📅 2026-11-30: Notes app with focus on longevity, portability & privacy
   * [` App Store`](https://apps.apple.com/app/standard-notes/id1285392450) <a href='https://is1.mzstatic.com/image/thumb/Purple118/v4/20/d6/3e/20d63e81-ad02-c057-a4d8-fa105f8fff22/source/392x696bb.jpg'>`Screenshot 1`</a>
   * `2026` `react-native`
   * ☆`6741`
-* [Saber](https://github.com/saber-notes/saber) ⭐ 5,098 | 🐛 427 | 🌐 Dart | 📅 2026-12-01: Take handwritten notes with the same functionalities as typed ones
+* [Saber](https://github.com/saber-notes/saber) ⭐ 5,109 | 🐛 430 | 🌐 Dart | 📅 2026-12-01: Take handwritten notes with the same functionalities as typed ones
   * [` App Store`](https://apps.apple.com/app/saber-handwritten-notes/id1671523739) <a href='https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/1_home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/2_editor.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/3_login.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/saber-notes/saber/main/metadata/en-US/images/phoneScreenshots/4_settings.png'>`Screenshot 4`</a>
   * `2026` `dart`
   * ☆`5096`
-* [Simplenote](https://github.com/automattic/simplenote-ios) ⭐ 2,146 | 🐛 150 | 🌐 Swift | 📅 2026-11-26: Keep notes, lists, ideas & more (sync in the cloud) — includes sharing notes, collaboration
+* [Simplenote](https://github.com/automattic/simplenote-ios) ⭐ 2,147 | 🐛 150 | 🌐 Swift | 📅 2026-11-26: Keep notes, lists, ideas & more (sync in the cloud) — includes sharing notes, collaboration
   * \<a href=[https://simplenote.com/>\`https://simplenote.com/\`](https://simplenote.com/>`https://simplenote.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/simplenote/id289429962) [`Screenshot 1`](https://github.com/user-attachments/assets/ff7d9e88-4bd3-4810-aa9e-52c94414cf16)
   * `2026` `1password` `fabric` `crashlytics`
@@ -3361,7 +3377,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/logger-notes/id1364248334) [`Screenshot 1`](https://github.com/nathanborror/logger/raw/master/static/2021-03-29%20Logger.png?raw=true) ⭐ 73 | 🐛 0 | 🌐 Swift | 📅 2021-04-10
   * `2021` `swift` `go` `golang`
   * ☆`73`
-* [Pinto Notes](https://github.com/pinto-notes/pinto-notes) ⭐ 44 | 🐛 8 | 🌐 Swift | 📅 2026-11-30: Notes with folders, checklists and tables that imports Apple Notes and lets ChatGPT, Claude and other AI apps read and edit your notes after you approve them
+* [Pinto Notes](https://github.com/pinto-notes/pinto-notes) ⭐ 44 | 🐛 8 | 🌐 Swift | 📅 2026-12-02: Notes with folders, checklists and tables that imports Apple Notes and lets ChatGPT, Claude and other AI apps read and edit your notes after you approve them
   * \<a href=[https://pintonotes.com>\`https://pintonotes.com\`](https://pintonotes.com>`https://pintonotes.com`)</a>
   * [` App Store`](https://apps.apple.com/app/id6817253103) <a href='https://raw.githubusercontent.com/pinto-notes/pinto-notes/main/docs/images/iphone-lisbon.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `macos` `mcp`
@@ -3371,7 +3387,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/earnote/id6815681807) <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-rec-en.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-note-en.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-cards-en.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `whisper` `mlx`
   * ☆`21`
-* [Theo Notes](https://github.com/jankutschera/theonotes) ⭐ 4 | 🐛 0 | 🌐 Swift | 📅 2026-11-26: Markdown notes with nested tags, wiki links, search inside images and scanned PDFs, locked notes, iCloud sync and an Apple Watch app
+* [Theo Notes](https://github.com/jankutschera/theonotes) ⭐ 9 | 🐛 0 | 🌐 Swift | 📅 2026-12-01: Markdown notes with nested tags, wiki links, search inside images and scanned PDFs, locked notes, iCloud sync and an Apple Watch app
   * \<a href=[https://theonotes.app>\`https://theonotes.app\`](https://theonotes.app>`https://theonotes.app`)</a>
   * [` App Store`](https://apps.apple.com/app/id6832478875) <a href='https://raw.githubusercontent.com/jankutschera/theonotes/main/docs/readme/iphone-recipe.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `cloudkit` `markdown` `watchos`
@@ -3406,10 +3422,10 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [Flight Search](https://github.com/MarcinusX/flutter_ui_challenge_flight_search) ⭐ 1,003 | 🐛 5 | 🌐 Dart | 📅 2021-07-10
+* [Flight Search](https://github.com/MarcinusX/flutter_ui_challenge_flight_search) ⭐ 1,002 | 🐛 5 | 🌐 Dart | 📅 2021-07-10
   * `2021` `flutter` `dart`
   * ☆`1003`
-* [Waytrace](https://github.com/lxyeternal/PathTracker) ⭐ 291 | 🐛 5 | 🌐 Swift | 📅 2026-11-29: Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
+* [Waytrace](https://github.com/lxyeternal/PathTracker) ⭐ 337 | 🐛 6 | 🌐 Swift | 📅 2026-11-29: Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
   * [` App Store`](https://apps.apple.com/app/id6827694426) <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/3.jpg'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `swiftdata` `cloudkit` `mapkit` `watchos` `ios26`
   * ☆`288`
@@ -3434,7 +3450,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/tropos-weather-forecasts-for/id955209376) <a href='https://a2.mzstatic.com/us/r30/Purple5/v4/8b/3e/bd/8b3ebd2c-9dfe-1ce5-cdf5-8c89d854e375/screen696x696.jpeg'>`Screenshot 1`</a>  <a href='https://a3.mzstatic.com/us/r30/Purple5/v4/e6/4f/36/e64f369d-d453-f007-dd15-361d21641116/screen696x696.jpeg'>`Screenshot 2`</a>
   * `2021` `dark sky api (forecast api)` `reactivecocoa`
   * ☆`1495`
-* [OSS Weather](https://github.com/ossappscollective/oss-weather) ⭐ 492 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-26
+* [OSS Weather](https://github.com/ossappscollective/oss-weather) ⭐ 494 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-26
   * [` App Store`](https://apps.apple.com/app/oss-weather/id1499117252) [`Screenshot 1`](https://github.com/user-attachments/assets/396957e5-9c53-4049-abc3-eb538e07837b)
   * `2026` `nativescript`
   * ☆`491`
@@ -3442,7 +3458,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/AlexeyVoronov96/NewsApp-With-SwiftUI-And-Combine/raw/master/NewsApp%20With%20SwiftUI%20Framework/ScreenShots/OverviewTab.png) ⭐ 473 | 🐛 2 | 🌐 Swift | 📅 2022-07-16
   * `2022` `swift` `swiftui` `combine`
   * ☆`473`
-* [Oscar Weather](https://github.com/strumswell/oscar-weather) ⭐ 58 | 🐛 2 | 🌐 Swift | 📅 2026-11-30: Weather with global forecasts and enhanced regional coverage for Europe using Open-Meteo
+* [Oscar Weather](https://github.com/strumswell/oscar-weather) ⭐ 58 | 🐛 2 | 🌐 Swift | 📅 2026-12-01: Weather with global forecasts and enhanced regional coverage for Europe using Open-Meteo
   * `2026` `swift` `swiftui`
   * ☆`57`
 * [Sunshine Weather](https://github.com/MaximeHeckel/sunshine-weather-app) ⭐ 26 | 🐛 0 | 🌐 Swift | 📅 2021-02-03
@@ -3469,7 +3485,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [TemperatureAtlas](https://github.com/jhatin94/tempatlas-swiftui) ⭐ 15 | 🐛 0 | 🌐 Swift | 📅 2020-01-16: Uses Apple Maps combined with the OpenWeather API
   * `2020` `swift`
   * ☆`15`
-* [SaxWeather](https://github.com/saxobroko/SaxWeather) ⭐ 9 | 🐛 4 | 🌐 Swift | 📅 2026-11-30: Weather and forecasts from multiple user-selectable api's or PWS
+* [SaxWeather](https://github.com/saxobroko/SaxWeather) ⭐ 9 | 🐛 4 | 🌐 Swift | 📅 2026-12-01: Weather and forecasts from multiple user-selectable api's or PWS
   * [` App Store`](https://apps.apple.com/app/saxweather/id6742063425) <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/e7/a9/8be7a9fa-d6ce-5e5b-27cd-dee72af11cc0/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-03-02_at_17.57.19.png/0x0ss.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`9`
@@ -3486,15 +3502,15 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 [back to top](#readme)
 
-* [openclaw](https://github.com/openclaw/openclaw) ⭐ 395,490 | 🐛 9,523 | 🌐 TypeScript | 📅 2026-12-01: Your own personal AI assistant
+* [openclaw](https://github.com/openclaw/openclaw) ⭐ 395,553 | 🐛 9,635 | 🌐 TypeScript | 📅 2026-12-02: Your own personal AI assistant
   * `2026` `swift`
   * ☆`395444`
-* [AltStore](https://github.com/altstoreio/AltStore) ⭐ 15,125 | 🐛 752 | 🌐 Swift | 📅 2026-11-25: An alternate App Store, no jailbreak required
+* [AltStore](https://github.com/altstoreio/AltStore) ⭐ 15,139 | 🐛 754 | 🌐 Swift | 📅 2026-11-25: An alternate App Store, no jailbreak required
   * \<a href=[https://altstore.io>\`https://altstore.io\`](https://altstore.io>`https://altstore.io`)</a>
   * <a href='https://user-images.githubusercontent.com/4723115/206248971-116cb695-f580-45db-be46-e3a908d6b776.jpeg'>`Screenshot 1`</a>
   * `2026` `swift` `nuke` `keychainaccess`
   * ☆`15117`
-* [FreeRDP](https://github.com/FreeRDP/FreeRDP) ⭐ 14,075 | 🐛 191 | 🌐 C | 📅 2026-11-30: An implementation of the Remote Desktop Protocol (RDP)
+* [FreeRDP](https://github.com/FreeRDP/FreeRDP) ⭐ 14,094 | 🐛 183 | 🌐 C | 📅 2026-12-02: An implementation of the Remote Desktop Protocol (RDP)
   * \<a href=[https://www.freerdp.com/>\`https://www.freerdp.com/\`](https://www.freerdp.com/>`https://www.freerdp.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/ifreerdp/id604813768) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple2/v4/b0/a5/9a/b0a59a26-836b-8a60-9e33-d562e945a7fb/mzl.royofexn.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple2/v4/4d/15/ce/4d15ce25-faff-baa6-2f73-d5e77718a0d6/mzl.niuitotb.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple/v4/e9/56/2d/e9562d0d-02a3-73a0-1523-a79dfe190967/mzl.bfucaujc.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple2/v4/23/a1/2b/23a12beb-b1aa-82b9-b9fd-50b622685114/mzl.ydgieukd.png/460x0w.jpg'>`Screenshot 4`</a>
   * `2026` `objc`
@@ -3503,15 +3519,15 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * <a href='https://user-images.githubusercontent.com/6302/109386736-ac1f0700-78f4-11eb-812e-4bf971a8c2a7.png'>`Screenshot 1`</a>
   * `2026` `kmm` `kotlin` `swiftui`
   * ☆`3443`
-* [Clearcam](https://github.com/roryclear/clearcam) ⭐ 2,917 | 🐛 0 | 🌐 Python | 📅 2026-11-30: IP Camera with AI object detection
+* [Clearcam](https://github.com/roryclear/clearcam) ⭐ 2,925 | 🐛 0 | 🌐 Python | 📅 2026-11-30: IP Camera with AI object detection
   * [` App Store`](https://apps.apple.com/app/clearcam/id6743237694) <a href='https://raw.githubusercontent.com/roryclear/clearcam/refs/heads/main/images/recording.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/roryclear/clearcam/refs/heads/main/images/browser_events.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/roryclear/clearcam/refs/heads/main/images/browser_playback.PNG'>`Screenshot 3`</a>
   * `2026` `objc` `security` `selfhosted` `ai` `ml` `object detection`
   * ☆`2908`
-* [yacd](https://github.com/DerekSelander/yacd) ⭐ 701 | 🐛 0 | 🌐 C | 📅 2024-03-19: Yet Another Code Decrypter, decrypts FairPlay (App Store) applications on iOS 13.4.1 and lower, no jailbreak required
-  * [`Screenshot 1`](https://github.com/DerekSelander/yacd/raw/master/media/img.png) ⭐ 701 | 🐛 0 | 🌐 C | 📅 2024-03-19
+* [yacd](https://github.com/DerekSelander/yacd) ⭐ 702 | 🐛 0 | 🌐 C | 📅 2024-03-19: Yet Another Code Decrypter, decrypts FairPlay (App Store) applications on iOS 13.4.1 and lower, no jailbreak required
+  * [`Screenshot 1`](https://github.com/DerekSelander/yacd/raw/master/media/img.png) ⭐ 702 | 🐛 0 | 🌐 C | 📅 2024-03-19
   * `2024` `objc` `c`
   * ☆`701`
-* [Phonetic](https://github.com/iAugux/Phonetic) ⭐ 606 | 🐛 7 | 🌐 Swift | 📅 2026-11-30: Add phonetic keys for Chinese names
+* [Phonetic](https://github.com/iAugux/Phonetic) ⭐ 606 | 🐛 0 | 🌐 Swift | 📅 2026-12-01: Add phonetic keys for Chinese names
   * <a href='https://raw.githubusercontent.com/iAugux/ProjectScreenshots/master/Phonetic/nickname.gif'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`606`
@@ -3542,8 +3558,8 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/nsoojin/BookStore/master/README_assets/whats-new.gif'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nsoojin/BookStore/master/README_assets/search.gif'>`Screenshot 2`</a>
   * `2021` `swift`
   * ☆`240`
-* [OctoPod](https://github.com/gdombiak/OctoPod) ⭐ 238 | 🐛 155 | 🌐 Swift | 📅 2026-12-01: OctoPrint app
-  * [`Screenshot 1`](https://github.com/gdombiak/OctoPod/raw/master/screenshots/OctoPod_Panel.png) ⭐ 238 | 🐛 155 | 🌐 Swift | 📅 2026-12-01
+* [OctoPod](https://github.com/gdombiak/OctoPod) ⭐ 238 | 🐛 157 | 🌐 Swift | 📅 2026-12-01: OctoPrint app
+  * [`Screenshot 1`](https://github.com/gdombiak/OctoPod/raw/master/screenshots/OctoPod_Panel.png) ⭐ 238 | 🐛 157 | 🌐 Swift | 📅 2026-12-01
   * `2026` `swift` `starscream` `charts`
   * ☆`239`
 * [Fontcase](https://github.com/manolosavi/xFonts) ⭐ 192 | 🐛 5 | 🌐 Objective-C | 📅 2025-09-27: Install your favorite fonts on your device to be able to use them in apps like Pages, Numbers, Keynote, and more
@@ -3553,7 +3569,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [Web98](https://github.com/nate-parrott/web98) ⭐ 170 | 🐛 2 | 🌐 Swift | 📅 2024-01-24: Fantasy internet simulator
   * `2024` `swift` `chatgpt`
   * ☆`170`
-* [5 Calls](https://github.com/5calls/ios) ⭐ 168 | 🐛 19 | 🌐 Swift | 📅 2026-11-26: Spend 5 minutes, make 5 calls — Calling is the most effective way to influence your representative
+* [5 Calls](https://github.com/5calls/ios) ⭐ 169 | 🐛 19 | 🌐 Swift | 📅 2026-11-26: Spend 5 minutes, make 5 calls — Calling is the most effective way to influence your representative
   * [` App Store`](https://apps.apple.com/app/5-calls/id1202558609) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/82/86/9a/82869afe-dccb-3e52-b00b-91ba0f19e614/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/bc/47/35/bc473541-4b25-9efb-157b-e45af89e6888/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple128/v4/fa/4b/32/fa4b326d-188d-2bae-63e5-72c10647b241/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/01/b0/9c/01b09cf3-32b2-6ea5-eebb-bcf30dcead43/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/9e/f2/1e/9ef21e03-3269-dae2-3f02-25950320e786/pr_source.png/460x0w.jpg'>`Screenshot 5`</a>
   * `2026` `swift` `pantry`
   * ☆`168`
@@ -3591,7 +3607,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [Hello Bluetooth](https://github.com/nebs/hello-bluetooth) ⭐ 75 | 🐛 1 | 🌐 Swift | 📅 2019-08-29: Communicates with an Arduino 101 over Bluetooth with the ButtonLED
   * `2019` `swift` `bluetooth` `arduino`
   * ☆`75`
-* [Tether](https://github.com/viktor-svirsky/tether) ⭐ 67 | 🐛 25 | 🌐 Swift | 📅 2026-12-01: Share the iPhone's data with a laptop, iPad, Android phone or travel router over WireGuard, as the phone's own traffic instead of hotspot traffic
+* [Tether](https://github.com/viktor-svirsky/tether) ⭐ 69 | 🐛 25 | 🌐 Swift | 📅 2026-12-02: Share the iPhone's data with a laptop, iPad, Android phone or travel router over WireGuard, as the phone's own traffic instead of hotspot traffic
   * \<a href=[https://viktor-svirsky.github.io/tether/>\`https://viktor-svirsky.github.io/tether/\`](https://viktor-svirsky.github.io/tether/>`https://viktor-svirsky.github.io/tether/`)</a>
   * <a href='https://raw.githubusercontent.com/viktor-svirsky/tether/main/docs/sharing.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui` `wireguard` `go`
@@ -3691,7 +3707,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/alfianlosari/SwiftUICDExpenseTrackerCompleted/raw/master/promo.png?raw=true) ⭐ 336 | 🐛 4 | 🌐 Swift | 📅 2020-05-08
   * `2020` `swift` `swiftui` `core-data`
   * ☆`336`
-* [Go Cycling Tracker](https://github.com/AnthonyH93/GoCycling) ⭐ 213 | 🐛 6 | 🌐 Swift | 📅 2026-12-01
+* [Go Cycling Tracker](https://github.com/AnthonyH93/GoCycling) ⭐ 214 | 🐛 6 | 🌐 Swift | 📅 2026-12-02
   * [` App Store`](https://apps.apple.com/app/go-cycling/id1565861313) <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/3.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/5.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/6.png'>`Screenshot 4`</a>
   * `2026` `swift` `swiftui` `mapkit` `core-data`
   * ☆`213`
@@ -3699,8 +3715,8 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/bbd04c26-7251-446f-96ab-8d520bd60093)
   * `2021` `swift` `core-data` `swiftui`
   * ☆`76`
-* [HexaCalc](https://github.com/AnthonyH93/HexaCalc) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30: Programmer's calculator
-  * [` App Store`](https://apps.apple.com/app/hexacalc/id1529225315) [`Screenshot 1`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveHex.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 2`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveBin.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 3`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveDec.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30  [`Screenshot 4`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/DefaultSettings.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-11-30
+* [HexaCalc](https://github.com/AnthonyH93/HexaCalc) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02: Programmer's calculator
+  * [` App Store`](https://apps.apple.com/app/hexacalc/id1529225315) [`Screenshot 1`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveHex.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02  [`Screenshot 2`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveBin.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02  [`Screenshot 3`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveDec.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02  [`Screenshot 4`](https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/DefaultSettings.png?raw=true) ⭐ 59 | 🐛 5 | 🌐 Swift | 📅 2026-12-02
   * `2026` `swift` `core-data`
   * ☆`59`
 * [GradeCalc - GPA Calculator](https://github.com/marlon360/grade-calc) ⭐ 46 | 🐛 0 | 🌐 Swift | 📅 2022-04-07: Keep track of your GPA
@@ -3735,7 +3751,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 
 <https://flutter.dev> — [back to top](#readme)
 
-* [Immich](https://github.com/immich-app/immich) ⭐ 120,563 | 🐛 679 | 🌐 TypeScript | 📅 2026-12-01: Self-hosted photo and video backup
+* [Immich](https://github.com/immich-app/immich) ⭐ 120,681 | 🐛 664 | 🌐 TypeScript | 📅 2026-12-02: Self-hosted photo and video backup
   * `2026` `flutter`
   * ☆`120495`
 * [GSYGithubApp](https://github.com/CarGuo/gsy_github_app_flutter) ⭐ 15,516 | 🐛 5 | 🌐 Dart | 📅 2026-10-25: GitHub client
@@ -3754,28 +3770,28 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * <a href='https://user-images.githubusercontent.com/10066840/45931079-61844e00-bf36-11e8-80d5-e02f8123db59.gif'>`Screenshot 1`</a>
   * `2024` `flutter` `dart`
   * ☆`2386`
-* [Invoice Ninja](https://github.com/invoiceninja/admin-portal) ⭐ 1,760 | 🐛 79 | 🌐 Dart | 📅 2026-11-30: <https://www.invoiceninja.com/>
+* [Invoice Ninja](https://github.com/invoiceninja/admin-portal) ⭐ 1,760 | 🐛 79 | 🌐 Dart | 📅 2026-12-01: <https://www.invoiceninja.com/>
   * `2026` `flutter` `dart`
   * ☆`1760`
-* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,728 | 🐛 96 | 🌐 Dart | 📅 2026-12-01: Offline-first micro-habit tracker
+* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01: Offline-first micro-habit tracker
   * \<a href=[https://testflight.apple.com/join/aJ5PWqaR>\`https://testflight.apple.com/join/aJ5PWqaR\`](https://testflight.apple.com/join/aJ5PWqaR>`https://testflight.apple.com/join/aJ5PWqaR`)</a>
   * [` App Store`](https://apps.apple.com/app/table-habit/id6744886469) [`Screenshot 1`](https://github.com/user-attachments/assets/4e5d2110-52fa-430d-a956-1027c98cd5e9)
   * `2026` `flutter` `dart`
   * ☆`1725`
-* [Openreads](https://github.com/mateusz-bak/openreads) ⭐ 1,709 | 🐛 19 | 🌐 Dart | 📅 2026-12-01: Books tracker that respects your privacy
-  * [` App Store`](https://apps.apple.com/app/id6476542305) [`Screenshot 1`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%200.png?raw=true) ⭐ 1,709 | 🐛 19 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 2`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%201.png?raw=true) ⭐ 1,709 | 🐛 19 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 3`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%202.png?raw=true) ⭐ 1,709 | 🐛 19 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 4`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%203.png?raw=true) ⭐ 1,709 | 🐛 19 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 5`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%204.png?raw=true) ⭐ 1,709 | 🐛 19 | 🌐 Dart | 📅 2026-12-01
+* [Openreads](https://github.com/mateusz-bak/openreads) ⭐ 1,710 | 🐛 16 | 🌐 Dart | 📅 2026-12-01: Books tracker that respects your privacy
+  * [` App Store`](https://apps.apple.com/app/id6476542305) [`Screenshot 1`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%200.png?raw=true) ⭐ 1,710 | 🐛 16 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 2`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%201.png?raw=true) ⭐ 1,710 | 🐛 16 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 3`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%202.png?raw=true) ⭐ 1,710 | 🐛 16 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 4`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%203.png?raw=true) ⭐ 1,710 | 🐛 16 | 🌐 Dart | 📅 2026-12-01  [`Screenshot 5`](https://github.com/mateusz-bak/openreads/blob/master/doc/gplay/app-mockup/Google%20Pixel%204%20XL%20Screenshot%204.png?raw=true) ⭐ 1,710 | 🐛 16 | 🌐 Dart | 📅 2026-12-01
   * `2026`
   * ☆`1709`
-* [Hacki for Hacker News](https://github.com/Livinglist/Hacki) ⭐ 1,644 | 🐛 37 | 🌐 Dart | 📅 2026-11-29
+* [Hacki for Hacker News](https://github.com/Livinglist/Hacki) ⭐ 1,645 | 🐛 37 | 🌐 Dart | 📅 2026-11-29
   * [` App Store`](https://apps.apple.com/app/hacki/id1602043763) <a href='https://user-images.githubusercontent.com/7277662/148859621-965080f3-a191-44cd-a2fc-9ac1f489ef84.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/7277662/148859627-48290a22-9679-442b-bae4-97f21546b3ae.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/7277662/148859630-93f7e372-f2e7-4357-86c0-250a3f69c10f.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/7277662/148859632-b52a89ca-b8d7-464c-a508-faa86bcc87f8.png'>`Screenshot 4`</a>
   * `2026` `flutter`
   * ☆`1644`
-* [Habo](https://github.com/xpavle00/Habo) ⭐ 1,580 | 🐛 30 | 🌐 Dart | 📅 2026-11-16: Minimalistic habit tracker
+* [Habo](https://github.com/xpavle00/Habo) ⭐ 1,583 | 🐛 30 | 🌐 Dart | 📅 2026-11-16: Minimalistic habit tracker
   * \<a href=[https://habo.space>\`https://habo.space\`](https://habo.space>`https://habo.space`)</a>
   * [` App Store`](https://apps.apple.com/us/app/habo-habit-tracker/id1670223360) <a href='https://habo.space/images/mockups/mockup2_hu_128f21691bd29adf.webp'>`Screenshot 1`</a>
   * `2026` `flutter` `dart`
   * ☆`1580`
-* [Medito](https://github.com/meditohq/medito-app) ⭐ 1,344 | 🐛 6 | 🌐 Dart | 📅 2026-11-30: No ads, no sign-up
+* [Medito](https://github.com/meditohq/medito-app) ⭐ 1,345 | 🐛 7 | 🌐 Dart | 📅 2026-12-02: No ads, no sign-up
   * [` App Store`](https://apps.apple.com/app/medito/id1500780518)
   * `2026` `flutter`
   * ☆`1343`
@@ -3789,7 +3805,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/widle-ai/Grocery-App/master/ScreenShot/Animation%20-11-01-11-57-17-742%5B1%5D-ANIMATION.gif'>`Screenshot 1`</a>
   * `2023` `flutter` `dart`
   * ☆`1146`
-* [Flight Search](https://github.com/MarcinusX/flutter_ui_challenge_flight_search) ⭐ 1,003 | 🐛 5 | 🌐 Dart | 📅 2021-07-10
+* [Flight Search](https://github.com/MarcinusX/flutter_ui_challenge_flight_search) ⭐ 1,002 | 🐛 5 | 🌐 Dart | 📅 2021-07-10
   * `2021` `flutter` `dart`
   * ☆`1003`
 * [SpaceX GO!](https://github.com/jesusrp98/spacex-go) ⭐ 919 | 🐛 8 | 🌐 Dart | 📅 2024-03-28: SpaceX launch tracker
@@ -3807,7 +3823,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/orgro/id1512580074) [`Screenshot 1`](https://github.com/amake/orgro/assets/2172537/a3d841a3-84f3-4c34-9381-c73ab4dc9249) ⭐ 743 | 🐛 43 | 🌐 Dart | 📅 2026-11-22
   * `2026` `flutter`
   * ☆`743`
-* [Airdash](https://github.com/simonbengtsson/airdash) ⭐ 671 | 🐛 18 | 🌐 Dart | 📅 2026-08-27: Transfer photos and files to any device, anywhere
+* [Airdash](https://github.com/simonbengtsson/airdash) ⭐ 672 | 🐛 18 | 🌐 Dart | 📅 2026-08-27: Transfer photos and files to any device, anywhere
   * \<a href=[https://airdash-project.web.app>\`https://airdash-project.web.app\`](https://airdash-project.web.app>`https://airdash-project.web.app`)</a>
   * [` App Store`](https://apps.apple.com/se/app/airdash-file-sharing/id1596599922) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/bd/d1/65/bdd16515-3594-0d63-7486-3e3a5635aaf8/bb596084-a356-4916-bdd0-aede1ef119ea_Simulator_Screen_Shot_-_iPhone_13_-_2022-06-20_at_18.48.30.png/460x0w.webp'>`Screenshot 1`</a>
   * `2026` `flutter` `webrtc`
@@ -3826,7 +3842,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [WeightTracker](https://github.com/MSzalek-Mobile/weight_tracker) ⭐ 366 | 🐛 12 | 🌐 Dart | 📅 2020-10-23
   * `2020` `flutter` `dart`
   * ☆`366`
-* [Flutter Games](https://github.com/rayliverified/FlutterGames) ⭐ 344 | 🐛 0 | 🌐 Dart | 📅 2026-04-16: Purchase and rent games
+* [Flutter Games](https://github.com/rayliverified/FlutterGames) ⭐ 345 | 🐛 0 | 🌐 Dart | 📅 2026-04-16: Purchase and rent games
   * `2026` `flutter` `dart`
   * ☆`344`
 * [TailorMade](https://github.com/jogboms/tailor_made) ⭐ 337 | 🐛 3 | 🌐 Dart | 📅 2023-08-15: Manage a fashion designer's daily routine
@@ -3866,7 +3882,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [flews](https://github.com/jbarr21/flews) ⭐ 164 | 🐛 1 | 🌐 Dart | 📅 2020-04-24: Multi-service news (Hacker News, Reddit, ...)
   * `2020` `flutter` `dart`
   * ☆`164`
-* [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app) ⭐ 105 | 🐛 17 | 🌐 Dart | 📅 2026-12-01: PDF editor for annotating documents and filling forms
+* [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app) ⭐ 105 | 🐛 22 | 🌐 Dart | 📅 2026-12-02: PDF editor for annotating documents and filling forms
   * \<a href=[https://dart-pdf.com/>\`https://dart-pdf.com/\`](https://dart-pdf.com/>`https://dart-pdf.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a>
 * [11t](https://github.com/jeroensmeets/11t) ⭐ 95 | 🐛 0 | 🌐 Dart | 📅 2022-04-26
@@ -3891,7 +3907,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
 * [Space Empires](https://github.com/rwema3/Space_Empires) ⭐ 36 | 🐛 0 | 🌐 Dart | 📅 2022-08-03: Space themed strategy game
   * `2022` `flutter` `dart`
   * ☆`36`
-* [Pomelu](https://github.com/ateymoori/pomelu) ⭐ 23 | 🐛 4 | 🌐 Dart | 📅 2026-11-21: Mobile client for Hermes Agent, the self-hosted AI agent by Nous Research: one chat per bot, live Markdown answers, approvals, voice and files, no analytics or ads
+* [Pomelu](https://github.com/ateymoori/pomelu) ⭐ 23 | 🐛 3 | 🌐 Dart | 📅 2026-12-01: Mobile client for Hermes Agent, the self-hosted AI agent by Nous Research: one chat per bot, live Markdown answers, approvals, voice and files, no analytics or ads
   * \<a href=[https://royan.se/pomelu/>\`https://royan.se/pomelu/\`](https://royan.se/pomelu/>`https://royan.se/pomelu/`)</a>
   * `2026` `flutter` `dart` `riverpod` `llm` `ai`
   * ☆`22`
@@ -3913,7 +3929,7 @@ Mostly using <https://giphy.com/> — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/rainvu/id6754812264) [`Screenshot 1`](https://github.com/davidbits/RainVu/blob/main/docs/home_screen.png?raw=true) ⭐ 7 | 🐛 13 | 🌐 Dart | 📅 2026-11-21  [`Screenshot 2`](https://github.com/davidbits/RainVu/blob/main/docs/insights_screen.png?raw=true) ⭐ 7 | 🐛 13 | 🌐 Dart | 📅 2026-11-21
   * `2026` `flutter` `dart`
   * ☆`7`
-* [Origin Lens](https://github.com/aloth/origin-lens) ⭐ 6 | 🐛 0 | 🌐 Dart | 📅 2026-11-30: Verify image provenance with C2PA Content Credentials and EXIF metadata
+* [Origin Lens](https://github.com/aloth/origin-lens) ⭐ 6 | 🐛 0 | 🌐 Dart | 📅 2026-12-01: Verify image provenance with C2PA Content Credentials and EXIF metadata
   * [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a>
   * `2026` `flutter` `dart` `rust` `ipad`
   * ☆`5`
@@ -3952,11 +3968,11 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/nalexn/blob_files/raw/master/images/countries_preview.png?raw=true) ⭐ 0 | 🐛 0 | 📅 2022-03-27
   * `2025` `swift` `swiftui` `macos` `mvvm`
   * ☆`6609`
-* [MovieSwiftUI](https://github.com/Dimillian/MovieSwiftUI) ⭐ 6,522 | 🐛 15 | 🌐 Swift | 📅 2024-01-17: Browse movies, made with SwiftUI, Combine & MovieDB
+* [MovieSwiftUI](https://github.com/Dimillian/MovieSwiftUI) ⭐ 6,521 | 🐛 15 | 🌐 Swift | 📅 2024-01-17: Browse movies, made with SwiftUI, Combine & MovieDB
   * <a href='https://raw.githubusercontent.com/Dimillian/MovieSwiftUI/master/images/MovieSwiftUI_promo_new.png'>`Screenshot 1`</a>
   * `2024` `swift` `swiftui` `themoviedb` `combine` `ipad` `macos`
   * ☆`6522`
-* [Yattee](https://github.com/yattee/yattee) ⭐ 3,856 | 🐛 238 | 🌐 Swift | 📅 2026-10-31: Alternative to YouTube
+* [Yattee](https://github.com/yattee/yattee) ⭐ 3,855 | 🐛 239 | 🌐 Swift | 📅 2026-10-31: Alternative to YouTube
   * [` App Store`](https://apps.apple.com/app/yattee/id1595136629)
   * `2026` `swift` `tvos`
   * ☆`3851`
@@ -3972,15 +3988,15 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/carson-katri/reddit-swiftui/blob/master/Resources/banner.jpeg?raw=true) ⭐ 1,275 | 🐛 7 | 🌐 Swift | 📅 2022-09-19
   * `2022` `swift` `swiftui` `macos` `watchos`
   * ☆`1275`
-* [BikeShare](https://github.com/joreilly/BikeShare) ⭐ 829 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2026-11-26: Jetpack Compose and SwiftUI based Kotlin Multiplatform sample project using the CityBikes API
+* [BikeShare](https://github.com/joreilly/BikeShare) ⭐ 829 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-12-02: Jetpack Compose and SwiftUI based Kotlin Multiplatform sample project using the CityBikes API
   * `2026` `swift` `kotlin` `swiftui` `macos` `jetpack`
   * ☆`829`
-* [ProtonVPN](https://github.com/ProtonVPN/ios-mac-app) ⭐ 681 | 🐛 10 | 🌐 Swift | 📅 2026-11-03
+* [ProtonVPN](https://github.com/ProtonVPN/ios-mac-app) ⭐ 682 | 🐛 10 | 🌐 Swift | 📅 2026-11-03
   * \<a href=[https://protonvpn.com/>\`https://protonvpn.com/\`](https://protonvpn.com/>`https://protonvpn.com/`)</a>
   * [` App Store`](https://apps.apple.com/app/id1437005085) <a href='https://user-images.githubusercontent.com/4723115/137601688-ab7d6dbf-46c3-42f7-9b87-ea5e6d9896ea.png'>`Screenshot 1`</a>
   * `2026` `swift`
   * ☆`680`
-* [Zavala](https://github.com/vincode-io/Zavala) ⭐ 434 | 🐛 23 | 🌐 Swift | 📅 2026-10-23: A good, simple outliner
+* [Zavala](https://github.com/vincode-io/Zavala) ⭐ 434 | 🐛 24 | 🌐 Swift | 📅 2026-10-23: A good, simple outliner
   * [` App Store`](https://apps.apple.com/us/app/zavala/id1546457750) <a href='https://zavala.vincode.io/assets/images/feature-screenshot-iphone.png'>`Screenshot 1`</a>
   * `2026` `swift` `ipad` `macos`
   * ☆`433`
@@ -4002,10 +4018,10 @@ Cross platform projects — [back to top](#readme)
   * ☆`180`
 * [Hacker News Multiplatform](https://github.com/rickwierenga/heartbeat-tutorials/tree/master/MultiplatformApp/) ⭐ 140 | 🐛 4 | 🌐 Swift | 📅 2020-08-03
   * `swift` `macos`
-* [iMast for Mastodon](https://github.com/cinderella-project/iMast) ⭐ 121 | 🐛 55 | 🌐 Swift | 📅 2026-11-07
+* [iMast for Mastodon](https://github.com/cinderella-project/iMast) ⭐ 122 | 🐛 55 | 🌐 Swift | 📅 2026-11-07
   * `2026` `swift` `swiftlint` `alamofire` `grdb`
   * ☆`121`
-* [WordMasterKMP](https://github.com/joreilly/WordMasterKMP) ⭐ 105 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-08: Heavily inspired by the Wordle game, Word Master and wordle-solver
+* [WordMasterKMP](https://github.com/joreilly/WordMasterKMP) ⭐ 104 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-08: Heavily inspired by the Wordle game, Word Master and wordle-solver
   * <a href='https://user-images.githubusercontent.com/6302/148663064-3ed57b1f-c1a3-4e39-b2c2-2ddb3fb09ed9.png'>`Screenshot 1`</a>
   * `2026` `swift` `kotlin` `swiftui` `macos` `kmp`
   * ☆`105`
@@ -4017,7 +4033,7 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/jeffreybergier/Hipstapaper/raw/main/readme-screenshot.png) ⭐ 95 | 🐛 0 | 🌐 Swift | 📅 2026-01-23
   * `2026` `swift` `swiftui` `core-data`
   * ☆`95`
-* [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) ⭐ 30 | 🐛 0 | 🌐 Swift | 📅 2026-11-30: Chat with your own PDFs, notes and scans on iPhone, iPad and Mac with Apple Intelligence; retrieval runs on the device, works offline, and every answer cites the page it came from
+* [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) ⭐ 30 | 🐛 0 | 🌐 Swift | 📅 2026-12-02: Chat with your own PDFs, notes and scans on iPhone, iPad and Mac with Apple Intelligence; retrieval runs on the device, works offline, and every answer cites the page it came from
   * \<a href=[https://openintelligence.me>\`https://openintelligence.me\`](https://openintelligence.me>`https://openintelligence.me`)</a>
   * [` App Store`](https://apps.apple.com/app/id6756559175) <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-cited-answer.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-library.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-answer-inspection.png'>`Screenshot 3`</a>
   * `2026` `swift` `swiftui` `apple-intelligence` `foundation-models` `rag`
@@ -4039,17 +4055,17 @@ Cross platform projects — [back to top](#readme)
 
 <https://reactnative.dev/> — [back to top](#readme)
 
-* [RNTester](https://github.com/react/react-native/tree/main/packages/rn-tester) ⭐ 127,031 | 🐛 1,504 | 🌐 C++ | 📅 2026-12-01: Showcases React Native views & modules
+* [RNTester](https://github.com/react/react-native/tree/main/packages/rn-tester) ⭐ 127,035 | 🐛 1,518 | 🌐 C++ | 📅 2026-12-02: Showcases React Native views & modules
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/6ef0b930-4ab0-4c65-a70e-9a58bbc24c6d)
   * `2023` `react-native`
-* [Jitsi Meet](https://github.com/jitsi/jitsi-meet) ⭐ 30,332 | 🐛 279 | 🌐 TypeScript | 📅 2026-12-01: Video meetings for everyone
+* [Jitsi Meet](https://github.com/jitsi/jitsi-meet) ⭐ 30,340 | 🐛 260 | 🌐 TypeScript | 📅 2026-12-02: Video meetings for everyone
   * [` App Store`](https://apps.apple.com/app/jitsi-meet/id1165103905) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/049383c1-2870-4b7d-ac2b-52c677e0e04b)
   * `2026` `react-native`
   * ☆`30329`
 * [AR Cut & Paste](https://github.com/cyrildiagne/ar-cutpaste) ⭐ 14,546 | 🐛 56 | 🌐 TypeScript | 📅 2023-03-04: Cut and paste your surroundings using AR
   * `2023` `react-native` `arkit`
   * ☆`14546`
-* [Keybase](https://github.com/keybase/client) ⭐ 9,272 | 🐛 4,289 | 🌐 Go | 📅 2026-11-30
+* [Keybase](https://github.com/keybase/client) ⭐ 9,271 | 🐛 4,291 | 🌐 Go | 📅 2026-12-01
   * [` App Store`](https://apps.apple.com/app/keybase-crypto-for-everyone/id1044461770)
   * `2026` `react-native`
   * ☆`9272`
@@ -4061,24 +4077,24 @@ Cross platform projects — [back to top](#readme)
   * <a href='https://a3.mzstatic.com/us/r30/Purple127/v4/6d/82/6b/6d826be2-2f68-495c-0ba1-86d3da548287/screen696x696.jpeg'>`Screenshot 1`</a>  <a href='https://a4.mzstatic.com/us/r30/Purple117/v4/1c/14/83/1c148311-bbee-ff46-6b97-1d109a0213b4/screen696x696.jpeg'>`Screenshot 2`</a>
   * `2024` `react-native`
   * ☆`4774`
-* [Rainbow](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-30: Ethereum wallet that lives in your pocket
+* [Rainbow](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02: Ethereum wallet that lives in your pocket
   * \<a href=[https://rainbow.me>\`https://rainbow.me\`](https://rainbow.me>`https://rainbow.me`)</a>
   * [` App Store`](https://apps.apple.com/app/rainbow-ethereum-wallet/id1457119021) <a href='https://user-images.githubusercontent.com/4723115/139700145-bb518aef-a815-421b-a504-1f2646ed32bc.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/4723115/139700159-5ac0f3cc-8ecf-4b56-a020-e5e848d460e3.png'>`Screenshot 2`</a>
   * `2026` `reactnative` `typescript`
   * ☆`4401`
-* [Artsy](https://github.com/artsy/eigen) ⭐ 3,794 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30: The art world in your pocket
+* [Artsy](https://github.com/artsy/eigen) ⭐ 3,794 | 🐛 16 | 🌐 TypeScript | 📅 2026-12-02: The art world in your pocket
   * [` App Store`](https://apps.apple.com/app/artsy-art-world-in-your-pocket/id703796080) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/2e40b21e-59fa-4026-ad3c-07e2a08bf4f5)
   * `2026` `iphone` `ipad` `reactnative` `typescript`
   * ☆`3793`
-* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) ⭐ 3,693 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-30: Chat with local LLMs, ask about photos, transcribe speech with Whisper and generate images with Stable Diffusion on the phone, offline, no account
+* [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) ⭐ 3,730 | 🐛 148 | 🌐 TypeScript | 📅 2026-12-01: Chat with local LLMs, ask about photos, transcribe speech with Whisper and generate images with Stable Diffusion on the phone, offline, no account
   * [` App Store`](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/text-gen.gif'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/image-gen.gif'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/vision.gif'>`Screenshot 3`</a>
   * `2026` `react-native` `typescript` `llm` `ai`
   * ☆`3681`
-* [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ⭐ 3,090 | 🐛 278 | 🌐 Dart | 📅 2026-11-29: Easily log your meals, snacks and access a vast database of food items and ingredients to get detailed nutritional information
+* [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ⭐ 3,106 | 🐛 281 | 🌐 Dart | 📅 2026-12-02: Easily log your meals, snacks and access a vast database of food items and ingredients to get detailed nutritional information
   * <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2_en-US.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/simonoppowa/OpenNutriTracker/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.png'>`Screenshot 4`</a>
   * `2026` `react-native` `ipad`
   * ☆`3071`
-* [Mattermost](https://github.com/mattermost/mattermost-mobile) ⭐ 2,751 | 🐛 353 | 🌐 TypeScript | 📅 2026-11-30: Secure messaging platform for DevOps teams
+* [Mattermost](https://github.com/mattermost/mattermost-mobile) ⭐ 2,752 | 🐛 352 | 🌐 TypeScript | 📅 2026-12-02: Secure messaging platform for DevOps teams
   * [` App Store`](https://apps.apple.com/us/app/mattermost/id1257222717) <a href='https://user-images.githubusercontent.com/13119842/82450764-1c9e1b00-9a7b-11ea-83d2-b835bf51c727.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/13119842/82450847-38092600-9a7b-11ea-92a8-52cf92fb137b.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/13119842/82450869-3e979d80-9a7b-11ea-81ea-0780c7a612f7.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/13119842/82450896-47886f00-9a7b-11ea-92f4-da9e5553f469.png'>`Screenshot 4`</a>
   * `2026` `react-native`
   * ☆`2751`
@@ -4094,11 +4110,11 @@ Cross platform projects — [back to top](#readme)
   * <a href='https://cloud.githubusercontent.com/assets/5106887/20606597/f176b3e2-b2ac-11e6-9163-c9e625df7748.png'>`Screenshot 1`</a>
   * `2021` `react-native` `themoviedb`
   * ☆`1830`
-* [Chatwoot](https://github.com/chatwoot/chatwoot-mobile-app) ⭐ 1,103 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-30: Live chat for businesses
+* [Chatwoot](https://github.com/chatwoot/chatwoot-mobile-app) ⭐ 1,105 | 🐛 94 | 🌐 TypeScript | 📅 2026-12-02: Live chat for businesses
   * [` App Store`](https://apps.apple.com/app/id1495796682) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/ca04127b-5c28-419f-95cf-3b1d4816ad07)
   * `2026` `react-native`
   * ☆`1103`
-* [Frosty](https://github.com/tommyxchow/frosty) ⭐ 1,087 | 🐛 205 | 🌐 Dart | 📅 2026-10-07: Twitch client with 7TV, BetterTTV (BTTV), and FrankerFaceZ (FFZ) support
+* [Frosty](https://github.com/tommyxchow/frosty) ⭐ 1,091 | 🐛 205 | 🌐 Dart | 📅 2026-10-07: Twitch client with 7TV, BetterTTV (BTTV), and FrankerFaceZ (FFZ) support
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/4ade6dbc-6bee-4018-9f10-4e9d28ca6027)
   * `2026` `react-native`
   * ☆`1087`
@@ -4142,7 +4158,7 @@ Cross platform projects — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/inaturalist/id6475737561) <a href='https://static.inaturalist.org/wiki_page_attachments/4405-original.png'>`Screenshot 1`</a>
   * `2026` `react-native`
   * ☆`187`
-* [Pixy](https://github.com/mrzmyr/pixy-mood-tracker-app) ⭐ 160 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-01: Mood tracker with one pixel per day, so your whole year fits on one screen. No account, no ads, entries stay on your phone
+* [Pixy](https://github.com/mrzmyr/pixy-mood-tracker-app) ⭐ 160 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01: Mood tracker with one pixel per day, so your whole year fits on one screen. No account, no ads, entries stay on your phone
   * \<a href=[https://pixy.day>\`https://pixy.day\`](https://pixy.day>`https://pixy.day`)</a>
   * [` App Store`](https://apps.apple.com/app/pixy-mood-tracker/id1605327124) <a href='https://raw.githubusercontent.com/mrzmyr/pixy-mood-tracker-app/main/docs/screen-1.png'>`Screenshot 1`</a>
   * `2026` `react-native` `typescript` `expo`
@@ -4166,7 +4182,7 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/vadymmarkov/reviewery-mobile/raw/master/reviewery.gif) ⭐ 17 | 🐛 12 | 🌐 JavaScript | 📅 2023-01-03
   * `2023` `react-native`
   * ☆`17`
-* [Quock](https://github.com/matteocelani/quock) ⭐ 16 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30: Chat with cloud-hosted open models through Ollama Cloud, with streamed replies, image and PDF input, and chat history stored on-device
+* [Quock](https://github.com/matteocelani/quock) ⭐ 16 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-02: Chat with cloud-hosted open models through Ollama Cloud, with streamed replies, image and PDF input, and chat history stored on-device
   * [` App Store`](https://apps.apple.com/app/id6785608333) <a href='https://raw.githubusercontent.com/matteocelani/quock/main/docs/screenshots/0.2.png'>`Screenshot 1`</a>
   * `2026` `typescript` `react-native` `expo` `llm` `ai`
   * ☆`16`
@@ -4174,7 +4190,7 @@ Cross platform projects — [back to top](#readme)
   * <a href='https://www.simple.org/images/screen-bp.png'>`Screenshot 1`</a>
   * `2025` `react-native`
   * ☆`10`
-* [Compresso](https://github.com/iziuqo/compresso) ⭐ 9 | 🐛 78 | 🌐 JavaScript | 📅 2026-11-30: Make photos smaller for messages, email and upload forms, entirely on the device, with no uploads, account or ads
+* [Compresso](https://github.com/iziuqo/compresso) ⭐ 9 | 🐛 78 | 🌐 JavaScript | 📅 2026-12-01: Make photos smaller for messages, email and upload forms, entirely on the device, with no uploads, account or ads
   * \<a href=[https://compresso.izaias.xyz>\`https://compresso.izaias.xyz\`](https://compresso.izaias.xyz>`https://compresso.izaias.xyz`)</a>
   * [` App Store`](https://apps.apple.com/app/id6829326032)
   * `2026` `typescript` `react-native` `expo`
@@ -4193,7 +4209,7 @@ Cross platform projects — [back to top](#readme)
 
 ### ReactiveCocoa
 
-<https://github.com/ReactiveCocoa/ReactiveCocoa> ⭐ 19,772 | 🐛 12 | 🌐 Swift | 📅 2025-09-12 — [back to top](#readme)
+<https://github.com/ReactiveCocoa/ReactiveCocoa> ⭐ 19,771 | 🐛 12 | 🌐 Swift | 📅 2025-09-12 — [back to top](#readme)
 
 * [Tropos Weather](https://github.com/thoughtbot/Tropos) ⭐ 1,495 | 🐛 9 | 🌐 Swift | 📅 2021-09-24
   * [` App Store`](https://apps.apple.com/app/tropos-weather-forecasts-for/id955209376) <a href='https://a2.mzstatic.com/us/r30/Purple5/v4/8b/3e/bd/8b3ebd2c-9dfe-1ce5-cdf5-8c89d854e375/screen696x696.jpeg'>`Screenshot 1`</a>  <a href='https://a3.mzstatic.com/us/r30/Purple5/v4/e6/4f/36/e64f369d-d453-f007-dd15-361d21641116/screen696x696.jpeg'>`Screenshot 2`</a>
@@ -4245,11 +4261,11 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/nalexn/blob_files/raw/master/images/countries_preview.png?raw=true) ⭐ 0 | 🐛 0 | 📅 2022-03-27
   * `2025` `swift` `swiftui` `macos` `mvvm`
   * ☆`6609`
-* [MovieSwiftUI](https://github.com/Dimillian/MovieSwiftUI) ⭐ 6,522 | 🐛 15 | 🌐 Swift | 📅 2024-01-17: Browse movies, made with SwiftUI, Combine & MovieDB
+* [MovieSwiftUI](https://github.com/Dimillian/MovieSwiftUI) ⭐ 6,521 | 🐛 15 | 🌐 Swift | 📅 2024-01-17: Browse movies, made with SwiftUI, Combine & MovieDB
   * <a href='https://raw.githubusercontent.com/Dimillian/MovieSwiftUI/master/images/MovieSwiftUI_promo_new.png'>`Screenshot 1`</a>
   * `2024` `swift` `swiftui` `themoviedb` `combine` `ipad` `macos`
   * ☆`6522`
-* [SwiftUI Examples](https://github.com/ivanvorobei/SwiftUI) ⭐ 5,625 | 🐛 8 | 🌐 Swift | 📅 2023-12-07: Include layout, UI, animations, gestures, draw and data
+* [SwiftUI Examples](https://github.com/ivanvorobei/SwiftUI) ⭐ 5,624 | 🐛 8 | 🌐 Swift | 📅 2023-12-07: Include layout, UI, animations, gestures, draw and data
   * <a href='https://raw.githubusercontent.com/ivanvorobei/SwiftUI/master/Previews/animatable-cards.gif'>`Screenshot 1`</a>
   * `2023` `swift` `swiftui`
   * ☆`5625`
@@ -4264,7 +4280,7 @@ Cross platform projects — [back to top](#readme)
   * <a href='https://user-images.githubusercontent.com/110813/87210295-00806280-c2e3-11ea-91e3-4ea6da79f73e.png'>`Screenshot 1`</a>
   * `2023` `swift` `swiftui` `ios14`
   * ☆`2533`
-* [Swift Charts Examples](https://github.com/jordibruin/Swift-Charts-Examples) ⭐ 2,450 | 🐛 17 | 🌐 Swift | 📅 2025-05-25
+* [Swift Charts Examples](https://github.com/jordibruin/Swift-Charts-Examples) ⭐ 2,449 | 🐛 17 | 🌐 Swift | 📅 2025-05-25
   * <a href='https://user-images.githubusercontent.com/170948/173253882-1a80b934-a0b9-4acb-a290-a299ae3fdd7d.png'>`Screenshot 1`</a>
   * `2025` `swift` `swiftui`
   * ☆`2450`
@@ -4272,14 +4288,14 @@ Cross platform projects — [back to top](#readme)
   * <a href='https://fullmoon.app/images/app.png'>`Screenshot 1`</a>
   * `2025` `swift` `swiftui` `mlx`
   * ☆`2267`
-* [SwiftUI Experiments](https://github.com/mikelikesdesign/SwiftUI-experiments) ⭐ 2,085 | 🐛 0 | 🌐 Swift | 📅 2026-11-28
-  * [`Screenshot 1`](https://github.com/mikelikesdesign/SwiftUI-experiments/blob/main/bob/bob.gif?raw=true) ⭐ 2,085 | 🐛 0 | 🌐 Swift | 📅 2026-11-28
+* [SwiftUI Experiments](https://github.com/mikelikesdesign/SwiftUI-experiments) ⭐ 2,085 | 🐛 0 | 🌐 Swift | 📅 2026-12-01
+  * [`Screenshot 1`](https://github.com/mikelikesdesign/SwiftUI-experiments/blob/main/bob/bob.gif?raw=true) ⭐ 2,085 | 🐛 0 | 🌐 Swift | 📅 2026-12-01
   * `2026` `swift` `swiftui`
   * ☆`2084`
 * [Food Truck](https://github.com/apple/sample-food-truck) ⭐ 1,852 | 🐛 2 | 🌐 Swift | 📅 2023-08-18: Create a single codebase and app target for Mac, iPad, and iPhone. Sample code by Apple
   * `2023` `swift` `macos` `swiftui`
   * ☆`1852`
-* [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) ⭐ 1,777 | 🐛 89 | 🌐 Swift | 📅 2026-12-01: VT100/Xterm Terminal emulator
+* [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) ⭐ 1,779 | 🐛 89 | 🌐 Swift | 📅 2026-12-01: VT100/Xterm Terminal emulator
   * <a href='https://user-images.githubusercontent.com/36863/80056069-54a05580-84f1-11ea-8597-5a227c9c64a7.png'>`Screenshot 1`</a>
   * `2026` `swift` `swiftui`
   * ☆`1776`
@@ -4291,10 +4307,10 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/carson-katri/reddit-swiftui/blob/master/Resources/banner.jpeg?raw=true) ⭐ 1,275 | 🐛 7 | 🌐 Swift | 📅 2022-09-19
   * `2022` `swift` `swiftui` `macos` `watchos`
   * ☆`1275`
-* [Purposeful Animations](https://github.com/GetStream/purposeful-ios-animations) ⭐ 945 | 🐛 1 | 🌐 Swift | 📅 2023-03-08
+* [Purposeful Animations](https://github.com/GetStream/purposeful-ios-animations) ⭐ 946 | 🐛 1 | 🌐 Swift | 📅 2023-03-08
   * `2023` `swift` `swiftui`
   * ☆`945`
-* [BikeShare](https://github.com/joreilly/BikeShare) ⭐ 829 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2026-11-26: Jetpack Compose and SwiftUI based Kotlin Multiplatform sample project using the CityBikes API
+* [BikeShare](https://github.com/joreilly/BikeShare) ⭐ 829 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-12-02: Jetpack Compose and SwiftUI based Kotlin Multiplatform sample project using the CityBikes API
   * `2026` `swift` `kotlin` `swiftui` `macos` `jetpack`
   * ☆`829`
 * [DesignCode](https://github.com/mythxn/DesignCode-SwiftUI) ⭐ 827 | 🐛 0 | 🌐 Swift | 📅 2019-11-10: Showcase beautiful design and animations
@@ -4329,8 +4345,8 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/mecid/swiftui-recipes-app/raw/master/Image.PNG?raw=true) ⭐ 556 | 🐛 0 | 🌐 Swift | 📅 2020-10-19
   * `2020` `swift` `swiftui`
   * ☆`556`
-* [IcySky for BlueSky](https://github.com/Dimillian/IcySky) ⭐ 533 | 🐛 8 | 🌐 Swift | 📅 2025-06-20
-  * [`Screenshot 1`](https://github.com/Dimillian/IcySky/raw/main/Images/image1.png) ⭐ 533 | 🐛 8 | 🌐 Swift | 📅 2025-06-20
+* [IcySky for BlueSky](https://github.com/Dimillian/IcySky) ⭐ 532 | 🐛 8 | 🌐 Swift | 📅 2025-06-20
+  * [`Screenshot 1`](https://github.com/Dimillian/IcySky/raw/main/Images/image1.png) ⭐ 532 | 🐛 8 | 🌐 Swift | 📅 2025-06-20
   * `2025` `swift` `swiftui`
   * ☆`533`
 * [MakeItSo](https://github.com/peterfriese/MakeItSo) ⭐ 523 | 🐛 3 | 🌐 Swift | 📅 2025-01-23: A clone of Apple's Reminders
@@ -4403,7 +4419,7 @@ Cross platform projects — [back to top](#readme)
   * [` App Store`](https://apps.apple.com/app/stackov/id1511838391) <a href='https://uploads-ssl.webflow.com/5eda13df55b72c9ccf1b6aef/5eda4288c8019d1cc6edc24e_preview2.png'>`Screenshot 1`</a>
   * `2021` `swift` `swiftui` `ipad` `macos`
   * ☆`235`
-* [OnlineStoreTCA](https://github.com/pitt500/OnlineStoreTCA) ⭐ 232 | 🐛 0 | 🌐 Swift | 📅 2024-11-06: Online Store made with The Composable Architecture (TCA)
+* [OnlineStoreTCA](https://github.com/pitt500/OnlineStoreTCA) ⭐ 233 | 🐛 0 | 🌐 Swift | 📅 2024-11-06: Online Store made with The Composable Architecture (TCA)
   * <a href='https://raw.githubusercontent.com/pitt500/OnlineStoreTCA/main/Images/demo1.png'>`Screenshot 1`</a>
   * `2024` `swift` `swiftui` `tca`
   * ☆`232`
@@ -4437,7 +4453,7 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/atrinh0/sfsymbols/raw/main/images/search.gif) ⭐ 135 | 🐛 0 | 🌐 Swift | 📅 2023-07-28
   * `2023` `swift` `swiftui` `ipad`
   * ☆`135`
-* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 118 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
+* [Space!](https://github.com/jtbandes/SpacePOD) ⭐ 119 | 🐛 0 | 🌐 Swift | 📅 2026-11-12: iOS 14 widget displaying NASA's Astronomy Picture of the Day
   * [` App Store`](https://apps.apple.com/app/id1536864924) <a href='https://user-images.githubusercontent.com/14237/96915139-c171b980-145a-11eb-8ff5-191c6cba9f66.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14237/96915188-cdf61200-145a-11eb-99b8-d5ee109c2b5c.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14237/96915181-ccc4e500-145a-11eb-8627-781621ffc87a.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/14237/96915186-cd5d7b80-145a-11eb-9be7-a233ce575081.png'>`Screenshot 4`</a>
   * `2026`
   * ☆`118`
@@ -4445,7 +4461,7 @@ Cross platform projects — [back to top](#readme)
   * [`Screenshot 1`](https://github.com/antranapp/SwiftUIMindBlowing/raw/master/Docs/images/screenshot1.png) ⭐ 110 | 🐛 0 | 🌐 Swift | 📅 2020-12-14
   * `2020` `swift` `swiftui` `combine`
   * ☆`110`
-* [WordMasterKMP](https://github.com/joreilly/WordMasterKMP) ⭐ 105 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-08: Heavily inspired by the Wordle game, Word Master and wordle-solver
+* [WordMasterKMP](https://github.com/joreilly/WordMasterKMP) ⭐ 104 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-08: Heavily inspired by the Wordle game, Word Master and wordle-solver
   * <a href='https://user-images.githubusercontent.com/6302/148663064-3ed57b1f-c1a3-4e39-b2c2-2ddb3fb09ed9.png'>`Screenshot 1`</a>
   * `2026` `swift` `kotlin` `swiftui` `macos` `kmp`
   * ☆`105`
@@ -4506,6 +4522,11 @@ Cross platform projects — [back to top](#readme)
   * <a href='https://raw.githubusercontent.com/alexliubj/SwiftUI-Currency-Converter/master/Screenshots/S1.png'>`Screenshot 1`</a>
   * `2019` `swift` `swift5`
   * ☆`69`
+* [Tether](https://github.com/viktor-svirsky/tether) ⭐ 69 | 🐛 25 | 🌐 Swift | 📅 2026-12-02: Share the iPhone's data with a laptop, iPad, Android phone or travel router over WireGuard, as the phone's own traffic instead of hotspot traffic
+  * \<a href=[https://viktor-svirsky.github.io/tether/>\`https://viktor-svirsky.github.io/tether/\`](https://viktor-svirsky.github.io/tether/>`https://viktor-svirsky.github.io/tether/`)</a>
+  * <a href='https://raw.githubusercontent.com/viktor-svirsky/tether/main/docs/sharing.png'>`Screenshot 1`</a>
+  * `2026` `swift` `swiftui` `wireguard` `go`
+  * ☆`67`
 * [App Switcher](https://github.com/crafterm/swiftui-app-switcher) ⭐ 68 | 🐛 1 | 🌐 Swift | 📅 2020-09-17
   * [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/16251b87-5ff9-49f6-8b08-8bd39ba0f454)
   * `2020` `swift` `swiftui`
@@ -4524,11 +4545,6 @@ Cross platform projects — [back to top](#readme)
 * [Tell Time UK](https://github.com/renaudjenny/telltime) ⭐ 67 | 🐛 3 | 🌐 Swift | 📅 2023-05-04: Tell time in British English
   * [` App Store`](https://apps.apple.com/app/tell-time-uk/id1496541173) [`Screenshot 1`](https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/0dcab4d6-99d0-4b9b-b0d1-168d1df7e72f)
   * `2023` `swift`
-  * ☆`67`
-* [Tether](https://github.com/viktor-svirsky/tether) ⭐ 67 | 🐛 25 | 🌐 Swift | 📅 2026-12-01: Share the iPhone's data with a laptop, iPad, Android phone or travel router over WireGuard, as the phone's own traffic instead of hotspot traffic
-  * \<a href=[https://viktor-svirsky.github.io/tether/>\`https://viktor-svirsky.github.io/tether/\`](https://viktor-svirsky.github.io/tether/>`https://viktor-svirsky.github.io/tether/`)</a>
-  * <a href='https://raw.githubusercontent.com/viktor-svirsky/tether/main/docs/sharing.png'>`Screenshot 1`</a>
-  * `2026` `swift` `swiftui` `wireguard` `go`
   * ☆`67`
 * [LifeGame](https://github.com/YusukeHosonuma/SwiftUI-LifeGame) ⭐ 63 | 🐛 3 | 🌐 Swift | 📅 2023-06-23: Conway's Game of Life
   * [`Screenshot 1`](https://github.com/YusukeHosonuma/SwiftUI-LifeGame/raw/main/Image/screenshot-ios.png) ⭐ 63 | 🐛 3 | 🌐 Swift | 📅 2023-06-23
@@ -4712,6 +4728,9 @@ Cross platform projects — [back to top](#readme)
 * [SwiftUI Series - Speedrun Challenge (jegnux)](https://github.com/jegnux/SwiftUICameraAppSpeedrunChallenge) ⭐ 6 | 🐛 0 | 🌐 Swift | 📅 2022-05-23: Replicate the screenshot from the camera app
   * `2022` `swift` `swiftui`
   * ☆`6`
+* [Oralo](https://github.com/CH563/oralo) ⭐ 5 | 🐛 0 | 🌐 Swift | 📅 2026-11-23: AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
+  * [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a>
+  * `swift` `swiftui` `ai`
 * [MovieDB](https://github.com/brittanyarima/MovieDB) ⭐ 4 | 🐛 0 | 🌐 Swift | 📅 2023-01-13: Movie search, see movie info and cast
   * <a href='https://user-images.githubusercontent.com/76922883/205459025-f78eaf85-0d5e-4b42-9b89-4680906dd408.png'>`Screenshot 1`</a>
   * `2023` `swift` `swiftui` `themoviedb`
@@ -4790,10 +4809,10 @@ Cross platform projects — [back to top](#readme)
 
 [back to top](#readme)
 
-* [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) ⭐ 19,557 | 🐛 1 | 📅 2026-10-21
+* [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) ⭐ 19,561 | 🐛 1 | 📅 2026-10-21
   * `2026` `list`
   * ☆`19557`
-* [open-source-android-apps](https://github.com/pcqpcq/open-source-android-apps) ⭐ 10,622 | 🐛 0 | 🌐 Python | 📅 2026-12-01
+* [open-source-android-apps](https://github.com/pcqpcq/open-source-android-apps) ⭐ 10,630 | 🐛 0 | 🌐 Python | 📅 2026-12-02
   * `2026` `list`
   * ☆`10622`
 * [awesome-arkit](https://github.com/olucurious/awesome-arkit) ⭐ 7,993 | 🐛 8 | 🌐 Swift | 📅 2024-05-09
@@ -4808,7 +4827,7 @@ Cross platform projects — [back to top](#readme)
 
 ## Thanks
 
-This list was inspired by [awesome-ios](https://github.com/vsouza/awesome-ios) ⭐ 54,162 | 🐛 36 | 🌐 Swift | 📅 2026-08-27 and [awesome-swift](https://github.com/matteocrippa/awesome-swift) ⭐ 26,407 | 🐛 29 | 🌐 Ruby | 📅 2026-11-11. Thanks to all the [contributors](https://github.com/dkhamsing/open-source-ios-apps/graphs/contributors) 🎉
+This list was inspired by [awesome-ios](https://github.com/vsouza/awesome-ios) ⭐ 54,171 | 🐛 37 | 🌐 Swift | 📅 2026-08-27 and [awesome-swift](https://github.com/matteocrippa/awesome-swift) ⭐ 26,411 | 🐛 31 | 🌐 Ruby | 📅 2026-11-11. Thanks to all the [contributors](https://github.com/dkhamsing/open-source-ios-apps/graphs/contributors) 🎉
 
 ## Contact
 
@@ -4817,4 +4836,4 @@ This list was inspired by [awesome-ios](https://github.com/vsouza/awesome-ios) �
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
